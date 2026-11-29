@@ -21,18 +21,61 @@ MODE_DFU = "dfu"
 MODE_UNKNOWN = "unknown"
 
 _MODEL_NAMES = {
+    # iPhone
+    "iPhone9,1": "iPhone 7",
+    "iPhone9,3": "iPhone 7 Plus",
     "iPhone10,1": "iPhone 8",
     "iPhone10,2": "iPhone 8 Plus",
     "iPhone10,3": "iPhone X",
     "iPhone11,2": "iPhone XS",
+    "iPhone11,4": "iPhone XS Max",
+    "iPhone11,8": "iPhone XR",
     "iPhone12,1": "iPhone 11",
+    "iPhone12,3": "iPhone 11 Pro",
+    "iPhone12,5": "iPhone 11 Pro Max",
+    "iPhone13,1": "iPhone 12 mini",
     "iPhone13,2": "iPhone 12",
+    "iPhone13,3": "iPhone 12 Pro",
     "iPhone14,2": "iPhone 13 Pro",
+    "iPhone14,3": "iPhone 13 Pro Max",
+    "iPhone14,5": "iPhone 13",
     "iPhone15,2": "iPhone 14 Pro",
+    "iPhone15,3": "iPhone 14 Pro Max",
     "iPhone16,1": "iPhone 15 Pro",
+    "iPhone16,2": "iPhone 15 Pro Max",
     "iPhone17,1": "iPhone 16 Pro",
-    "iPad6,3": "iPad Pro 9.7",
+    "iPhone18,1": "iPhone 17 Pro",
+    # iPad / iPadOS
+    "iPad2,1": "iPad 2",
+    "iPad3,1": "iPad (第 3 代)",
+    "iPad4,1": "iPad Air",
+    "iPad5,3": "iPad Air 2",
+    "iPad6,3": "iPad Pro 9.7 英寸",
+    "iPad6,7": "iPad Pro 12.9 英寸",
+    "iPad6,11": "iPad (第 5 代)",
+    "iPad7,1": "iPad Pro 12.9 英寸 (第 2 代)",
+    "iPad7,3": "iPad Pro 10.5 英寸",
+    "iPad7,5": "iPad (第 6 代)",
+    "iPad8,1": "iPad Pro 11 英寸",
+    "iPad8,5": "iPad Pro 12.9 英寸 (第 3 代)",
+    "iPad11,1": "iPad mini (第 5 代)",
+    "iPad11,3": "iPad Air (第 3 代)",
+    "iPad11,6": "iPad (第 8 代)",
+    "iPad12,1": "iPad (第 9 代)",
+    "iPad13,1": "iPad Air (第 4 代)",
+    "iPad13,4": "iPad Pro 11 英寸 (第 3 代)",
+    "iPad13,8": "iPad Pro 12.9 英寸 (第 5 代)",
+    "iPad14,1": "iPad mini (第 6 代)",
+    "iPad14,3": "iPad Pro 11 英寸 (第 4 代)",
+    "iPad14,5": "iPad Pro 12.9 英寸 (第 6 代)",
+    "iPad15,3": "iPad Air (第 7 代)",
+    "iPad16,3": "iPad Pro 11 英寸 (第 5 代)",
 }
+
+
+def is_ipad(identifier: str) -> bool:
+    """ProductType 是否为 iPad（iPadOS 与 iOS 共用官方 IPSW 通道）。"""
+    return (identifier or "").lower().startswith("ipad")
 
 
 @dataclass

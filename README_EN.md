@@ -31,6 +31,8 @@
 - **Helper tools**: enter / exit Recovery; model-specific DFU guides; backup management, integrity verification, and selective export; automatic error-code explanations.
 - **Diagnostics and logs**: rolling logs, one-click diagnostic export, crash reports for Issues, and an FAQ covering the vast majority of flashing errors.
 - **Bilingual UI**: Chinese by default, instant switch via the toolbar Language drop-down; confirmation tokens follow the language (`确认执行` / `CONFIRM`).
+- **One-Tap iOS / iPadOS Flash**: targets from iOS 1 to the latest (iOS 27). Compatibility is decided from the model, installed version, Apple signing status and battery level; the flow handles signing lookup, official IPSW download, SHA1 verification, backup and flashing.
+- **Full iPad support**: iPad / iPadOS is a first-class device family, with detection, official IPSW flashing and DFU guides for iPad, iPad Air, iPad Pro and iPad mini.
 
 ## UI Preview
 

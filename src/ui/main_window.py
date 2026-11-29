@@ -8,13 +8,14 @@ from typing import List, Optional
 
 from PyQt5.QtCore import pyqtSlot
 from PyQt5.QtWidgets import (
-    QCheckBox, QComboBox, QFileDialog, QGroupBox, QHBoxLayout, QInputDialog,
-    QLabel, QListWidget, QMainWindow, QMessageBox, QPlainTextEdit, QProgressBar,
-    QPushButton, QTabWidget, QTableWidget, QTableWidgetItem, QVBoxLayout, QWidget,
+    QApplication, QCheckBox, QComboBox, QFileDialog, QGroupBox, QHBoxLayout,
+    QInputDialog, QLabel, QListWidget, QMainWindow, QMessageBox, QPlainTextEdit,
+    QProgressBar, QPushButton, QTabWidget, QTableWidget, QTableWidgetItem,
+    QVBoxLayout, QWidget,
 )
 
 from ..core.backup import BackupManager, BackupFile
-from ..core.device import DeviceDetector, DeviceInfo, mode_text
+from ..core.device import DeviceDetector, DeviceInfo, is_ipad, mode_text
 from ..core.flash import FlashEngine, FlashPlan
 from ..core.firmware import FirmwareInfo, FirmwareManager
 from ..core.safety import MODE_ERASE, MODE_PRESERVE, SafetyGuard
@@ -25,6 +26,9 @@ from ..utils.i18n import (
 )
 from ..utils.logger import get_logger
 from .dfu_guide import DfuGuide
+from .backdrop import BackdropWidget
+from .ios_home import HomeScreen, WALLPAPER, _StatusBar, apply_ios_style
+from .one_tap import OneTapPage
 from .widgets import DeviceCard, LogPane, QtLogHandler, TaskWorker
 
 log = get_logger("ui")
@@ -81,23 +85,28 @@ class MainWindow(QMainWindow):
         menu.addAction(tr("进入恢复模式"), self._enter_recovery)
         menu.addAction(tr("退出恢复模式"), self._exit_recovery)
 
-        central = QWidget(self)
+        central = BackdropWidget(WALLPAPER, self, fallback="#0b1020")
+        central.setObjectName("iosCentral")
         self.setCentralWidget(central)
+        apply_ios_style(QApplication.instance())
         root = QVBoxLayout(central)
+
+        # 全局状态栏：灵动岛在所有页面实时显示任务进度
+        self.global_status = _StatusBar(central)
+        root.addWidget(self.global_status)
 
         self.banner = QLabel(
             tr("⚠ 免责声明：刷机有风险！本工具仅使用苹果官方 IPSW，不提供越狱、绕 ID、破解激活等违规功能。")
         )
         self.banner.setWordWrap(True)
-        self.banner.setStyleSheet(
-            "background:#fff3cd;color:#8a5300;border:1px solid #ffd97d;"
-            "border-radius:6px;padding:8px 10px;font-weight:bold;"
-        )
+        self.banner.setObjectName("iosBanner")
         root.addWidget(self.banner)
 
         toolbar = QHBoxLayout()
         self.mode_label = QLabel(tr("工作模式："))
+        self.mode_label.setObjectName("glassLabel")
         self.mode_combo = QComboBox()
+        self.mode_combo.setObjectName("glassCombo")
         self.mode_combo.addItem(tr("保资料升级"), MODE_PRESERVE)
         self.mode_combo.addItem(tr("完整刷机（清空设备）"), MODE_ERASE)
         index = self.mode_combo.findData(self.config.get("flash_mode", MODE_PRESERVE))
@@ -105,13 +114,16 @@ class MainWindow(QMainWindow):
         self.mode_combo.currentIndexChanged.connect(self._on_mode_changed)
 
         self.lang_label = QLabel(tr("语言："))
+        self.lang_label.setObjectName("glassLabel")
         self.lang_combo = QComboBox()
+        self.lang_combo.setObjectName("glassCombo")
         self.lang_combo.addItem(tr("中文"), LANG_ZH)
         self.lang_combo.addItem("English", LANG_EN)
         self.lang_combo.setCurrentIndex(self.lang_combo.findData(get_language()))
         self.lang_combo.currentIndexChanged.connect(self._on_language_changed)
 
         self.rescan_button = QPushButton(tr("重新检测设备"))
+        self.rescan_button.setObjectName("glassButton")
         self.rescan_button.clicked.connect(self._detect)
         toolbar.addWidget(self.mode_label)
         toolbar.addWidget(self.mode_combo)
@@ -122,6 +134,26 @@ class MainWindow(QMainWindow):
         root.addLayout(toolbar)
 
         self.tabs = QTabWidget()
+        self.home = HomeScreen(
+            entries=[
+                {"glyph": "📱", "label": tr("设备"), "index": 1},
+                {"glyph": "📦", "label": tr("固件"), "index": 2},
+                {"glyph": "💾", "label": tr("备份"), "index": 3},
+                {"glyph": "⚡", "label": tr("刷机"), "index": 4},
+                {"glyph": "📖", "label": "DFU", "index": 5},
+                {"glyph": "📜", "label": tr("日志"), "index": 6},
+                {"glyph": "🚀", "label": tr("一键刷机"), "index": 7},
+                {"glyph": "🔄", "label": tr("检测"), "action": "refresh"},
+            ],
+            status_provider=lambda: (
+                tr("iPadOS 官方固件模式")
+                if is_ipad(self.device.product_type) else tr("iOS 官方固件模式")
+            ),
+            status_bar=self.global_status,
+        )
+        self.home.navigate.connect(self.tabs.setCurrentIndex)
+        self.home.quick.connect(self._on_quick_action)
+        self.tabs.addTab(self.home, tr("主屏幕"))
         self.tabs.addTab(self._device_page(), tr("设备与驱动"))
         self.tabs.addTab(self._firmware_page(), tr("固件与签名"))
         self.tabs.addTab(self._backup_page(), tr("备份管理"))
@@ -130,6 +162,19 @@ class MainWindow(QMainWindow):
         self.tabs.addTab(self.dfu_guide, tr("DFU 指南"))
         self.log_pane = LogPane()
         self.tabs.addTab(self.log_pane, tr("日志"))
+        self.one_tap = OneTapPage(
+            self.detector, self.firmware_manager, self.engine, self.guard, self.backups
+        )
+        self.one_tap.device_provider = lambda: self.device
+        self.one_tap.signed_provider = (
+            lambda: [item.version for item in self.firmwares] if self.firmwares else None
+        )
+        self.one_tap.refresh_compatibility()
+        self.tabs.addTab(self.one_tap, tr("一键刷机"))
+        self.one_tap.stage.connect(
+            lambda title, phase, percent: self.home.set_task(title, phase, percent)
+        )
+        self.one_tap.task_done.connect(lambda message: self.home.clear_task(message))
         root.addWidget(self.tabs)
 
     def _device_page(self) -> QWidget:
@@ -254,6 +299,17 @@ class MainWindow(QMainWindow):
 
     # ---------- 语言切换 ----------
 
+    # ---------- iOS 主屏快捷入口 ----------
+
+    def _on_quick_action(self, action: str) -> None:
+        """主屏图标与快捷控制只转发到既有功能，不改变安全门控。"""
+        if action == "refresh":
+            self._detect()
+        elif action == "drivers":
+            self._check_driver()
+        elif action == "log":
+            self.tabs.setCurrentIndex(6)
+
     def _on_language_changed(self) -> None:
         language = self.lang_combo.currentData()
         set_language(language)
@@ -274,9 +330,31 @@ class MainWindow(QMainWindow):
         self.lang_combo.setItemText(0, tr("中文"))
         self.lang_combo.setItemText(1, "English")
 
-        titles = [tr("设备与驱动"), tr("固件与签名"), tr("备份管理"), tr("刷机"), tr("DFU 指南"), tr("日志")]
+        titles = [tr("主屏幕"), tr("设备与驱动"), tr("固件与签名"), tr("备份管理"),
+                  tr("刷机"), tr("DFU 指南"), tr("日志"), tr("一键刷机")]
         for index, title in enumerate(titles):
             self.tabs.setTabText(index, title)
+
+        if hasattr(self, "home"):
+            self.home.retranslate(
+                entries=[
+                    {"glyph": "📱", "label": tr("设备"), "index": 1},
+                    {"glyph": "📦", "label": tr("固件"), "index": 2},
+                    {"glyph": "💾", "label": tr("备份"), "index": 3},
+                    {"glyph": "⚡", "label": tr("刷机"), "index": 4},
+                    {"glyph": "📖", "label": "DFU", "index": 5},
+                    {"glyph": "📜", "label": tr("日志"), "index": 6},
+                    {"glyph": "🚀", "label": tr("一键刷机"), "index": 7},
+                    {"glyph": "🔄", "label": tr("检测"), "action": "refresh"},
+                ],
+                captions={"clock": tr("时钟"), "status": tr("系统状态"),
+                          "quick": tr("快捷控制"), "island": tr("等待任务")},
+                quick_labels={"refresh": tr("检测"), "drivers": tr("驱动"), "log": tr("日志")},
+                status_provider=lambda: (
+                tr("iPadOS 官方固件模式")
+                if is_ipad(self.device.product_type) else tr("iOS 官方固件模式")
+            ),
+            )
 
         self.device_card.set_device(self.device)
         self.driver_label.setText(self._driver_text)
@@ -309,6 +387,7 @@ class MainWindow(QMainWindow):
         self._render_plan()
         self.dfu_guide.refresh_text()
         self.log_pane.refresh_text()
+        self.one_tap.retranslate()
         self._update_gates()
 
     _driver_text = ""
@@ -317,11 +396,26 @@ class MainWindow(QMainWindow):
 
     # ---------- 通用后台任务 ----------
 
-    def _run(self, function, *args, on_success=None, on_error=None, **kwargs) -> None:
+    def _run(self, function, *args, on_success=None, on_error=None,
+             task_title: str | None = None, **kwargs) -> None:
+        """后台执行任务；传入 task_title 时灵动岛会实时显示阶段与结果。"""
+        if task_title and hasattr(self, "home"):
+            self.home.set_task(task_title, tr("准备中"), 0)
         worker = TaskWorker(function, *args, **kwargs)
-        if on_success:
-            worker.finished_ok.connect(on_success)
-        worker.failed.connect(on_error or self._on_task_error)
+
+        def on_ok(result) -> None:
+            if on_success:
+                on_success(result)
+            if task_title and hasattr(self, "home"):
+                self.home.clear_task()
+
+        def on_fail(message: str) -> None:
+            if task_title and hasattr(self, "home"):
+                self.home.clear_task(tr("任务失败"))
+            (on_error or self._on_task_error)(message)
+
+        worker.finished_ok.connect(on_ok)
+        worker.failed.connect(on_fail)
         worker.finished.connect(lambda: self._workers.remove(worker) if worker in self._workers else None)
         self._workers.append(worker)
         worker.start()
@@ -355,16 +449,19 @@ class MainWindow(QMainWindow):
     # ---------- 设备 ----------
 
     def _detect(self) -> None:
-        self._run(self.detector.detect, on_success=self._on_device_detected)
+        self._run(self.detector.detect, on_success=self._on_device_detected,
+                  task_title=tr("检测设备"))
 
     def _on_device_detected(self, info: DeviceInfo) -> None:
         self.device = info
         self.device_card.set_device(info)
         self.statusBar().showMessage(mode_text(info.mode), 5000)
         self._update_gates()
+        self.one_tap.refresh_compatibility()
 
     def _check_driver(self) -> None:
-        self._run(self.detector.check_driver, on_success=self._on_driver_checked)
+        self._run(self.detector.check_driver, on_success=self._on_driver_checked,
+                  task_title=tr("驱动检测"))
 
     def _on_driver_checked(self, ok: bool) -> None:
         self._driver_text = tr("Apple Mobile Device Service 正常。") if ok else \
@@ -376,12 +473,12 @@ class MainWindow(QMainWindow):
             self.statusBar().showMessage(tr("未检测到设备。请确认数据线、USB 端口与驱动。"), 8000)
             return
         self._run(self.detector.enter_recovery, self.device.udid,
-                  on_success=lambda result: self.statusBar().showMessage(
+                  task_title=tr("进入恢复模式"), on_success=lambda result: self.statusBar().showMessage(
                       tr("已进入恢复模式。") if result.ok else result.output, 8000))
 
     def _exit_recovery(self) -> None:
         self._run(self.detector.exit_recovery,
-                  on_success=lambda result: self.statusBar().showMessage(
+                  task_title=tr("退出恢复模式"), on_success=lambda result: self.statusBar().showMessage(
                       tr("已退出恢复模式。") if result.ok else result.output, 8000))
 
     def _on_mode_changed(self) -> None:
@@ -400,7 +497,7 @@ class MainWindow(QMainWindow):
         if not identifier:
             return
         self._run(self.firmware_manager.query_signed, identifier,
-                  on_success=self._on_firmwares_ready)
+                  task_title=tr("查询签名"), on_success=self._on_firmwares_ready)
 
     def _on_firmwares_ready(self, firmwares: List[FirmwareInfo]) -> None:
         self.firmwares = firmwares
@@ -410,6 +507,7 @@ class MainWindow(QMainWindow):
             if firmwares else tr("签名查询失败：%s") % "no signed firmware"
         )
         self.firmware_status.setText(self._firmware_text)
+        self.one_tap.refresh_compatibility()
 
     def _render_firmware_table(self) -> None:
         self.firmware_table.setRowCount(len(self.firmwares))
@@ -436,7 +534,7 @@ class MainWindow(QMainWindow):
             return
         self.firmware_status.setText(tr("正在下载：%s") % firmware.filename)
         self._run(self.firmware_manager.download, firmware,
-                  on_success=lambda path: self._on_downloaded(firmware, path))
+                  task_title=tr("下载固件"), on_success=lambda path: self._on_downloaded(firmware, path))
 
     def _on_downloaded(self, firmware: FirmwareInfo, path: Path) -> None:
         self.ipsw_path = Path(path)
@@ -454,7 +552,7 @@ class MainWindow(QMainWindow):
         if not selected:
             return
         self._run(self.firmware_manager.import_local, Path(path),
-                  on_success=lambda result: self._on_imported(Path(path), result))
+                  task_title=tr("导入固件"), on_success=lambda result: self._on_imported(Path(path), result))
 
     def _on_imported(self, path: Path, result) -> None:
         firmware, ok = result
@@ -480,7 +578,7 @@ class MainWindow(QMainWindow):
             self.firmware_status.setText(tr("请先导入本地 IPSW。"))
             return
         self._run(self.firmware_manager.verify_local, self.ipsw_path, firmware.sha1,
-                  on_success=lambda result: self._on_verified(result))
+                  task_title=tr("校验固件"), on_success=lambda result: self._on_verified(result))
 
     def _on_verified(self, result) -> None:
         ok, actual = result
@@ -518,7 +616,7 @@ class MainWindow(QMainWindow):
             return
         self._run(self.backups.create_backup, self.device.udid,
                   self.device.product_type or "device",
-                  on_success=lambda result: self._on_backup_done(result))
+                  task_title=tr("创建备份"), on_success=lambda result: self._on_backup_done(result))
 
     def _on_backup_done(self, result) -> None:
         folder, command = result
@@ -536,7 +634,8 @@ class MainWindow(QMainWindow):
         folder = self._selected_backup()
         if not folder:
             return
-        self._run(self.backups.verify_backup, folder, on_success=self._on_backup_verified)
+        self._run(self.backups.verify_backup, folder, on_success=self._on_backup_verified,
+                  task_title=tr("校验备份"))
 
     def _on_backup_verified(self, ok: bool) -> None:
         self._backup_text = tr("备份已通过完整性校验。") if ok else tr("备份完整性校验失败。")
@@ -549,7 +648,7 @@ class MainWindow(QMainWindow):
         if not self.guard.confirm(tr("还原备份"), str(folder), tr("确认执行")):
             return
         self._run(self.backups.restore_backup, self.device.udid, folder,
-                  on_success=lambda result: self.backup_status.setText(
+                  task_title=tr("还原备份"), on_success=lambda result: self.backup_status.setText(
                       tr("完成") if result.ok else result.output))
 
     def _export_file(self) -> None:
@@ -619,13 +718,15 @@ class MainWindow(QMainWindow):
         self.progress.setValue(5)
         self.flash_output.clear()
         self._run(function, self.plan, on_line=self._on_flash_line,
-                  on_success=self._on_flash_done)
+                  on_success=self._on_flash_done, task_title=tr("正在刷机"))
 
     def _on_flash_line(self, line: str) -> None:
         self.flash_output.appendPlainText(line)
         phase = self.engine.phase_from_line(line)
         if phase:
-            self.progress.setValue(min(self.progress.value() + 20, 95))
+            value = min(self.progress.value() + 20, 95)
+            self.progress.setValue(value)
+            self.home.set_task(tr("正在刷机"), phase, value)
 
     def _on_flash_done(self, result) -> None:
         if result.ok:
