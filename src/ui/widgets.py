@@ -1,1 +1,116 @@
-IiIi5Y+v5aSN55So55WM6Z2i5o6n5Lu277ya6K6+5aSH5Y2h54mH44CB5pel5b+X6Z2i5p2/44CB5pel5b+X5L+h5Y+35qGl5LiO5ZCO5Y+w5Lu75Yqh57q/56iL44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgbG9nZ2luZwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB0eXBpbmcgaW1wb3J0IENhbGxhYmxlLCBPcHRpb25hbAoKZnJvbSBQeVF0NS5RdENvcmUgaW1wb3J0IFF0LCBRT2JqZWN0LCBRVGhyZWFkLCBweXF0U2lnbmFsCmZyb20gUHlRdDUuUXRXaWRnZXRzIGltcG9ydCAoCiAgICBRRmlsZURpYWxvZywgUUdyb3VwQm94LCBRSEJveExheW91dCwgUUxhYmVsLCBRUGxhaW5UZXh0RWRpdCwKICAgIFFQdXNoQnV0dG9uLCBRVkJveExheW91dCwgUVdpZGdldCwKKQoKZnJvbSAuLmNvcmUuZGV2aWNlIGltcG9ydCBEZXZpY2VJbmZvLCBtb2RlX3RleHQKZnJvbSAuLnV0aWxzLmkxOG4gaW1wb3J0IHRyCmZyb20gLi51dGlscy5sb2dnZXIgaW1wb3J0IGV4cG9ydF9kaWFnbm9zdGljcwoKCmNsYXNzIFRhc2tXb3JrZXIoUVRocmVhZCk6CiAgICAiIiLlnKjlkI7lj7DmiafooYzogJfml7blh73mlbDvvIzpgb/lhY3pmLvloZ4gUXQg5LqL5Lu25b6q546v44CCIiIiCgogICAgZmluaXNoZWRfb2sgPSBweXF0U2lnbmFsKG9iamVjdCkKICAgIGZhaWxlZCA9IHB5cXRTaWduYWwoc3RyKQoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBmdW5jdGlvbjogQ2FsbGFibGUsICphcmdzLCAqKmt3YXJncykgLT4gTm9uZToKICAgICAgICBzdXBlcigpLl9faW5pdF9fKCkKICAgICAgICBzZWxmLl9mdW5jdGlvbiA9IGZ1bmN0aW9uCiAgICAgICAgc2VsZi5fYXJncyA9IGFyZ3MKICAgICAgICBzZWxmLl9rd2FyZ3MgPSBrd2FyZ3MKCiAgICBkZWYgcnVuKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXN1bHQgPSBzZWxmLl9mdW5jdGlvbigqc2VsZi5fYXJncywgKipzZWxmLl9rd2FyZ3MpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6ICAjIOe6v+eoi+WGhee7n+S4gOaNleiOt++8jOS6pOe7meS4u+e6v+eoi+WxleekugogICAgICAgICAgICBzZWxmLmZhaWxlZC5lbWl0KGYie3R5cGUoZXhjKS5fX25hbWVfX306IHtleGN9IikKICAgICAgICBlbHNlOgogICAgICAgICAgICBzZWxmLmZpbmlzaGVkX29rLmVtaXQocmVzdWx0KQoKCmNsYXNzIFF0TG9nSGFuZGxlcihsb2dnaW5nLkhhbmRsZXIsIFFPYmplY3QpOgogICAgIiIi5oqKIFB5dGhvbiDml6Xlv5fovazlj5HliLAgUXQg5L+h5Y+344CCIiIiCgogICAgbWVzc2FnZSA9IHB5cXRTaWduYWwoc3RyKQoKICAgIGRlZiBfX2luaXRfXyhzZWxmKSAtPiBOb25lOgogICAgICAgIGxvZ2dpbmcuSGFuZGxlci5fX2luaXRfXyhzZWxmKQogICAgICAgIFFPYmplY3QuX19pbml0X18oc2VsZikKCiAgICBkZWYgZW1pdChzZWxmLCByZWNvcmQ6IGxvZ2dpbmcuTG9nUmVjb3JkKSAtPiBOb25lOgogICAgICAgIHRyeToKICAgICAgICAgICAgc2VsZi5tZXNzYWdlLmVtaXQoc2VsZi5mb3JtYXQocmVjb3JkKSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBwYXNzCgoKY2xhc3MgRGV2aWNlQ2FyZChRR3JvdXBCb3gpOgogICAgIiIi6K6+5aSH54q25oCB5Y2h54mH44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHBhcmVudDogT3B0aW9uYWxbUVdpZGdldF0gPSBOb25lKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18odHIoIuiuvuWkh+eKtuaAgSIpLCBwYXJlbnQpCiAgICAgICAgc2VsZi52aWV3ID0gUUxhYmVsKHRyKCLmnKrov57mjqUiKSkKICAgICAgICBzZWxmLnZpZXcuc2V0V29yZFdyYXAoVHJ1ZSkKICAgICAgICBzZWxmLnZpZXcuc2V0VGV4dEludGVyYWN0aW9uRmxhZ3MoCiAgICAgICAgICAgIFF0LlRleHRTZWxlY3RhYmxlQnlNb3VzZSB8IFF0LlRleHRTZWxlY3RhYmxlQnlLZXlib2FyZAogICAgICAgICkKICAgICAgICBsYXlvdXQgPSBRVkJveExheW91dChzZWxmKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoc2VsZi52aWV3KQoKICAgIGRlZiBzZXRfZGV2aWNlKHNlbGYsIGluZm86IERldmljZUluZm8pIC0+IE5vbmU6CiAgICAgICAgc2VsZi5zZXRUaXRsZSh0cigi6K6+5aSH54q25oCBIikpCiAgICAgICAgc2VsZi52aWV3LnNldFRleHQoaW5mby5zdW1tYXJ5KCkgaWYgaW5mby5tb2RlIGVsc2UgdHIoIuacqui/nuaOpSIpKQoKICAgIGRlZiByZWZyZXNoX3RleHQoc2VsZikgLT4gTm9uZToKICAgICAgICAiIiLor63oqIDliIfmjaLlkI7nlLHlpJbpg6jph43mlrDkvKDlhaXkv6Hmga/vvJvov5nph4zlj6rph43nva7moIfpopjjgIIiIiIKICAgICAgICBzZWxmLnNldFRpdGxlKHRyKCLorr7lpIfnirbmgIEiKSkKCgpjbGFzcyBMb2dQYW5lKFFXaWRnZXQpOgogICAgIiIi5pel5b+X5pi+56S65LiO6K+K5pat5YyF5a+85Ye644CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHBhcmVudDogT3B0aW9uYWxbUVdpZGdldF0gPSBOb25lKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18ocGFyZW50KQogICAgICAgIHNlbGYudmlldyA9IFFQbGFpblRleHRFZGl0KHNlbGYpCiAgICAgICAgc2VsZi52aWV3LnNldFJlYWRPbmx5KFRydWUpCiAgICAgICAgc2VsZi52aWV3LnNldE1heGltdW1CbG9ja0NvdW50KDMwMDApCiAgICAgICAgc2VsZi52aWV3LnNldFBsYWNlaG9sZGVyVGV4dCh0cigi6L+Q6KGM5pel5b+X5Lya5pi+56S65Zyo6L+Z6YeM44CCIikpCiAgICAgICAgc2VsZi5leHBvcnRfYnV0dG9uID0gUVB1c2hCdXR0b24odHIoIuWvvOWHuuiviuaWreWMhSIpKQogICAgICAgIHNlbGYuZXhwb3J0X2J1dHRvbi5jbGlja2VkLmNvbm5lY3Qoc2VsZi5leHBvcnQpCgogICAgICAgIGxheW91dCA9IFFWQm94TGF5b3V0KHNlbGYpCiAgICAgICAgbGF5b3V0LmFkZFdpZGdldChzZWxmLnZpZXcpCiAgICAgICAgY29udHJvbHMgPSBRSEJveExheW91dCgpCiAgICAgICAgY29udHJvbHMuYWRkU3RyZXRjaCgxKQogICAgICAgIGNvbnRyb2xzLmFkZFdpZGdldChzZWxmLmV4cG9ydF9idXR0b24pCiAgICAgICAgbGF5b3V0LmFkZExheW91dChjb250cm9scykKCiAgICBkZWYgYXBwZW5kKHNlbGYsIHRleHQ6IHN0cikgLT4gTm9uZToKICAgICAgICBzZWxmLnZpZXcuYXBwZW5kUGxhaW5UZXh0KHRleHQpCgogICAgZGVmIGV4cG9ydChzZWxmKSAtPiBOb25lOgogICAgICAgIHRhcmdldCwgc2VsZWN0ZWQgPSBRRmlsZURpYWxvZy5nZXRTYXZlRmlsZU5hbWUoCiAgICAgICAgICAgIHNlbGYsIHRyKCLlr7zlh7ror4rmlq3ljIUiKSwgImlmdF9kaWFnbm9zdGljcy56aXAiLCAiWklQICgqLnppcCkiCiAgICAgICAgKQogICAgICAgIGlmIG5vdCB0YXJnZXQ6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIGV4cG9ydF9kaWFnbm9zdGljcyhQYXRoKHRhcmdldCkpCiAgICAgICAgc2VsZi5hcHBlbmQoZiJ7dHIoJ+WujOaIkCcpfToge3RhcmdldH0iKQoKICAgIGRlZiByZWZyZXNoX3RleHQoc2VsZikgLT4gTm9uZToKICAgICAgICBzZWxmLnZpZXcuc2V0UGxhY2Vob2xkZXJUZXh0KHRyKCLov5DooYzml6Xlv5fkvJrmmL7npLrlnKjov5nph4zjgIIiKSkKICAgICAgICBzZWxmLmV4cG9ydF9idXR0b24uc2V0VGV4dCh0cigi5a+85Ye66K+K5pat5YyFIikpCgoKZGVmIGRpc3BsYXlfbW9kZShtb2RlOiBzdHIpIC0+IHN0cjoKICAgIHJldHVybiBtb2RlX3RleHQobW9kZSkK
+"""可复用界面控件：设备卡片、日志面板、日志信号桥与后台任务线程。"""
+
+from __future__ import annotations
+
+import logging
+from pathlib import Path
+from typing import Callable, Optional
+
+from PyQt5.QtCore import Qt, QObject, QThread, pyqtSignal
+from PyQt5.QtWidgets import (
+    QFileDialog, QGroupBox, QHBoxLayout, QLabel, QPlainTextEdit,
+    QPushButton, QVBoxLayout, QWidget,
+)
+
+from ..core.device import DeviceInfo, mode_text
+from ..utils.i18n import tr
+from ..utils.logger import export_diagnostics
+
+
+class TaskWorker(QThread):
+    """在后台执行耗时函数，避免阻塞 Qt 事件循环。"""
+
+    finished_ok = pyqtSignal(object)
+    failed = pyqtSignal(str)
+
+    def __init__(self, function: Callable, *args, **kwargs) -> None:
+        super().__init__()
+        self._function = function
+        self._args = args
+        self._kwargs = kwargs
+
+    def run(self) -> None:
+        try:
+            result = self._function(*self._args, **self._kwargs)
+        except Exception as exc:  # 线程内统一捕获，交给主线程展示
+            self.failed.emit(f"{type(exc).__name__}: {exc}")
+        else:
+            self.finished_ok.emit(result)
+
+
+class QtLogHandler(logging.Handler, QObject):
+    """把 Python 日志转发到 Qt 信号。"""
+
+    message = pyqtSignal(str)
+
+    def __init__(self) -> None:
+        logging.Handler.__init__(self)
+        QObject.__init__(self)
+
+    def emit(self, record: logging.LogRecord) -> None:
+        try:
+            self.message.emit(self.format(record))
+        except Exception:
+            pass
+
+
+class DeviceCard(QGroupBox):
+    """设备状态卡片。"""
+
+    def __init__(self, parent: Optional[QWidget] = None) -> None:
+        super().__init__(tr("设备状态"), parent)
+        self.view = QLabel(tr("未连接"))
+        self.view.setWordWrap(True)
+        self.view.setTextInteractionFlags(
+            Qt.TextSelectableByMouse | Qt.TextSelectableByKeyboard
+        )
+        layout = QVBoxLayout(self)
+        layout.addWidget(self.view)
+
+    def set_device(self, info: DeviceInfo) -> None:
+        self.setTitle(tr("设备状态"))
+        self.view.setText(info.summary() if info.mode else tr("未连接"))
+
+    def refresh_text(self) -> None:
+        """语言切换后由外部重新传入信息；这里只重置标题。"""
+        self.setTitle(tr("设备状态"))
+
+
+class LogPane(QWidget):
+    """日志显示与诊断包导出。"""
+
+    def __init__(self, parent: Optional[QWidget] = None) -> None:
+        super().__init__(parent)
+        self.view = QPlainTextEdit(self)
+        self.view.setReadOnly(True)
+        self.view.setMaximumBlockCount(3000)
+        self.view.setPlaceholderText(tr("运行日志会显示在这里。"))
+        self.export_button = QPushButton(tr("导出诊断包"))
+        self.export_button.clicked.connect(self.export)
+
+        layout = QVBoxLayout(self)
+        layout.addWidget(self.view)
+        controls = QHBoxLayout()
+        controls.addStretch(1)
+        controls.addWidget(self.export_button)
+        layout.addLayout(controls)
+
+    def append(self, text: str) -> None:
+        self.view.appendPlainText(text)
+
+    def export(self) -> None:
+        target, selected = QFileDialog.getSaveFileName(
+            self, tr("导出诊断包"), "ift_diagnostics.zip", "ZIP (*.zip)"
+        )
+        if not target:
+            return
+        export_diagnostics(Path(target))
+        self.append(f"{tr('完成')}: {target}")
+
+    def refresh_text(self) -> None:
+        self.view.setPlaceholderText(tr("运行日志会显示在这里。"))
+        self.export_button.setText(tr("导出诊断包"))
+
+
+def display_mode(mode: str) -> str:
+    return mode_text(mode)

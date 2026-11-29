@@ -1,1 +1,47 @@
-bmFtZTogQnVnIOWPjemmiCAvIEJ1ZyByZXBvcnQKZGVzY3JpcHRpb246IOWIt+acuuWksei0peOAgeivhuWIq+W8guW4uOaIlueVjOmdouaKpemUmQp0aXRsZTogIltCdWddICIKbGFiZWxzOiBbImJ1ZyJdCmJvZHk6CiAgLSB0eXBlOiBtYXJrZG93bgogICAgYXR0cmlidXRlczoKICAgICAgdmFsdWU6IHwKICAgICAgICDor7fmj5DkvpvnnJ/lrp7orr7lpIfkv6Hmga/vvJvkuI3opoHkuIrkvKDljIXlkKvluo/liJflj7fjgIFJTUVJIOeahOWujOaVtOaXpeW/l+OAggogIC0gdHlwZTogaW5wdXQKICAgIGlkOiBtb2RlbAogICAgYXR0cmlidXRlczoKICAgICAgbGFiZWw6IOiuvuWkh+acuuWeiyAvIFByb2R1Y3RUeXBlCiAgICAgIHBsYWNlaG9sZGVyOiAiaVBob25lIDEzLDIgLyBpUGhvbmUxNCwyIgogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiB0cnVlCiAgLSB0eXBlOiBpbnB1dAogICAgaWQ6IGlvcwogICAgYXR0cmlidXRlczoKICAgICAgbGFiZWw6IOW9k+WJjSBpT1Mg54mI5pysCiAgICAgIHBsYWNlaG9sZGVyOiAiMTcuNS4xIgogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiB0cnVlCiAgLSB0eXBlOiBkcm9wZG93bgogICAgaWQ6IG1vZGUKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDliLfmnLrmqKHlvI8KICAgICAgb3B0aW9uczoKICAgICAgICAtIOS/nei1hOaWmeWNh+e6pwogICAgICAgIC0g5a6M5pW05Yi35py6CiAgICAgICAgLSDmnKrliLfmnLrvvIjor4bliKvpl67popjvvIkKICAgIHZhbGlkYXRpb25zOgogICAgICByZXF1aXJlZDogdHJ1ZQogIC0gdHlwZTogdGV4dGFyZWEKICAgIGlkOiBsb2cKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDplJnor6/ml6Xlv5fvvIjlt7LohLHmlY/vvIkKICAgICAgZGVzY3JpcHRpb246IOS7juOAjOaXpeW/l+OAjemhteWvvOWHuuiviuaWreWMhe+8jOeymOi0tOWFs+mUruaKpemUmemDqOWIhuOAggogICAgICByZW5kZXI6IHNoZWxsCiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUKICAtIHR5cGU6IHRleHRhcmVhCiAgICBpZDogcmVwcm9kdWNlCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDog5aSN546w5q2l6aqkCiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUK
+name: Bug 反馈 / Bug report
+description: 刷机失败、识别异常或界面报错
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请提供真实设备信息；不要上传包含序列号、IMEI 的完整日志。
+  - type: input
+    id: model
+    attributes:
+      label: 设备机型 / ProductType
+      placeholder: "iPhone 13,2 / iPhone14,2"
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: 当前 iOS 版本
+      placeholder: "17.5.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 刷机模式
+      options:
+        - 保资料升级
+        - 完整刷机
+        - 未刷机（识别问题）
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: 错误日志（已脱敏）
+      description: 从「日志」页导出诊断包，粘贴关键报错部分。
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+    validations:
+      required: true

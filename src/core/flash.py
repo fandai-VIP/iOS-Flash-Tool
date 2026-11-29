@@ -1,1 +1,124 @@
-IiIi5Yi35py65byV5pOO77ya5a+5IGlkZXZpY2VyZXN0b3JlIOWBmuiWhOWwgeijhe+8jOaJgOaciemYtuauteaXpeW/l+WbnuS8oOeVjOmdouOAggoKaWRldmljZXJlc3RvcmUg6buY6K6k5omn6KGM5L+d6LWE5paZ5pu05paw77yb5Lyg5YWlIC0tZXJhc2Ug5omN5Lya5riF56m66K6+5aSH44CCCuacrOaooeWdl+e7neS4jeS/ruaUuSBJUFNX44CB57ud5LiN57uV6L+HIEFwcGxlIOetvuWQjeacuuWItuOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCByZQpmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBkYXRhY2xhc3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBDYWxsYWJsZSwgT3B0aW9uYWwKCmZyb20gLi51dGlscyBpbXBvcnQgcGF0aHMKZnJvbSAuLnV0aWxzLmkxOG4gaW1wb3J0IHRyCmZyb20gLi51dGlscy5sb2dnZXIgaW1wb3J0IGdldF9sb2dnZXIKZnJvbSAuYmFja3VwIGltcG9ydCBCYWNrdXBNYW5hZ2VyCmZyb20gLmNvbW1hbmQgaW1wb3J0IENvbW1hbmRSZXN1bHQsIENvbW1hbmRSdW5uZXIKZnJvbSAuZGV2aWNlIGltcG9ydCBEZXZpY2VJbmZvCmZyb20gLmZpcm13YXJlIGltcG9ydCBGaXJtd2FyZUluZm8KZnJvbSAuc2FmZXR5IGltcG9ydCBNT0RFX0VSQVNFLCBNT0RFX1BSRVNFUlZFLCBTYWZldHlHdWFyZAoKbG9nID0gZ2V0X2xvZ2dlcigiZmxhc2giKQoKTGluZUNhbGxiYWNrID0gQ2FsbGFibGVbW3N0cl0sIE5vbmVdCgoKY2xhc3MgU2FmZXR5RXJyb3IoUnVudGltZUVycm9yKToKICAgICIiIuWuieWFqOmXqOaOp+acqumAmui/h+aXtuaKm+WHuu+8jOemgeatoue7p+e7reWIt+acuuOAgiIiIgoKCkBkYXRhY2xhc3MKY2xhc3MgRmxhc2hQbGFuOgogICAgIiIi5LiA5qyh5Yi35py65Lu75Yqh55qE5LiN5Y+v5Y+Y5b+r54Wn44CCIiIiCgogICAgZGV2aWNlOiBEZXZpY2VJbmZvCiAgICBmaXJtd2FyZTogRmlybXdhcmVJbmZvCiAgICBpcHN3X3BhdGg6IFBhdGgKICAgIG1vZGU6IHN0cgogICAgdmVyaWZpZWQ6IGJvb2wKCgpjbGFzcyBGbGFzaEVuZ2luZToKICAgICIiIui0n+i0o+aehOW7uuiuoeWIkuW5tuaJp+ihjCBpZGV2aWNlcmVzdG9yZeOAgiIiIgoKICAgIGRlZiBfX2luaXRfXygKICAgICAgICBzZWxmLAogICAgICAgIGd1YXJkOiBTYWZldHlHdWFyZCwKICAgICAgICBjb25maWc6IG9iamVjdCwKICAgICAgICBiYWNrdXBfbWFuYWdlcjogT3B0aW9uYWxbQmFja3VwTWFuYWdlcl0gPSBOb25lLAogICAgICAgIHJ1bm5lcjogT3B0aW9uYWxbQ29tbWFuZFJ1bm5lcl0gPSBOb25lLAogICAgKSAtPiBOb25lOgogICAgICAgIHNlbGYuZ3VhcmQgPSBndWFyZAogICAgICAgIHNlbGYuY29uZmlnID0gY29uZmlnCiAgICAgICAgc2VsZi5iYWNrdXBzID0gYmFja3VwX21hbmFnZXIgb3IgQmFja3VwTWFuYWdlcigpCiAgICAgICAgc2VsZi5ydW5uZXIgPSBydW5uZXIgb3IgQ29tbWFuZFJ1bm5lcih0aW1lb3V0PTM2MDApCiAgICAgICAgc2VsZi50b29sID0gcGF0aHMudG9vbF9wYXRoKCJpZGV2aWNlcmVzdG9yZSIpCgogICAgQHN0YXRpY21ldGhvZAogICAgZGVmIHBoYXNlX2Zyb21fbGluZShsaW5lOiBzdHIpIC0+IE9wdGlvbmFsW3N0cl06CiAgICAgICAgIiIi5oqKIGlkZXZpY2VyZXN0b3JlIOeahOi+k+WHuuaYoOWwhOS4uueVjOmdoumYtuauteOAgiIiIgogICAgICAgIHRleHQgPSBsaW5lLmxvd2VyKCkKICAgICAgICBpZiByZS5zZWFyY2gociJleHRyYWN0fHVuemlwIiwgdGV4dCk6CiAgICAgICAgICAgIHJldHVybiB0cigi6Kej5Y6L5Zu65Lu2IikKICAgICAgICBpZiByZS5zZWFyY2gociJ2ZXJpZnx0c3N8c2lnbmF0dXJlIiwgdGV4dCk6CiAgICAgICAgICAgIHJldHVybiB0cigi6aqM6K+B5Zu65Lu2IikKICAgICAgICBpZiByZS5zZWFyY2gociJyZXN0b3JlfGZsYXNofHdyaXRpbmd8YmFzZWJhbmQiLCB0ZXh0KToKICAgICAgICAgICAgcmV0dXJuIHRyKCLlhpnlhaXorr7lpIciKQogICAgICAgIGlmIHJlLnNlYXJjaChyInJlYm9vdHxyZXN0YXJ0fGRvbmUiLCB0ZXh0KToKICAgICAgICAgICAgcmV0dXJuIHRyKCLorr7lpIfph43lkK8iKQogICAgICAgIHJldHVybiBOb25lCgogICAgZGVmIGJ1aWxkX3BsYW4oCiAgICAgICAgc2VsZiwKICAgICAgICBkZXZpY2U6IERldmljZUluZm8sCiAgICAgICAgZmlybXdhcmU6IEZpcm13YXJlSW5mbywKICAgICAgICBpcHN3X3BhdGg6IFBhdGgsCiAgICAgICAgbW9kZTogc3RyLAogICAgICAgIHZlcmlmaWVkOiBib29sLAogICAgKSAtPiBGbGFzaFBsYW46CiAgICAgICAgcmV0dXJuIEZsYXNoUGxhbigKICAgICAgICAgICAgZGV2aWNlPWRldmljZSwKICAgICAgICAgICAgZmlybXdhcmU9ZmlybXdhcmUsCiAgICAgICAgICAgIGlwc3dfcGF0aD1QYXRoKGlwc3dfcGF0aCksCiAgICAgICAgICAgIG1vZGU9bW9kZSwKICAgICAgICAgICAgdmVyaWZpZWQ9dmVyaWZpZWQsCiAgICAgICAgKQoKICAgIGRlZiBleGVjdXRlKHNlbGYsIHBsYW46IEZsYXNoUGxhbiwgb25fbGluZTogT3B0aW9uYWxbTGluZUNhbGxiYWNrXSA9IE5vbmUpIC0+IENvbW1hbmRSZXN1bHQ6CiAgICAgICAgIiIi5omn6KGM5Yi35py677yb5YaF6YOo5YaN5qyh5qCh6aqM5a6J5YWo57qi57q/77yM6Ziy5q2i6LCD55So5pa557uV6L+H44CCIiIiCiAgICAgICAgaWYgbm90IHBsYW4uZmlybXdhcmUuc2lnbmVkOgogICAgICAgICAgICByYWlzZSBTYWZldHlFcnJvcih0cigi6K+l54mI5pys5bey5YGc5q2i562+5ZCN77yM56aB5q2i5Yi35py644CCIikpCiAgICAgICAgaWYgbm90IHBsYW4udmVyaWZpZWQ6CiAgICAgICAgICAgIHJhaXNlIFNhZmV0eUVycm9yKHRyKCLlm7rku7YgU0hBMSDkuI7lrpjmlrnkuI3kuIDoh7TvvIznpoHmraLliLfmnLrjgIIiKSkKICAgICAgICBpZiBwbGFuLm1vZGUgbm90IGluIChNT0RFX1BSRVNFUlZFLCBNT0RFX0VSQVNFKToKICAgICAgICAgICAgcmFpc2UgU2FmZXR5RXJyb3IodHIoIuWIt+acuuaooeW8j+aXoOaViOOAgiIpKQogICAgICAgIGlmIG5vdCBQYXRoKHBsYW4uaXBzd19wYXRoKS5pc19maWxlKCk6CiAgICAgICAgICAgIHJhaXNlIEZpbGVOb3RGb3VuZEVycm9yKHN0cihwbGFuLmlwc3dfcGF0aCkpCiAgICAgICAgaWYgbm90IFBhdGgoc2VsZi50b29sKS5pc19maWxlKCk6CiAgICAgICAgICAgIHJhaXNlIEZpbGVOb3RGb3VuZEVycm9yKCJpZGV2aWNlcmVzdG9yZSIpCgogICAgICAgIGFyZ3MgPSBbc2VsZi50b29sLCAiLS1uby1wcm9tcHQiLCAiLS1kZWJ1ZyJdCiAgICAgICAgaWYgcGxhbi5kZXZpY2UudWRpZDoKICAgICAgICAgICAgYXJncy5leHRlbmQoWyItLXVkaWQiLCBwbGFuLmRldmljZS51ZGlkXSkKICAgICAgICBpZiBwbGFuLm1vZGUgPT0gTU9ERV9FUkFTRToKICAgICAgICAgICAgYXJncy5hcHBlbmQoIi0tZXJhc2UiKQogICAgICAgIGFyZ3MuYXBwZW5kKHN0cihwbGFuLmlwc3dfcGF0aCkpCgogICAgICAgIGxvZy5pbmZvKCJmbGFzaCBwbGFuOiBtb2RlPSVzIGZpcm13YXJlPSVzIiwgcGxhbi5tb2RlLCBwbGFuLmZpcm13YXJlLnZlcnNpb24pCgogICAgICAgIGRlZiBicmlkZ2UobGluZTogc3RyKSAtPiBOb25lOgogICAgICAgICAgICBwaGFzZSA9IHNlbGYucGhhc2VfZnJvbV9saW5lKGxpbmUpCiAgICAgICAgICAgIGxvZy5pbmZvKCJbaWRldmljZXJlc3RvcmVdICVzIiwgbGluZSkKICAgICAgICAgICAgaWYgcGhhc2U6CiAgICAgICAgICAgICAgICBsb2cuaW5mbygiUEhBU0U6ICVzIiwgcGhhc2UpCiAgICAgICAgICAgIGlmIG9uX2xpbmU6CiAgICAgICAgICAgICAgICBvbl9saW5lKGxpbmUpCgogICAgICAgIHJldHVybiBzZWxmLnJ1bm5lci5zdHJlYW0oYXJncywgYnJpZGdlKQoKICAgIGRlZiByZXNjdWVfcmV0cnkoc2VsZiwgcGxhbjogRmxhc2hQbGFuLCBvbl9saW5lOiBPcHRpb25hbFtMaW5lQ2FsbGJhY2tdID0gTm9uZSkgLT4gQ29tbWFuZFJlc3VsdDoKICAgICAgICAiIiLlpLHotKXlkI7orr7lpIfpgJrluLjlgZznlZnlnKjmgaLlpI3mqKHlvI/vvIzlj6/nm7TmjqXnlKjlkIzkuIDorqHliJLph43liLfjgIIiIiIKICAgICAgICBsb2cud2FybmluZygicmVzY3VlIHJldHJ5IHdpdGggc2FtZSBzaWduZWQgZmlybXdhcmUiKQogICAgICAgIHJldHVybiBzZWxmLmV4ZWN1dGUocGxhbiwgb25fbGluZSkK
+"""刷机引擎：对 idevicerestore 做薄封装，所有阶段日志回传界面。
+
+idevicerestore 默认执行保资料更新；传入 --erase 才会清空设备。
+本模块绝不修改 IPSW、绝不绕过 Apple 签名机制。
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Callable, Optional
+
+from ..utils import paths
+from ..utils.i18n import tr
+from ..utils.logger import get_logger
+from .backup import BackupManager
+from .command import CommandResult, CommandRunner
+from .device import DeviceInfo
+from .firmware import FirmwareInfo
+from .safety import MODE_ERASE, MODE_PRESERVE, SafetyGuard
+
+log = get_logger("flash")
+
+LineCallback = Callable[[str], None]
+
+
+class SafetyError(RuntimeError):
+    """安全门控未通过时抛出，禁止继续刷机。"""
+
+
+@dataclass
+class FlashPlan:
+    """一次刷机任务的不可变快照。"""
+
+    device: DeviceInfo
+    firmware: FirmwareInfo
+    ipsw_path: Path
+    mode: str
+    verified: bool
+
+
+class FlashEngine:
+    """负责构建计划并执行 idevicerestore。"""
+
+    def __init__(
+        self,
+        guard: SafetyGuard,
+        config: object,
+        backup_manager: Optional[BackupManager] = None,
+        runner: Optional[CommandRunner] = None,
+    ) -> None:
+        self.guard = guard
+        self.config = config
+        self.backups = backup_manager or BackupManager()
+        self.runner = runner or CommandRunner(timeout=3600)
+        self.tool = paths.tool_path("idevicerestore")
+
+    @staticmethod
+    def phase_from_line(line: str) -> Optional[str]:
+        """把 idevicerestore 的输出映射为界面阶段。"""
+        text = line.lower()
+        if re.search(r"extract|unzip", text):
+            return tr("解压固件")
+        if re.search(r"verif|tss|signature", text):
+            return tr("验证固件")
+        if re.search(r"restore|flash|writing|baseband", text):
+            return tr("写入设备")
+        if re.search(r"reboot|restart|done", text):
+            return tr("设备重启")
+        return None
+
+    def build_plan(
+        self,
+        device: DeviceInfo,
+        firmware: FirmwareInfo,
+        ipsw_path: Path,
+        mode: str,
+        verified: bool,
+    ) -> FlashPlan:
+        return FlashPlan(
+            device=device,
+            firmware=firmware,
+            ipsw_path=Path(ipsw_path),
+            mode=mode,
+            verified=verified,
+        )
+
+    def execute(self, plan: FlashPlan, on_line: Optional[LineCallback] = None) -> CommandResult:
+        """执行刷机；内部再次校验安全红线，防止调用方绕过。"""
+        if not plan.firmware.signed:
+            raise SafetyError(tr("该版本已停止签名，禁止刷机。"))
+        if not plan.verified:
+            raise SafetyError(tr("固件 SHA1 与官方不一致，禁止刷机。"))
+        if plan.mode not in (MODE_PRESERVE, MODE_ERASE):
+            raise SafetyError(tr("刷机模式无效。"))
+        if not Path(plan.ipsw_path).is_file():
+            raise FileNotFoundError(str(plan.ipsw_path))
+        if not Path(self.tool).is_file():
+            raise FileNotFoundError("idevicerestore")
+
+        args = [self.tool, "--no-prompt", "--debug"]
+        if plan.device.udid:
+            args.extend(["--udid", plan.device.udid])
+        if plan.mode == MODE_ERASE:
+            args.append("--erase")
+        args.append(str(plan.ipsw_path))
+
+        log.info("flash plan: mode=%s firmware=%s", plan.mode, plan.firmware.version)
+
+        def bridge(line: str) -> None:
+            phase = self.phase_from_line(line)
+            log.info("[idevicerestore] %s", line)
+            if phase:
+                log.info("PHASE: %s", phase)
+            if on_line:
+                on_line(line)
+
+        return self.runner.stream(args, bridge)
+
+    def rescue_retry(self, plan: FlashPlan, on_line: Optional[LineCallback] = None) -> CommandResult:
+        """失败后设备通常停留在恢复模式，可直接用同一计划重刷。"""
+        log.warning("rescue retry with same signed firmware")
+        return self.execute(plan, on_line)

@@ -1,1 +1,31 @@
-IiIi5bi46KeB6ZSZ6K+v56CB6Kej5p6Q77ya5oqKIGxpYmltb2JpbGVkZXZpY2UgLyBpZGV2aWNlcmVzdG9yZSDnmoTovpPlh7rop6Pph4rmiJDlj6/mk43kvZzlu7rorq7jgIIiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCByZQpmcm9tIHR5cGluZyBpbXBvcnQgTGlzdCwgVHVwbGUKCmZyb20gLmkxOG4gaW1wb3J0IHRyCgojICjmraPliJksIOS4reaWh+ivtOaYjumUrikKX1JVTEVTOiBMaXN0W1R1cGxlW3N0ciwgc3RyXV0gPSBbCiAgICAociJub3Qgc2lnbmVkfHNpZ25hdHVyZXx0c3MiLCAi562+5ZCN6aqM6K+B5aSx6LSl77ya6Iu55p6c5bey5YGc5q2i562+5ZCN6K+l54mI5pys77yM5oiWIFRTUyDor7fmsYLooqvmi5Lnu53jgILor7fph43mlrDmn6Xor6Llj6/liLfniYjmnKzjgIIiKSwKICAgIChyImRldmljZSBub3QgZm91bmR8bm8gZGV2aWNlfGNvdWxkIG5vdCBjb25uZWN0IiwgIuiuvuWkh+acquaJvuWIsO+8muajgOafpeaVsOaNrue6v+OAgVVTQiDlj6PkuI4gQXBwbGUgTW9iaWxlIERldmljZSBTZXJ2aWNl44CCIiksCiAgICAociJyZWNvdmVyeXxkZnUiLCAi6K6+5aSH5YGc55WZ5Zyo5oGi5aSNL0RGVSDmqKHlvI/vvJrmjIkgREZVIOaMh+WNl+mHjeaWsOi/m+WFpeaooeW8j+WQjuWGjeWIt++8jOaIlueCueOAjOmAgOWHuuaBouWkjeaooeW8j+OAjeOAgiIpLAogICAgKHIicGVybWlzc2lvbnxhY2Nlc3MgZGVuaWVkfGFkbWluaXN0cmF0b3IiLCAi5p2D6ZmQ5LiN6Laz77ya6K+35Lul566h55CG5ZGY6Lqr5Lu96L+Q6KGM5pys5bel5YW377yM5bm25qOA5p+l6amx5Yqo5p2D6ZmQ44CCIiksCiAgICAociJzaGExfGNoZWNrc3VtfG1pc21hdGNofGNvcnJ1cHQiLCAi5Zu65Lu25qCh6aqM5aSx6LSl77ya6YeN5paw5LuOIEFwcGxlIOWumOaWuSBDRE4g5LiL6L29IElQU1fvvIzli7/kvb/nlKjkv67mlLnov4fnmoTlm7rku7bjgIIiKSwKICAgIChyImJhdHRlcnl8bG93IHBvd2VyIiwgIueUtemHj+S4jei2s++8muWFheeUteiHsyAyMCUg5Lul5LiK5YaN5Yi35py644CCIiksCiAgICAociJiYXNlYmFuZHxub3IiLCAi5Z+65bim5YaZ5YWl5aSx6LSl77ya5L+d5oyB572R57uc55WF6YCa77yM6YeN5paw5Yi35py677yb6L+e57ut5aSx6LSl6K+35o+Q5Lqk6K+K5pat5pel5b+X44CCIiksCiAgICAociJ1c2J8Y29ubmVjdGlvbnxkaXNjb25uZWN0IiwgIlVTQiDov57mjqXkuK3mlq3vvJrmm7TmjaLmlbDmja7nur/lubbkvb/nlKjkuLvmnb/lkI7nva4gVVNCIOWPo++8jOmBv+WFjeS9v+eUqCBVU0IgSHVi44CCIiksCiAgICAociJiYWNrdXB8ZW5jcnlwdGVkIiwgIuWkh+S7veWksei0pe+8muiuvuWkh+WPr+iDveacquino+mUgeaIluacquS/oeS7u+atpOeUteiEke+8m+iLpeWkh+S7veWKoOWvhu+8jOivt+WFiOi+k+WFpeWkh+S7veWvhueggeOAgiIpLAogICAgKHIiYWN0aXZhdGlvbnxpY2xvdWQiLCAi5raJ5Y+K5r+A5rS76ZSB77ya5pys5bel5YW35LiN5o+Q5L6b57uV6L+H5r+A5rS76ZSB5Yqf6IO977yM6K+35L2/55SoIEFwcGxlIOWumOaWuea4oOmBk+WkhOeQhuOAgiIpLApdCgoKZGVmIGV4cGxhaW5fZXJyb3Iob3V0cHV0OiBzdHIpIC0+IHN0cjoKICAgICIiIui/lOWbnuacgOWMuemFjeeahOS4gOadoeS4reaWh++8iOaIluiLseaWh++8ieino+WGs+aWueahiOOAgiIiIgogICAgdGV4dCA9IG91dHB1dCBvciAiIgogICAgZm9yIHBhdHRlcm4sIG1lc3NhZ2UgaW4gX1JVTEVTOgogICAgICAgIGlmIHJlLnNlYXJjaChwYXR0ZXJuLCB0ZXh0LCByZS5JR05PUkVDQVNFKToKICAgICAgICAgICAgcmV0dXJuIHRyKG1lc3NhZ2UpCiAgICByZXR1cm4gdHIoIuacquaJvuWIsOWMuemFjeeahOino+WGs+aWueahiO+8jOivt+aPkOS6pCBJc3N1ZeOAgiIpCg==
+"""常见错误码解析：把 libimobiledevice / idevicerestore 的输出解释成可操作建议。"""
+
+from __future__ import annotations
+
+import re
+from typing import List, Tuple
+
+from .i18n import tr
+
+# (正则, 中文说明键)
+_RULES: List[Tuple[str, str]] = [
+    (r"not signed|signature|tss", "签名验证失败：苹果已停止签名该版本，或 TSS 请求被拒绝。请重新查询可刷版本。"),
+    (r"device not found|no device|could not connect", "设备未找到：检查数据线、USB 口与 Apple Mobile Device Service。"),
+    (r"recovery|dfu", "设备停留在恢复/DFU 模式：按 DFU 指南重新进入模式后再刷，或点「退出恢复模式」。"),
+    (r"permission|access denied|administrator", "权限不足：请以管理员身份运行本工具，并检查驱动权限。"),
+    (r"sha1|checksum|mismatch|corrupt", "固件校验失败：重新从 Apple 官方 CDN 下载 IPSW，勿使用修改过的固件。"),
+    (r"battery|low power", "电量不足：充电至 20% 以上再刷机。"),
+    (r"baseband|nor", "基带写入失败：保持网络畅通，重新刷机；连续失败请提交诊断日志。"),
+    (r"usb|connection|disconnect", "USB 连接中断：更换数据线并使用主板后置 USB 口，避免使用 USB Hub。"),
+    (r"backup|encrypted", "备份失败：设备可能未解锁或未信任此电脑；若备份加密，请先输入备份密码。"),
+    (r"activation|icloud", "涉及激活锁：本工具不提供绕过激活锁功能，请使用 Apple 官方渠道处理。"),
+]
+
+
+def explain_error(output: str) -> str:
+    """返回最匹配的一条中文（或英文）解决方案。"""
+    text = output or ""
+    for pattern, message in _RULES:
+        if re.search(pattern, text, re.IGNORECASE):
+            return tr(message)
+    return tr("未找到匹配的解决方案，请提交 Issue。")

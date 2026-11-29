@@ -1,1 +1,53 @@
-IyBERlUgR3VpZGUKClvkuK3mloddKERGVeW8leWvvOaMh+WNly5tZCkgfCBFbmdsaXNoCgo+IERGVSAoRGV2aWNlIEZpcm13YXJlIFVwZGF0ZSkgbW9kZSBpcyB1c2VkIGZvciBsb3ctbGV2ZWwgcmVjb3Zlcnkgd2hlbiBhIGRldmljZSBjYW5ub3QgYm9vdCBub3JtYWxseS4gVGhlIHNjcmVlbiBtdXN0IHN0YXkgKipjb21wbGV0ZWx5IGJsYWNrKiouIElmIHRoZSBBcHBsZSBsb2dvIGFwcGVhcnMsIERGVSB3YXMgbm90IGVudGVyZWQuCgojIyBCZWZvcmUgWW91IFN0YXJ0CgoxLiBQb3dlciBvZmYgdGhlIGRldmljZS4KMi4gQ29ubmVjdCBpdCB3aXRoIGFuIG9yaWdpbmFsIG9yIE1GaS1jZXJ0aWZpZWQgY2FibGUuCjMuIEVuc3VyZSBBcHBsZSBNb2JpbGUgRGV2aWNlIFNlcnZpY2UgaXMgcnVubmluZy4KNC4gT3BlbiB0aGUgKipEZXZpY2UgJiBEcml2ZXJzKiogdGFiIHRvIHdhdGNoIHRoZSBtb2RlIGNoYW5nZS4KCiMjIGlQaG9uZSA4IGFuZCBOZXdlciAoWCAvIFhTIC8gMTEgLyAxMiAvIDEzIC8gMTQgLyAxNSAvIDE2IHNlcmllcykKCjEuIFBvd2VyIG9mZi4KMi4gUXVpY2tseSBwcmVzcyBhbmQgcmVsZWFzZSAqKlZvbHVtZSBVcCoqLgozLiBRdWlja2x5IHByZXNzIGFuZCByZWxlYXNlICoqVm9sdW1lIERvd24qKi4KNC4gSW1tZWRpYXRlbHkgaG9sZCB0aGUgKipTaWRlIGJ1dHRvbioqIGFuZCBkbyBub3QgcmVsZWFzZS4KNS4gS2VlcCBob2xkaW5nIHVudGlsIHRoZSBzY3JlZW4gc3RheXMgYmxhY2sgYW5kIHRoZSB0b29sIHNob3dzICoqREZVIG1vZGUqKi4KCj4gSWYgdGhlIEFwcGxlIGxvZ28gYXBwZWFycywgeW91IGhlbGQgdGhlIFNpZGUgYnV0dG9uIHRvbyBsb25nLiBTdGFydCBhZ2FpbiBmcm9tIHN0ZXAgMS4KCiMjIGlQaG9uZSA3IC8gNyBQbHVzCgoxLiBQb3dlciBvZmYuCjIuIEhvbGQgKipWb2x1bWUgRG93bioqIGFuZCB0aGUgKipTaWRlIGJ1dHRvbioqIHRvZ2V0aGVyLgozLiBBcyBzb29uIGFzIHRoZSBzY3JlZW4gZ29lcyBibGFjaywgKipyZWxlYXNlIHRoZSBTaWRlIGJ1dHRvbioqIGFuZCBrZWVwIGhvbGRpbmcgVm9sdW1lIERvd24gZm9yIGFib3V0IDUgc2Vjb25kcy4KNC4gUmVsZWFzZSB3aGVuIHRoZSB0b29sIHNob3dzICoqREZVIG1vZGUqKi4KCiMjIGlQaG9uZSA2cyBhbmQgRWFybGllciAoaW5jbHVkaW5nIGlQaG9uZSBTRSAxc3QgZ2VuKQoKMS4gUG93ZXIgb2ZmLgoyLiBIb2xkICoqSG9tZSoqIGFuZCB0aGUgU2lkZSAob3IgVG9wKSBidXR0b24gdG9nZXRoZXIgZm9yIDEwIHNlY29uZHMuCjMuIFJlbGVhc2UgdGhlIFNpZGUgKG9yIFRvcCkgYnV0dG9uIGFuZCBrZWVwIGhvbGRpbmcgSG9tZSBmb3IgYWJvdXQgNSBzZWNvbmRzLgo0LiBSZWxlYXNlIEhvbWUgd2hlbiB0aGUgdG9vbCBzaG93cyAqKkRGVSBtb2RlKiouCgojIyBpUGFkIE5vdGVzCgppUGFkcyB3aXRoIGEgSG9tZSBidXR0b24gZm9sbG93IHRoZSBpUGhvbmUgNnMgcHJvY2VkdXJlLiBIb21lLWJ1dHRvbi1sZXNzIGlQYWQgUHJvIC8gaVBhZCBBaXIgNCBhbmQgbmV3ZXIgZm9sbG93IHRoZSBpUGhvbmUgOCBwcm9jZWR1cmUuCgojIyBBZnRlciBFbnRlcmluZyBERlUKCjEuIFJldHVybiB0byAqKkZpcm13YXJlICYgU2lnbmluZyoqIGFuZCBwaWNrIGEgc3RpbGwtc2lnbmVkIG9mZmljaWFsIHZlcnNpb24uCjIuIEJ1aWxkIGEgcGxhbiBvbiB0aGUgKipGbGFzaCoqIHRhYiBhbmQgc3RhcnQgZmxhc2hpbmcuCjMuIFRoZSBkZXZpY2UgcmVib290cyBhdXRvbWF0aWNhbGx5IHdoZW4gZmluaXNoZWQuCgojIyBUcm91Ymxlc2hvb3RpbmcKCi0gKipUb29sIHN0aWxsIHNob3dzIG5vdCBjb25uZWN0ZWQqKjogdHJ5IGFub3RoZXIgY2FibGUgYW5kIFVTQiBwb3J0OyByZWluc3RhbGwgdGhlIEFwcGxlIGRyaXZlci4KLSAqKlNjcmVlbiBsaWdodHMgdXAgd2l0aCBBcHBsZSBsb2dvKio6IERGVSB3YXMgbm90IGVudGVyZWQ7IHJlcGVhdCB0aGUgc3RlcHMuCi0gKippcmVjb3ZlcnkgcGVybWlzc2lvbiBlcnJvcioqOiBydW4gdGhlIHRvb2wgYXMgQWRtaW5pc3RyYXRvci4KLSAqKkRGVSBidXQgZmxhc2hpbmcgZmFpbHMqKjogY29uZmlybSB0aGUgZmlybXdhcmUgaXMgc3RpbGwgc2lnbmVkIGFuZCBpdHMgU0hBMSBtYXRjaGVzIEFwcGxlJ3Mgb2ZmaWNpYWwgdmFsdWUuCg==
+# DFU Guide
+
+[中文](DFU引导指南.md) | English
+
+> DFU (Device Firmware Update) mode is used for low-level recovery when a device cannot boot normally. The screen must stay **completely black**. If the Apple logo appears, DFU was not entered.
+
+## Before You Start
+
+1. Power off the device.
+2. Connect it with an original or MFi-certified cable.
+3. Ensure Apple Mobile Device Service is running.
+4. Open the **Device & Drivers** tab to watch the mode change.
+
+## iPhone 8 and Newer (X / XS / 11 / 12 / 13 / 14 / 15 / 16 series)
+
+1. Power off.
+2. Quickly press and release **Volume Up**.
+3. Quickly press and release **Volume Down**.
+4. Immediately hold the **Side button** and do not release.
+5. Keep holding until the screen stays black and the tool shows **DFU mode**.
+
+> If the Apple logo appears, you held the Side button too long. Start again from step 1.
+
+## iPhone 7 / 7 Plus
+
+1. Power off.
+2. Hold **Volume Down** and the **Side button** together.
+3. As soon as the screen goes black, **release the Side button** and keep holding Volume Down for about 5 seconds.
+4. Release when the tool shows **DFU mode**.
+
+## iPhone 6s and Earlier (including iPhone SE 1st gen)
+
+1. Power off.
+2. Hold **Home** and the Side (or Top) button together for 10 seconds.
+3. Release the Side (or Top) button and keep holding Home for about 5 seconds.
+4. Release Home when the tool shows **DFU mode**.
+
+## iPad Notes
+
+iPads with a Home button follow the iPhone 6s procedure. Home-button-less iPad Pro / iPad Air 4 and newer follow the iPhone 8 procedure.
+
+## After Entering DFU
+
+1. Return to **Firmware & Signing** and pick a still-signed official version.
+2. Build a plan on the **Flash** tab and start flashing.
+3. The device reboots automatically when finished.
+
+## Troubleshooting
+
+- **Tool still shows not connected**: try another cable and USB port; reinstall the Apple driver.
+- **Screen lights up with Apple logo**: DFU was not entered; repeat the steps.
+- **irecovery permission error**: run the tool as Administrator.
+- **DFU but flashing fails**: confirm the firmware is still signed and its SHA1 matches Apple's official value.

@@ -1,1 +1,152 @@
-IiIi5Zu65Lu2566h55CG77ya562+5ZCN54q25oCB5p+l6K+i44CBQXBwbGUgQ0ROIOS4i+i9veOAgVNIQTEg5qCh6aqM44CCCgrlkIjop4Tor7TmmI7vvJoKLSDnrb7lkI3lhYPmlbDmja7mnaXoh6rlhazlvIDnmoQgaXBzdy5tZSDmjqXlj6PvvIzku4XnlKjkuo7liKTmlq0gQXBwbGUg5piv5ZCm5LuN5Zyo562+5ZCN77ybCi0g5Zu65Lu25LiL6L295Zyw5Z2A5b+F6aG75oyH5ZCRIEFwcGxlIOWumOaWuSBDRE7vvJsKLSDmnKzlt6XlhbfkuI3miZjnrqHjgIHkuI3kv67mlLnjgIHkuI3nlJ/miJDku7vkvZUgSVBTV++8jOS7heWBmuS4i+i9veS4juagoemqjOOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBqc29uCmltcG9ydCB0aW1lCmltcG9ydCB1cmxsaWIucGFyc2UKaW1wb3J0IHVybGxpYi5yZXF1ZXN0CmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB0eXBpbmcgaW1wb3J0IENhbGxhYmxlLCBMaXN0LCBPcHRpb25hbCwgVHVwbGUKCmZyb20gLi51dGlscyBpbXBvcnQgcGF0aHMKZnJvbSAuLnV0aWxzLmNoZWNrc3VtIGltcG9ydCB2ZXJpZnlfaGFzaApmcm9tIC4udXRpbHMubG9nZ2VyIGltcG9ydCBnZXRfbG9nZ2VyCgpsb2cgPSBnZXRfbG9nZ2VyKCJmaXJtd2FyZSIpCgpTSUdOSU5HX0FQSSA9ICJodHRwczovL2FwaS5pcHN3Lm1lL3Y0L2RldmljZS97aWRlbnRpZmllcn0/dHlwZT1pcHN3IgpVU0VSX0FHRU5UID0gImlPUy1GbGFzaC1Ub29sLzEuMCAob3BlbiBzb3VyY2U7IG9mZmljaWFsIElQU1cgb25seSkiClByb2dyZXNzQ2FsbGJhY2sgPSBDYWxsYWJsZVtbaW50LCBpbnQsIGZsb2F0XSwgTm9uZV0KCkFQUExFX0hPU1RTID0gKCJhcHBsZS5jb20iLCAiY2RuLWFwcGxlLmNvbSIpCgoKQGRhdGFjbGFzcwpjbGFzcyBGaXJtd2FyZUluZm86CiAgICAiIiLkuIDmnaHlrpjmlrnlm7rku7borrDlvZXjgIIiIiIKCiAgICBpZGVudGlmaWVyOiBzdHIKICAgIHZlcnNpb246IHN0cgogICAgYnVpbGQ6IHN0cgogICAgdXJsOiBzdHIKICAgIHNoYTE6IHN0cgogICAgc2l6ZTogaW50CiAgICBzaWduZWQ6IGJvb2wKCiAgICBAcHJvcGVydHkKICAgIGRlZiBmaWxlbmFtZShzZWxmKSAtPiBzdHI6CiAgICAgICAgcmV0dXJuIHNlbGYudXJsLnJzcGxpdCgiLyIsIDEpWy0xXSBvciBmIntzZWxmLmlkZW50aWZpZXJ9X3tzZWxmLnZlcnNpb259Lmlwc3ciCgoKZGVmIGlzX29mZmljaWFsX3VybCh1cmw6IHN0cikgLT4gYm9vbDoKICAgICIiIuS7heaOpeWPlyBBcHBsZSDlrpjmlrkgQ0ROIOWfn+WQje+8jOmYsuatouesrOS4ieaWueWbuuS7tua3t+WFpeOAgiIiIgogICAgdHJ5OgogICAgICAgIGhvc3QgPSB1cmxsaWIucGFyc2UudXJscGFyc2UodXJsKS5ob3N0bmFtZSBvciAiIgogICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICByZXR1cm4gYW55KGhvc3QgPT0gc3VmZml4IG9yIGhvc3QuZW5kc3dpdGgoIi4iICsgc3VmZml4KSBmb3Igc3VmZml4IGluIEFQUExFX0hPU1RTKQoKCmNsYXNzIEZpcm13YXJlTWFuYWdlcjoKICAgICIiIuetvuWQjeafpeivoiArIOWumOaWueWbuuS7tuS4i+i9vSArIOagoemqjOOAgiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCB0aW1lb3V0OiBpbnQgPSAzMCkgLT4gTm9uZToKICAgICAgICBzZWxmLnRpbWVvdXQgPSB0aW1lb3V0CgogICAgZGVmIHF1ZXJ5X3NpZ25lZChzZWxmLCBpZGVudGlmaWVyOiBzdHIpIC0+IExpc3RbRmlybXdhcmVJbmZvXToKICAgICAgICAiIiLliJflh7rlvZPliY3mnLrlnovku43ooqsgQXBwbGUg562+5ZCN55qE5a6Y5pa554mI5pys44CCIiIiCiAgICAgICAgaWYgbm90IGlkZW50aWZpZXI6CiAgICAgICAgICAgIHJldHVybiBbXQogICAgICAgIHVybCA9IFNJR05JTkdfQVBJLmZvcm1hdChpZGVudGlmaWVyPXVybGxpYi5wYXJzZS5xdW90ZShpZGVudGlmaWVyLCBzYWZlPSIiKSkKICAgICAgICByZXF1ZXN0ID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCgKICAgICAgICAgICAgdXJsLCBoZWFkZXJzPXsiVXNlci1BZ2VudCI6IFVTRVJfQUdFTlQsICJBY2NlcHQiOiAiYXBwbGljYXRpb24vanNvbiJ9CiAgICAgICAgKQogICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXF1ZXN0LCB0aW1lb3V0PXNlbGYudGltZW91dCkgYXMgcmVzcG9uc2U6CiAgICAgICAgICAgIHBheWxvYWQgPSBqc29uLmxvYWRzKHJlc3BvbnNlLnJlYWQoKS5kZWNvZGUoInV0Zi04IikpCiAgICAgICAgZmlybXdhcmVzOiBMaXN0W0Zpcm13YXJlSW5mb10gPSBbXQogICAgICAgIGZvciBpdGVtIGluIHBheWxvYWQuZ2V0KCJmaXJtd2FyZXMiLCBbXSk6CiAgICAgICAgICAgIGRvd25sb2FkX3VybCA9IGl0ZW0uZ2V0KCJ1cmwiLCAiIikKICAgICAgICAgICAgaWYgbm90IGl0ZW0uZ2V0KCJzaWduZWQiKSBvciBub3QgaXNfb2ZmaWNpYWxfdXJsKGRvd25sb2FkX3VybCk6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBmaXJtd2FyZXMuYXBwZW5kKAogICAgICAgICAgICAgICAgRmlybXdhcmVJbmZvKAogICAgICAgICAgICAgICAgICAgIGlkZW50aWZpZXI9aWRlbnRpZmllciwKICAgICAgICAgICAgICAgICAgICB2ZXJzaW9uPWl0ZW0uZ2V0KCJ2ZXJzaW9uIiwgIiIpLAogICAgICAgICAgICAgICAgICAgIGJ1aWxkPWl0ZW0uZ2V0KCJidWlsZGlkIiwgIiIpLAogICAgICAgICAgICAgICAgICAgIHVybD1kb3dubG9hZF91cmwsCiAgICAgICAgICAgICAgICAgICAgc2hhMT0oaXRlbS5nZXQoInNoYTEiKSBvciAiIikubG93ZXIoKSwKICAgICAgICAgICAgICAgICAgICBzaXplPWludChpdGVtLmdldCgic2l6ZSIpIG9yIDApLAogICAgICAgICAgICAgICAgICAgIHNpZ25lZD1UcnVlLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgbG9nLmluZm8oInNpZ25lZCBmaXJtd2FyZXMgZm9yICVzOiAlcyIsIGlkZW50aWZpZXIsIFtmLnZlcnNpb24gZm9yIGYgaW4gZmlybXdhcmVzXSkKICAgICAgICByZXR1cm4gZmlybXdhcmVzCgogICAgZGVmIHZlcmlmeV9sb2NhbChzZWxmLCBwYXRoOiBQYXRoLCBleHBlY3RlZF9zaGExOiBzdHIpIC0+IFR1cGxlW2Jvb2wsIHN0cl06CiAgICAgICAgIiIi5qCh6aqM5pys5ZywIElQU1cg55qEIFNIQTEg5piv5ZCm5LiO5a6Y5pa55LiA6Ie044CCIiIiCiAgICAgICAgcmV0dXJuIHZlcmlmeV9oYXNoKFBhdGgocGF0aCksIGV4cGVjdGVkX3NoYTEsICJzaGExIikKCiAgICBkZWYgaW1wb3J0X2xvY2FsKHNlbGYsIHBhdGg6IFBhdGgsIGV4cGVjdGVkX3NoYTE6IHN0ciA9ICIiKSAtPiBUdXBsZVtGaXJtd2FyZUluZm8sIGJvb2xdOgogICAgICAgICIiIuWvvOWFpeacrOWcsCBJUFNX77yb6L+U5Zue5Zu65Lu25L+h5oGv5LiO5qCh6aqM57uT5p6c44CCIiIiCiAgICAgICAgZmlsZV9wYXRoID0gUGF0aChwYXRoKQogICAgICAgIG9rLCBhY3R1YWwgPSBzZWxmLnZlcmlmeV9sb2NhbChmaWxlX3BhdGgsIGV4cGVjdGVkX3NoYTEpCiAgICAgICAgaW5mbyA9IEZpcm13YXJlSW5mbygKICAgICAgICAgICAgaWRlbnRpZmllcj0iIiwKICAgICAgICAgICAgdmVyc2lvbj1maWxlX3BhdGguc3RlbSwKICAgICAgICAgICAgYnVpbGQ9IiIsCiAgICAgICAgICAgIHVybD1maWxlX3BhdGgucmVzb2x2ZSgpLmFzX3VyaSgpLAogICAgICAgICAgICBzaGExPWFjdHVhbCwKICAgICAgICAgICAgc2l6ZT1maWxlX3BhdGguc3RhdCgpLnN0X3NpemUsCiAgICAgICAgICAgIHNpZ25lZD1GYWxzZSwKICAgICAgICApCiAgICAgICAgcmV0dXJuIGluZm8sIG9rCgogICAgZGVmIGRvd25sb2FkKAogICAgICAgIHNlbGYsCiAgICAgICAgZmlybXdhcmU6IEZpcm13YXJlSW5mbywKICAgICAgICBkZXN0aW5hdGlvbjogT3B0aW9uYWxbUGF0aF0gPSBOb25lLAogICAgICAgIHByb2dyZXNzOiBPcHRpb25hbFtQcm9ncmVzc0NhbGxiYWNrXSA9IE5vbmUsCiAgICApIC0+IFBhdGg6CiAgICAgICAgIiIi5LuOIEFwcGxlIENETiDkuIvovb3lm7rku7bvvIzovrnkuIvovb3ovrnorqHnrpcgU0hBMe+8jOWksei0peWNs+WIoOmZpOaui+eJh+OAgiIiIgogICAgICAgIGlmIG5vdCBpc19vZmZpY2lhbF91cmwoZmlybXdhcmUudXJsKToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiT25seSBBcHBsZSBvZmZpY2lhbCBDRE4gVVJMcyBhcmUgYWxsb3dlZCIpCiAgICAgICAgdGFyZ2V0X2RpciA9IFBhdGgoZGVzdGluYXRpb24pIGlmIGRlc3RpbmF0aW9uIGVsc2UgcGF0aHMuZG93bmxvYWRzX2RpcigpCiAgICAgICAgdGFyZ2V0X2Rpci5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgdGFyZ2V0ID0gdGFyZ2V0X2RpciAvIGZpcm13YXJlLmZpbGVuYW1lCiAgICAgICAgcGFydGlhbCA9IHRhcmdldC53aXRoX3N1ZmZpeCh0YXJnZXQuc3VmZml4ICsgIi5wYXJ0IikKICAgICAgICByZXF1ZXN0ID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCgKICAgICAgICAgICAgZmlybXdhcmUudXJsLCBoZWFkZXJzPXsiVXNlci1BZ2VudCI6IFVTRVJfQUdFTlR9CiAgICAgICAgKQogICAgICAgIGRvd25sb2FkZWQgPSAwCiAgICAgICAgc3RhcnRlZCA9IHRpbWUubW9ub3RvbmljKCkKICAgICAgICB0cnk6CiAgICAgICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXF1ZXN0LCB0aW1lb3V0PXNlbGYudGltZW91dCkgYXMgcmVzcG9uc2UsIHBhcnRpYWwub3Blbigid2IiKSBhcyBoYW5kbGU6CiAgICAgICAgICAgICAgICB0b3RhbCA9IGludChyZXNwb25zZS5oZWFkZXJzLmdldCgiQ29udGVudC1MZW5ndGgiKSBvciBmaXJtd2FyZS5zaXplIG9yIDApCiAgICAgICAgICAgICAgICB3aGlsZSBUcnVlOgogICAgICAgICAgICAgICAgICAgIGNodW5rID0gcmVzcG9uc2UucmVhZCgxMDI0ICogMTAyNCkKICAgICAgICAgICAgICAgICAgICBpZiBub3QgY2h1bms6CiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICAgICAgaGFuZGxlLndyaXRlKGNodW5rKQogICAgICAgICAgICAgICAgICAgIGRvd25sb2FkZWQgKz0gbGVuKGNodW5rKQogICAgICAgICAgICAgICAgICAgIGVsYXBzZWQgPSBtYXgodGltZS5tb25vdG9uaWMoKSAtIHN0YXJ0ZWQsIDAuMDAxKQogICAgICAgICAgICAgICAgICAgIHNwZWVkID0gZG93bmxvYWRlZCAvIGVsYXBzZWQKICAgICAgICAgICAgICAgICAgICBpZiBwcm9ncmVzczoKICAgICAgICAgICAgICAgICAgICAgICAgcHJvZ3Jlc3MoZG93bmxvYWRlZCwgdG90YWwsIHNwZWVkKQogICAgICAgICAgICBvaywgYWN0dWFsID0gdmVyaWZ5X2hhc2gocGFydGlhbCwgZmlybXdhcmUuc2hhMSwgInNoYTEiKQogICAgICAgICAgICBpZiBmaXJtd2FyZS5zaGExIGFuZCBub3Qgb2s6CiAgICAgICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiU0hBMSBtaXNtYXRjaDogZXhwZWN0ZWQge2Zpcm13YXJlLnNoYTF9LCBnb3Qge2FjdHVhbH0iKQogICAgICAgICAgICBwYXJ0aWFsLnJlcGxhY2UodGFyZ2V0KQogICAgICAgICAgICBsb2cuaW5mbygiZG93bmxvYWRlZCAlcyAoJXMgYnl0ZXMpIiwgdGFyZ2V0Lm5hbWUsIGRvd25sb2FkZWQpCiAgICAgICAgICAgIHJldHVybiB0YXJnZXQKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBpZiBwYXJ0aWFsLmV4aXN0cygpOgogICAgICAgICAgICAgICAgcGFydGlhbC51bmxpbmsoKQogICAgICAgICAgICByYWlzZQo=
+"""固件管理：签名状态查询、Apple CDN 下载、SHA1 校验。
+
+合规说明：
+- 签名元数据来自公开的 ipsw.me 接口，仅用于判断 Apple 是否仍在签名；
+- 固件下载地址必须指向 Apple 官方 CDN；
+- 本工具不托管、不修改、不生成任何 IPSW，仅做下载与校验。
+"""
+
+from __future__ import annotations
+
+import json
+import time
+import urllib.parse
+import urllib.request
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Callable, List, Optional, Tuple
+
+from ..utils import paths
+from ..utils.checksum import verify_hash
+from ..utils.logger import get_logger
+
+log = get_logger("firmware")
+
+SIGNING_API = "https://api.ipsw.me/v4/device/{identifier}?type=ipsw"
+USER_AGENT = "iOS-Flash-Tool/1.0 (open source; official IPSW only)"
+ProgressCallback = Callable[[int, int, float], None]
+
+APPLE_HOSTS = ("apple.com", "cdn-apple.com")
+
+
+@dataclass
+class FirmwareInfo:
+    """一条官方固件记录。"""
+
+    identifier: str
+    version: str
+    build: str
+    url: str
+    sha1: str
+    size: int
+    signed: bool
+
+    @property
+    def filename(self) -> str:
+        return self.url.rsplit("/", 1)[-1] or f"{self.identifier}_{self.version}.ipsw"
+
+
+def is_official_url(url: str) -> bool:
+    """仅接受 Apple 官方 CDN 域名，防止第三方固件混入。"""
+    try:
+        host = urllib.parse.urlparse(url).hostname or ""
+    except ValueError:
+        return False
+    return any(host == suffix or host.endswith("." + suffix) for suffix in APPLE_HOSTS)
+
+
+class FirmwareManager:
+    """签名查询 + 官方固件下载 + 校验。"""
+
+    def __init__(self, timeout: int = 30) -> None:
+        self.timeout = timeout
+
+    def query_signed(self, identifier: str) -> List[FirmwareInfo]:
+        """列出当前机型仍被 Apple 签名的官方版本。"""
+        if not identifier:
+            return []
+        url = SIGNING_API.format(identifier=urllib.parse.quote(identifier, safe=""))
+        request = urllib.request.Request(
+            url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"}
+        )
+        with urllib.request.urlopen(request, timeout=self.timeout) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+        firmwares: List[FirmwareInfo] = []
+        for item in payload.get("firmwares", []):
+            download_url = item.get("url", "")
+            if not item.get("signed") or not is_official_url(download_url):
+                continue
+            firmwares.append(
+                FirmwareInfo(
+                    identifier=identifier,
+                    version=item.get("version", ""),
+                    build=item.get("buildid", ""),
+                    url=download_url,
+                    sha1=(item.get("sha1") or "").lower(),
+                    size=int(item.get("size") or 0),
+                    signed=True,
+                )
+            )
+        log.info("signed firmwares for %s: %s", identifier, [f.version for f in firmwares])
+        return firmwares
+
+    def verify_local(self, path: Path, expected_sha1: str) -> Tuple[bool, str]:
+        """校验本地 IPSW 的 SHA1 是否与官方一致。"""
+        return verify_hash(Path(path), expected_sha1, "sha1")
+
+    def import_local(self, path: Path, expected_sha1: str = "") -> Tuple[FirmwareInfo, bool]:
+        """导入本地 IPSW；返回固件信息与校验结果。"""
+        file_path = Path(path)
+        ok, actual = self.verify_local(file_path, expected_sha1)
+        info = FirmwareInfo(
+            identifier="",
+            version=file_path.stem,
+            build="",
+            url=file_path.resolve().as_uri(),
+            sha1=actual,
+            size=file_path.stat().st_size,
+            signed=False,
+        )
+        return info, ok
+
+    def download(
+        self,
+        firmware: FirmwareInfo,
+        destination: Optional[Path] = None,
+        progress: Optional[ProgressCallback] = None,
+    ) -> Path:
+        """从 Apple CDN 下载固件，边下载边计算 SHA1，失败即删除残片。"""
+        if not is_official_url(firmware.url):
+            raise ValueError("Only Apple official CDN URLs are allowed")
+        target_dir = Path(destination) if destination else paths.downloads_dir()
+        target_dir.mkdir(parents=True, exist_ok=True)
+        target = target_dir / firmware.filename
+        partial = target.with_suffix(target.suffix + ".part")
+        request = urllib.request.Request(
+            firmware.url, headers={"User-Agent": USER_AGENT}
+        )
+        downloaded = 0
+        started = time.monotonic()
+        try:
+            with urllib.request.urlopen(request, timeout=self.timeout) as response, partial.open("wb") as handle:
+                total = int(response.headers.get("Content-Length") or firmware.size or 0)
+                while True:
+                    chunk = response.read(1024 * 1024)
+                    if not chunk:
+                        break
+                    handle.write(chunk)
+                    downloaded += len(chunk)
+                    elapsed = max(time.monotonic() - started, 0.001)
+                    speed = downloaded / elapsed
+                    if progress:
+                        progress(downloaded, total, speed)
+            ok, actual = verify_hash(partial, firmware.sha1, "sha1")
+            if firmware.sha1 and not ok:
+                raise ValueError(f"SHA1 mismatch: expected {firmware.sha1}, got {actual}")
+            partial.replace(target)
+            log.info("downloaded %s (%s bytes)", target.name, downloaded)
+            return target
+        except Exception:
+            if partial.exists():
+                partial.unlink()
+            raise

@@ -1,1 +1,74 @@
-IiIiREZVIOaooeW8j+WbvuaWh+WIhuatpeW8leWvvO+8iOaWh+acrOeJiO+8jOmaj+eVjOmdouivreiogOWIh+aNou+8ieOAgiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKZnJvbSB0eXBpbmcgaW1wb3J0IERpY3QsIExpc3QsIFR1cGxlCgpmcm9tIFB5UXQ1LlF0V2lkZ2V0cyBpbXBvcnQgUUNvbWJvQm94LCBRTGFiZWwsIFFUZXh0QnJvd3NlciwgUVZCb3hMYXlvdXQsIFFXaWRnZXQKCmZyb20gLi51dGlscy5pMThuIGltcG9ydCB0cgoKIyDkv53lrZjkuK3mlofljp/mlofkvZzkuLrplK7vvIzmuLLmn5Pml7blho3nv7vor5HvvIzpgb/lhY0gaW1wb3J0IOaXtuaKiuivreiogOWGu+e7k+OAggpfRkFNSUxJRVM6IExpc3RbVHVwbGVbc3RyLCBzdHJdXSA9IFsKICAgICgiaXBob25lOCIsICJpUGhvbmUgOCDlj4rmm7TmlrDmnLrlnosiKSwKICAgICgiaXBob25lNyIsICJpUGhvbmUgNyAvIDcgUGx1cyIpLAogICAgKCJpcGhvbmU2cyIsICJpUGhvbmUgNnMg5Y+K5pu05pep5py65Z6LIiksCl0KCl9TVEVQUzogRGljdFtzdHIsIExpc3Rbc3RyXV0gPSB7CiAgICAiaXBob25lOCI6IFsKICAgICAgICAiMS4g5YWz6Zet6K6+5aSH44CCIiwKICAgICAgICAiMi4g5b+r6YCf5oyJ5LiL5bm25p2+5byA44CM6Z+z6YePICvjgI3jgIIiLAogICAgICAgICIzLiDlv6vpgJ/mjInkuIvlubbmnb7lvIDjgIzpn7Pph48gLeOAjeOAgiIsCiAgICAgICAgIjQuIOmVv+aMieS+p+i+ueaMiemSru+8jOebtOWIsOW3peWFt+ivhuWIq+WIsCBERlUg5qih5byP44CCIiwKICAgICAgICAiNS4g5bGP5bmV5bqU5L+d5oyB5YWo6buR77yb6Iul5Ye6546wIEFwcGxlIExvZ2/vvIzor7fph43mlrDmk43kvZzjgIIiLAogICAgXSwKICAgICJpcGhvbmU3IjogWwogICAgICAgICIxLiDlhbPpl63orr7lpIfjgIIiLAogICAgICAgICIyLiDlkIzml7bplb/mjInjgIzpn7Pph48gLeOAjeS4juS+p+i+ueaMiemSruOAgiIsCiAgICAgICAgIjMuIOWxj+W5leWPmOm7keWQjueri+WNs+advuW8gOS+p+i+ueaMiemSru+8jOe7p+e7reaMieS9j+OAjOmfs+mHjyAt44CN57qmIDUg56eS44CCIiwKICAgICAgICAiNC4g5bGP5bmV5bqU5L+d5oyB5YWo6buR77yb6Iul5Ye6546wIEFwcGxlIExvZ2/vvIzor7fph43mlrDmk43kvZzjgIIiLAogICAgXSwKICAgICJpcGhvbmU2cyI6IFsKICAgICAgICAiMS4g5YWz6Zet6K6+5aSH44CCIiwKICAgICAgICAiMi4g5ZCM5pe26ZW/5oyJIEhvbWUg6ZSu5LiO5L6n6L6577yI5oiW6aG26YOo77yJ5oyJ6ZKuIDEwIOenkuOAgiIsCiAgICAgICAgIjMuIOadvuW8gOS+p+i+ue+8iOaIlumhtumDqO+8ieaMiemSru+8jOe7p+e7reaMieS9jyBIb21lIOmUrue6piA1IOenkuOAgiIsCiAgICAgICAgIjQuIOWxj+W5leW6lOS/neaMgeWFqOm7ke+8m+iLpeWHuueOsCBBcHBsZSBMb2dv77yM6K+36YeN5paw5pON5L2c44CCIiwKICAgIF0sCn0KCgpjbGFzcyBEZnVHdWlkZShRV2lkZ2V0KToKICAgICIiIuaMieacuuWei+ezu+WIl+WxleekuiBERlUg6L+b5YWl5q2l6aqk44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHBhcmVudDogUVdpZGdldCB8IE5vbmUgPSBOb25lKSAtPiBOb25lOgogICAgICAgIHN1cGVyKCkuX19pbml0X18ocGFyZW50KQogICAgICAgIHNlbGYuZmFtaWx5X2NvbWJvID0gUUNvbWJvQm94KHNlbGYpCiAgICAgICAgZm9yIGtleSwgbGFiZWwgaW4gX0ZBTUlMSUVTOgogICAgICAgICAgICBzZWxmLmZhbWlseV9jb21iby5hZGRJdGVtKHRyKGxhYmVsKSwga2V5KQogICAgICAgIHNlbGYuaGludCA9IFFMYWJlbCh0cigiREZVIOi/m+WFpeatpemqpOS8mumaj+acuuWei+WPmOWMlu+8jOivt+S4peagvOaMieWbvuekuuaTjeS9nOOAgiIpKQogICAgICAgIHNlbGYuaGludC5zZXRXb3JkV3JhcChUcnVlKQogICAgICAgIHNlbGYudmlldyA9IFFUZXh0QnJvd3NlcihzZWxmKQogICAgICAgIHNlbGYuZmFtaWx5X2NvbWJvLmN1cnJlbnRJbmRleENoYW5nZWQuY29ubmVjdChzZWxmLnJlbmRlcikKICAgICAgICBsYXlvdXQgPSBRVkJveExheW91dChzZWxmKQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoc2VsZi5oaW50KQogICAgICAgIGxheW91dC5hZGRXaWRnZXQoc2VsZi5mYW1pbHlfY29tYm8pCiAgICAgICAgbGF5b3V0LmFkZFdpZGdldChzZWxmLnZpZXcpCiAgICAgICAgc2VsZi5yZW5kZXIoKQoKICAgIGRlZiByZW5kZXIoc2VsZikgLT4gTm9uZToKICAgICAgICBrZXkgPSBzZWxmLmZhbWlseV9jb21iby5jdXJyZW50RGF0YSgpIG9yICJpcGhvbmU4IgogICAgICAgIHNlbGYudmlldy5zZXRQbGFpblRleHQoIlxuXG4iLmpvaW4odHIoc3RlcCkgZm9yIHN0ZXAgaW4gX1NURVBTLmdldChrZXksIFtdKSkpCgogICAgZGVmIHJlZnJlc2hfdGV4dChzZWxmKSAtPiBOb25lOgogICAgICAgICIiIuivreiogOWIh+aNouaXtumHjeW7uuaOp+S7tu+8jOS/neivgeatpemqpOaWh+acrOWQjOatpeOAgiIiIgogICAgICAgIGN1cnJlbnQgPSBzZWxmLmZhbWlseV9jb21iby5jdXJyZW50RGF0YSgpCiAgICAgICAgc2VsZi5mYW1pbHlfY29tYm8uYmxvY2tTaWduYWxzKFRydWUpCiAgICAgICAgc2VsZi5mYW1pbHlfY29tYm8uY2xlYXIoKQogICAgICAgIGZvciBrZXksIGxhYmVsIGluIF9GQU1JTElFUzoKICAgICAgICAgICAgc2VsZi5mYW1pbHlfY29tYm8uYWRkSXRlbSh0cihsYWJlbCksIGtleSkKICAgICAgICBpbmRleCA9IHNlbGYuZmFtaWx5X2NvbWJvLmZpbmREYXRhKGN1cnJlbnQpCiAgICAgICAgc2VsZi5mYW1pbHlfY29tYm8uc2V0Q3VycmVudEluZGV4KG1heChpbmRleCwgMCkpCiAgICAgICAgc2VsZi5mYW1pbHlfY29tYm8uYmxvY2tTaWduYWxzKEZhbHNlKQogICAgICAgIHNlbGYuaGludC5zZXRUZXh0KHRyKCJERlUg6L+b5YWl5q2l6aqk5Lya6ZqP5py65Z6L5Y+Y5YyW77yM6K+35Lil5qC85oyJ5Zu+56S65pON5L2c44CCIikpCiAgICAgICAgc2VsZi5yZW5kZXIoKQo=
+"""DFU 模式图文分步引导（文本版，随界面语言切换）。"""
+
+from __future__ import annotations
+
+from typing import Dict, List, Tuple
+
+from PyQt5.QtWidgets import QComboBox, QLabel, QTextBrowser, QVBoxLayout, QWidget
+
+from ..utils.i18n import tr
+
+# 保存中文原文作为键，渲染时再翻译，避免 import 时把语言冻结。
+_FAMILIES: List[Tuple[str, str]] = [
+    ("iphone8", "iPhone 8 及更新机型"),
+    ("iphone7", "iPhone 7 / 7 Plus"),
+    ("iphone6s", "iPhone 6s 及更早机型"),
+]
+
+_STEPS: Dict[str, List[str]] = {
+    "iphone8": [
+        "1. 关闭设备。",
+        "2. 快速按下并松开「音量 +」。",
+        "3. 快速按下并松开「音量 -」。",
+        "4. 长按侧边按钮，直到工具识别到 DFU 模式。",
+        "5. 屏幕应保持全黑；若出现 Apple Logo，请重新操作。",
+    ],
+    "iphone7": [
+        "1. 关闭设备。",
+        "2. 同时长按「音量 -」与侧边按钮。",
+        "3. 屏幕变黑后立即松开侧边按钮，继续按住「音量 -」约 5 秒。",
+        "4. 屏幕应保持全黑；若出现 Apple Logo，请重新操作。",
+    ],
+    "iphone6s": [
+        "1. 关闭设备。",
+        "2. 同时长按 Home 键与侧边（或顶部）按钮 10 秒。",
+        "3. 松开侧边（或顶部）按钮，继续按住 Home 键约 5 秒。",
+        "4. 屏幕应保持全黑；若出现 Apple Logo，请重新操作。",
+    ],
+}
+
+
+class DfuGuide(QWidget):
+    """按机型系列展示 DFU 进入步骤。"""
+
+    def __init__(self, parent: QWidget | None = None) -> None:
+        super().__init__(parent)
+        self.family_combo = QComboBox(self)
+        for key, label in _FAMILIES:
+            self.family_combo.addItem(tr(label), key)
+        self.hint = QLabel(tr("DFU 进入步骤会随机型变化，请严格按图示操作。"))
+        self.hint.setWordWrap(True)
+        self.view = QTextBrowser(self)
+        self.family_combo.currentIndexChanged.connect(self.render)
+        layout = QVBoxLayout(self)
+        layout.addWidget(self.hint)
+        layout.addWidget(self.family_combo)
+        layout.addWidget(self.view)
+        self.render()
+
+    def render(self) -> None:
+        key = self.family_combo.currentData() or "iphone8"
+        self.view.setPlainText("\n\n".join(tr(step) for step in _STEPS.get(key, [])))
+
+    def refresh_text(self) -> None:
+        """语言切换时重建控件，保证步骤文本同步。"""
+        current = self.family_combo.currentData()
+        self.family_combo.blockSignals(True)
+        self.family_combo.clear()
+        for key, label in _FAMILIES:
+            self.family_combo.addItem(tr(label), key)
+        index = self.family_combo.findData(current)
+        self.family_combo.setCurrentIndex(max(index, 0))
+        self.family_combo.blockSignals(False)
+        self.hint.setText(tr("DFU 进入步骤会随机型变化，请严格按图示操作。"))
+        self.render()

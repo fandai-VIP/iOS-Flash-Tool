@@ -1,1 +1,184 @@
-IiIi6K6+5aSH6K+G5Yir77ya5Z+65LqOIGlkZXZpY2VfaWQgLyBpZGV2aWNlaW5mbyAvIGlyZWNvdmVyeSDnmoTlj6ror7vmo4DmtYvjgIIiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCByZQppbXBvcnQgc3lzCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcywgZmllbGQKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBEaWN0LCBMaXN0LCBPcHRpb25hbAoKZnJvbSAuLnV0aWxzIGltcG9ydCBwYXRocwpmcm9tIC4udXRpbHMuaTE4biBpbXBvcnQgdHIKZnJvbSAuLnV0aWxzLmxvZ2dlciBpbXBvcnQgZ2V0X2xvZ2dlcgpmcm9tIC5jb21tYW5kIGltcG9ydCBDb21tYW5kUmVzdWx0LCBDb21tYW5kUnVubmVyCgpsb2cgPSBnZXRfbG9nZ2VyKCJkZXZpY2UiKQoKTU9ERV9OT1JNQUwgPSAibm9ybWFsIgpNT0RFX1JFQ09WRVJZID0gInJlY292ZXJ5IgpNT0RFX0RGVSA9ICJkZnUiCk1PREVfVU5LTk9XTiA9ICJ1bmtub3duIgoKX01PREVMX05BTUVTID0gewogICAgImlQaG9uZTEwLDEiOiAiaVBob25lIDgiLAogICAgImlQaG9uZTEwLDIiOiAiaVBob25lIDggUGx1cyIsCiAgICAiaVBob25lMTAsMyI6ICJpUGhvbmUgWCIsCiAgICAiaVBob25lMTEsMiI6ICJpUGhvbmUgWFMiLAogICAgImlQaG9uZTEyLDEiOiAiaVBob25lIDExIiwKICAgICJpUGhvbmUxMywyIjogImlQaG9uZSAxMiIsCiAgICAiaVBob25lMTQsMiI6ICJpUGhvbmUgMTMgUHJvIiwKICAgICJpUGhvbmUxNSwyIjogImlQaG9uZSAxNCBQcm8iLAogICAgImlQaG9uZTE2LDEiOiAiaVBob25lIDE1IFBybyIsCiAgICAiaVBob25lMTcsMSI6ICJpUGhvbmUgMTYgUHJvIiwKICAgICJpUGFkNiwzIjogImlQYWQgUHJvIDkuNyIsCn0KCgpAZGF0YWNsYXNzCmNsYXNzIERldmljZUluZm86CiAgICAiIiLkuIDmrKHmo4DmtYvlvpfliLDnmoTorr7lpIflv6vnhafjgIIiIiIKCiAgICB1ZGlkOiBzdHIgPSAiIgogICAgbW9kZTogc3RyID0gTU9ERV9VTktOT1dOCiAgICBwcm9kdWN0X3R5cGU6IHN0ciA9ICIiCiAgICBtb2RlbF9uYW1lOiBzdHIgPSAiIgogICAgaW9zX3ZlcnNpb246IHN0ciA9ICIiCiAgICBlY2lkOiBzdHIgPSAiIgogICAgc2VyaWFsOiBzdHIgPSAiIgogICAgYWN0aXZhdGlvbjogc3RyID0gIiIKICAgIGJhdHRlcnk6IE9wdGlvbmFsW2ludF0gPSBOb25lCiAgICBleHRyYTogRGljdFtzdHIsIHN0cl0gPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9ZGljdCkKCiAgICBkZWYgc3VtbWFyeShzZWxmKSAtPiBzdHI6CiAgICAgICAgbGluZXMgPSBbCiAgICAgICAgICAgIGYie3RyKCfnirbmgIEnKX06IHttb2RlX3RleHQoc2VsZi5tb2RlKX0iLAogICAgICAgICAgICBmInt0cign5py65Z6LJyl9OiB7c2VsZi5tb2RlbF9uYW1lIG9yIHNlbGYucHJvZHVjdF90eXBlIG9yIHRyKCfmnKrnn6UnKX0iLAogICAgICAgICAgICBmInt0cign5Luj5Y+3Jyl9OiB7c2VsZi5wcm9kdWN0X3R5cGUgb3IgdHIoJ+acquefpScpfSIsCiAgICAgICAgICAgIGYie3RyKCdpT1Mg54mI5pysJyl9OiB7c2VsZi5pb3NfdmVyc2lvbiBvciB0cign5pyq55+lJyl9IiwKICAgICAgICAgICAgZiJFQ0lEOiB7c2VsZi5lY2lkIG9yIHRyKCfmnKrnn6UnKX0iLAogICAgICAgICAgICBmInt0cign5bqP5YiX5Y+3Jyl9OiB7c2VsZi5zZXJpYWwgb3IgdHIoJ+acquefpScpfSIsCiAgICAgICAgICAgIGYie3RyKCfmv4DmtLvnirbmgIEnKX06IHtzZWxmLmFjdGl2YXRpb24gb3IgdHIoJ+acquefpScpfSIsCiAgICAgICAgXQogICAgICAgIGlmIHNlbGYuYmF0dGVyeSBpcyBOb25lOgogICAgICAgICAgICBsaW5lcy5hcHBlbmQoZiJ7dHIoJ+eUtemHjycpfToge3RyKCfmnKrnn6UnKX0gKHt0cign5peg5rOV6K+75Y+W55S16YeP77yM6K+36Ieq6KGM56Gu6K6k55S16YeP5YWF6Laz44CCJyl9KSIpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgbGluZXMuYXBwZW5kKGYie3RyKCfnlLXph48nKX06IHtzZWxmLmJhdHRlcnl9JSIpCiAgICAgICAgcmV0dXJuICJcbiIuam9pbihsaW5lcykKCgpkZWYgbW9kZV90ZXh0KG1vZGU6IHN0cikgLT4gc3RyOgogICAgIiIi5qih5byP5pi+56S65ZCN77yM5oyJ5b2T5YmN6K+t6KiA5Yqo5oCB57+76K+R44CCIiIiCiAgICByZXR1cm4gewogICAgICAgIE1PREVfTk9STUFMOiB0cigi5q2j5bi45qih5byPIiksCiAgICAgICAgTU9ERV9SRUNPVkVSWTogdHIoIuaBouWkjeaooeW8jyIpLAogICAgICAgIE1PREVfREZVOiB0cigiREZVIOaooeW8jyIpLAogICAgICAgIE1PREVfVU5LTk9XTjogdHIoIuacqui/nuaOpSIpLAogICAgfS5nZXQobW9kZSwgbW9kZSkKCgpkZWYgbW9kZWxfbmFtZShpZGVudGlmaWVyOiBzdHIpIC0+IHN0cjoKICAgIHJldHVybiBfTU9ERUxfTkFNRVMuZ2V0KGlkZW50aWZpZXIsIGlkZW50aWZpZXIpCgoKZGVmIF9wYXJzZV9rZXlfdmFsdWVzKG91dHB1dDogc3RyKSAtPiBEaWN0W3N0ciwgc3RyXToKICAgICIiIuino+aekCBga2V5OiB2YWx1ZWAg6aOO5qC855qE5ZG95Luk6L6T5Ye644CCIiIiCiAgICByZXN1bHQ6IERpY3Rbc3RyLCBzdHJdID0ge30KICAgIGZvciBsaW5lIGluIG91dHB1dC5zcGxpdGxpbmVzKCk6CiAgICAgICAgbWF0Y2ggPSByZS5tYXRjaChyIl5ccyooW0EtWmEtejAtOV8gLi1dKylccyo6XHMqKC4qKSQiLCBsaW5lKQogICAgICAgIGlmIG1hdGNoOgogICAgICAgICAgICByZXN1bHRbbWF0Y2guZ3JvdXAoMSkuc3RyaXAoKV0gPSBtYXRjaC5ncm91cCgyKS5zdHJpcCgpCiAgICByZXR1cm4gcmVzdWx0CgoKY2xhc3MgRGV2aWNlRGV0ZWN0b3I6CiAgICAiIiLlj6ror7vorr7lpIfmo4DmtYvlmajvvIzkuI3miafooYzku7vkvZXmk6bpmaTmiJblhpnlhaXjgIIiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgcnVubmVyOiBPcHRpb25hbFtDb21tYW5kUnVubmVyXSA9IE5vbmUpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5ydW5uZXIgPSBydW5uZXIgb3IgQ29tbWFuZFJ1bm5lcigpCiAgICAgICAgc2VsZi5pZGV2aWNlX2lkID0gcGF0aHMudG9vbF9wYXRoKCJpZGV2aWNlX2lkIikKICAgICAgICBzZWxmLmlkZXZpY2VpbmZvID0gcGF0aHMudG9vbF9wYXRoKCJpZGV2aWNlaW5mbyIpCiAgICAgICAgc2VsZi5pcmVjb3ZlcnkgPSBwYXRocy50b29sX3BhdGgoImlyZWNvdmVyeSIpCgogICAgZGVmIHRvb2xzX3JlYWR5KHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIGFsbChQYXRoKHRvb2wpLmlzX2ZpbGUoKSBmb3IgdG9vbCBpbiAoc2VsZi5pZGV2aWNlX2lkLCBzZWxmLmlkZXZpY2VpbmZvLCBzZWxmLmlyZWNvdmVyeSkpCgogICAgZGVmIGxpc3RfZGV2aWNlcyhzZWxmKSAtPiBMaXN0W3N0cl06CiAgICAgICAgaWYgbm90IFBhdGgoc2VsZi5pZGV2aWNlX2lkKS5pc19maWxlKCk6CiAgICAgICAgICAgIHJldHVybiBbXQogICAgICAgIHJlc3VsdCA9IHNlbGYucnVubmVyLnJ1bihbc2VsZi5pZGV2aWNlX2lkLCAiLWwiXSkKICAgICAgICBpZiBub3QgcmVzdWx0Lm9rOgogICAgICAgICAgICByZXR1cm4gW10KICAgICAgICByZXR1cm4gW2xpbmUuc3RyaXAoKSBmb3IgbGluZSBpbiByZXN1bHQuc3Rkb3V0LnNwbGl0bGluZXMoKSBpZiBsaW5lLnN0cmlwKCldCgogICAgZGVmIF9yZWFkX2luZm8oc2VsZiwgdWRpZDogc3RyKSAtPiBEaWN0W3N0ciwgc3RyXToKICAgICAgICBpZiBub3QgUGF0aChzZWxmLmlkZXZpY2VpbmZvKS5pc19maWxlKCk6CiAgICAgICAgICAgIHJldHVybiB7fQogICAgICAgIHJlc3VsdCA9IHNlbGYucnVubmVyLnJ1bihbc2VsZi5pZGV2aWNlaW5mbywgIi11IiwgdWRpZF0pCiAgICAgICAgcmV0dXJuIF9wYXJzZV9rZXlfdmFsdWVzKHJlc3VsdC5zdGRvdXQpIGlmIHJlc3VsdC5vayBlbHNlIHt9CgogICAgZGVmIF9yZWFkX2JhdHRlcnkoc2VsZiwgdWRpZDogc3RyKSAtPiBPcHRpb25hbFtpbnRdOgogICAgICAgIGlmIG5vdCBQYXRoKHNlbGYuaWRldmljZWluZm8pLmlzX2ZpbGUoKToKICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICBmb3IgZG9tYWluIGluICgiY29tLmFwcGxlLm1vYmlsZS5iYXR0ZXJ5IiwgTm9uZSk6CiAgICAgICAgICAgIGFyZ3MgPSBbc2VsZi5pZGV2aWNlaW5mbywgIi11IiwgdWRpZF0KICAgICAgICAgICAgaWYgZG9tYWluOgogICAgICAgICAgICAgICAgYXJncy5leHRlbmQoWyItcSIsIGRvbWFpbl0pCiAgICAgICAgICAgIHJlc3VsdCA9IHNlbGYucnVubmVyLnJ1bihhcmdzLCB0aW1lb3V0PTMwKQogICAgICAgICAgICBkYXRhID0gX3BhcnNlX2tleV92YWx1ZXMocmVzdWx0LnN0ZG91dCkKICAgICAgICAgICAgZm9yIGtleSBpbiAoIkJhdHRlcnlMZXZlbCIsICJCYXR0ZXJ5Q3VycmVudENhcGFjaXR5IiwgIkJhdHRlcnlMZXZlbFBlcmNlbnQiKToKICAgICAgICAgICAgICAgIGlmIGtleSBpbiBkYXRhOgogICAgICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGludChmbG9hdChkYXRhW2tleV0pKQogICAgICAgICAgICAgICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgIHJldHVybiBOb25lCgogICAgZGVmIGRldGVjdChzZWxmKSAtPiBEZXZpY2VJbmZvOgogICAgICAgICIiIuS8mOWFiOajgOa1i+ato+W4uOaooeW8j++8jOWFtuasoeeUqCBpcmVjb3Zlcnkg5Yik5pat5oGi5aSNL0RGVeOAgiIiIgogICAgICAgIHVkaWRzID0gc2VsZi5saXN0X2RldmljZXMoKQogICAgICAgIGlmIHVkaWRzOgogICAgICAgICAgICB1ZGlkID0gdWRpZHNbMF0KICAgICAgICAgICAgZGF0YSA9IHNlbGYuX3JlYWRfaW5mbyh1ZGlkKQogICAgICAgICAgICByZXR1cm4gRGV2aWNlSW5mbygKICAgICAgICAgICAgICAgIHVkaWQ9dWRpZCwKICAgICAgICAgICAgICAgIG1vZGU9TU9ERV9OT1JNQUwsCiAgICAgICAgICAgICAgICBwcm9kdWN0X3R5cGU9ZGF0YS5nZXQoIlByb2R1Y3RUeXBlIiwgIiIpLAogICAgICAgICAgICAgICAgbW9kZWxfbmFtZT1tb2RlbF9uYW1lKGRhdGEuZ2V0KCJQcm9kdWN0VHlwZSIsICIiKSksCiAgICAgICAgICAgICAgICBpb3NfdmVyc2lvbj1kYXRhLmdldCgiUHJvZHVjdFZlcnNpb24iLCAiIiksCiAgICAgICAgICAgICAgICBlY2lkPWRhdGEuZ2V0KCJFQ0lEIiwgIiIpLAogICAgICAgICAgICAgICAgc2VyaWFsPWRhdGEuZ2V0KCJTZXJpYWxOdW1iZXIiLCAiIiksCiAgICAgICAgICAgICAgICBhY3RpdmF0aW9uPWRhdGEuZ2V0KCJBY3RpdmF0aW9uU3RhdGUiLCAiIiksCiAgICAgICAgICAgICAgICBiYXR0ZXJ5PXNlbGYuX3JlYWRfYmF0dGVyeSh1ZGlkKSwKICAgICAgICAgICAgICAgIGV4dHJhPWRhdGEsCiAgICAgICAgICAgICkKCiAgICAgICAgaWYgUGF0aChzZWxmLmlyZWNvdmVyeSkuaXNfZmlsZSgpOgogICAgICAgICAgICByZXN1bHQgPSBzZWxmLnJ1bm5lci5ydW4oW3NlbGYuaXJlY292ZXJ5LCAiLXEiXSwgdGltZW91dD0zMCkKICAgICAgICAgICAgaWYgcmVzdWx0Lm9rOgogICAgICAgICAgICAgICAgZGF0YSA9IF9wYXJzZV9rZXlfdmFsdWVzKHJlc3VsdC5zdGRvdXQpCiAgICAgICAgICAgICAgICBzdGF0ZSA9IChkYXRhLmdldCgiTU9ERSIpIG9yIGRhdGEuZ2V0KCJTdGF0ZSIpIG9yICIiKS5sb3dlcigpCiAgICAgICAgICAgICAgICBtb2RlID0gTU9ERV9ERlUgaWYgImRmdSIgaW4gc3RhdGUgZWxzZSBNT0RFX1JFQ09WRVJZIGlmIHN0YXRlIGVsc2UgTU9ERV9VTktOT1dOCiAgICAgICAgICAgICAgICBwcm9kdWN0ID0gZGF0YS5nZXQoIlBST0RVQ1QiLCBkYXRhLmdldCgiUHJvZHVjdFR5cGUiLCAiIikpCiAgICAgICAgICAgICAgICByZXR1cm4gRGV2aWNlSW5mbygKICAgICAgICAgICAgICAgICAgICBtb2RlPW1vZGUsCiAgICAgICAgICAgICAgICAgICAgcHJvZHVjdF90eXBlPXByb2R1Y3QsCiAgICAgICAgICAgICAgICAgICAgbW9kZWxfbmFtZT1tb2RlbF9uYW1lKHByb2R1Y3QpLAogICAgICAgICAgICAgICAgICAgIGVjaWQ9ZGF0YS5nZXQoIkVDSUQiLCAiIiksCiAgICAgICAgICAgICAgICAgICAgZXh0cmE9ZGF0YSwKICAgICAgICAgICAgICAgICkKICAgICAgICByZXR1cm4gRGV2aWNlSW5mbygpCgogICAgZGVmIGNoZWNrX2RyaXZlcihzZWxmKSAtPiBib29sOgogICAgICAgICIiIuajgOa1iyBBcHBsZSBNb2JpbGUgRGV2aWNlIFNlcnZpY2XvvJvpnZ4gV2luZG93cyDlubPlj7Dop4bkuLrml6DpnIDmo4DmtYvjgIIiIiIKICAgICAgICBpZiBub3Qgc3lzLnBsYXRmb3JtLnN0YXJ0c3dpdGgoIndpbiIpOgogICAgICAgICAgICByZXR1cm4gVHJ1ZQogICAgICAgIHJlc3VsdCA9IHNlbGYucnVubmVyLnJ1bihbInNjIiwgInF1ZXJ5IiwgIkFwcGxlIE1vYmlsZSBEZXZpY2UgU2VydmljZSJdLCB0aW1lb3V0PTMwKQogICAgICAgIHJldHVybiByZXN1bHQub2sgYW5kICJSVU5OSU5HIiBpbiByZXN1bHQuc3Rkb3V0LnVwcGVyKCkKCiAgICBkZWYgZW50ZXJfcmVjb3Zlcnkoc2VsZiwgdWRpZDogc3RyKSAtPiBDb21tYW5kUmVzdWx0OgogICAgICAgIHRvb2wgPSBwYXRocy50b29sX3BhdGgoImlkZXZpY2VlbnRlcnJlY292ZXJ5IikKICAgICAgICByZXR1cm4gc2VsZi5ydW5uZXIucnVuKFt0b29sLCB1ZGlkXSwgdGltZW91dD02MCkKCiAgICBkZWYgZXhpdF9yZWNvdmVyeShzZWxmKSAtPiBDb21tYW5kUmVzdWx0OgogICAgICAgIHJldHVybiBzZWxmLnJ1bm5lci5ydW4oW3NlbGYuaXJlY292ZXJ5LCAiLW4iXSwgdGltZW91dD02MCkK
+"""设备识别：基于 idevice_id / ideviceinfo / irecovery 的只读检测。"""
+
+from __future__ import annotations
+
+import re
+import sys
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Dict, List, Optional
+
+from ..utils import paths
+from ..utils.i18n import tr
+from ..utils.logger import get_logger
+from .command import CommandResult, CommandRunner
+
+log = get_logger("device")
+
+MODE_NORMAL = "normal"
+MODE_RECOVERY = "recovery"
+MODE_DFU = "dfu"
+MODE_UNKNOWN = "unknown"
+
+_MODEL_NAMES = {
+    "iPhone10,1": "iPhone 8",
+    "iPhone10,2": "iPhone 8 Plus",
+    "iPhone10,3": "iPhone X",
+    "iPhone11,2": "iPhone XS",
+    "iPhone12,1": "iPhone 11",
+    "iPhone13,2": "iPhone 12",
+    "iPhone14,2": "iPhone 13 Pro",
+    "iPhone15,2": "iPhone 14 Pro",
+    "iPhone16,1": "iPhone 15 Pro",
+    "iPhone17,1": "iPhone 16 Pro",
+    "iPad6,3": "iPad Pro 9.7",
+}
+
+
+@dataclass
+class DeviceInfo:
+    """一次检测得到的设备快照。"""
+
+    udid: str = ""
+    mode: str = MODE_UNKNOWN
+    product_type: str = ""
+    model_name: str = ""
+    ios_version: str = ""
+    ecid: str = ""
+    serial: str = ""
+    activation: str = ""
+    battery: Optional[int] = None
+    extra: Dict[str, str] = field(default_factory=dict)
+
+    def summary(self) -> str:
+        lines = [
+            f"{tr('状态')}: {mode_text(self.mode)}",
+            f"{tr('机型')}: {self.model_name or self.product_type or tr('未知')}",
+            f"{tr('代号')}: {self.product_type or tr('未知')}",
+            f"{tr('iOS 版本')}: {self.ios_version or tr('未知')}",
+            f"ECID: {self.ecid or tr('未知')}",
+            f"{tr('序列号')}: {self.serial or tr('未知')}",
+            f"{tr('激活状态')}: {self.activation or tr('未知')}",
+        ]
+        if self.battery is None:
+            lines.append(f"{tr('电量')}: {tr('未知')} ({tr('无法读取电量，请自行确认电量充足。')})")
+        else:
+            lines.append(f"{tr('电量')}: {self.battery}%")
+        return "\n".join(lines)
+
+
+def mode_text(mode: str) -> str:
+    """模式显示名，按当前语言动态翻译。"""
+    return {
+        MODE_NORMAL: tr("正常模式"),
+        MODE_RECOVERY: tr("恢复模式"),
+        MODE_DFU: tr("DFU 模式"),
+        MODE_UNKNOWN: tr("未连接"),
+    }.get(mode, mode)
+
+
+def model_name(identifier: str) -> str:
+    return _MODEL_NAMES.get(identifier, identifier)
+
+
+def _parse_key_values(output: str) -> Dict[str, str]:
+    """解析 `key: value` 风格的命令输出。"""
+    result: Dict[str, str] = {}
+    for line in output.splitlines():
+        match = re.match(r"^\s*([A-Za-z0-9_ .-]+)\s*:\s*(.*)$", line)
+        if match:
+            result[match.group(1).strip()] = match.group(2).strip()
+    return result
+
+
+class DeviceDetector:
+    """只读设备检测器，不执行任何擦除或写入。"""
+
+    def __init__(self, runner: Optional[CommandRunner] = None) -> None:
+        self.runner = runner or CommandRunner()
+        self.idevice_id = paths.tool_path("idevice_id")
+        self.ideviceinfo = paths.tool_path("ideviceinfo")
+        self.irecovery = paths.tool_path("irecovery")
+
+    def tools_ready(self) -> bool:
+        return all(Path(tool).is_file() for tool in (self.idevice_id, self.ideviceinfo, self.irecovery))
+
+    def list_devices(self) -> List[str]:
+        if not Path(self.idevice_id).is_file():
+            return []
+        result = self.runner.run([self.idevice_id, "-l"])
+        if not result.ok:
+            return []
+        return [line.strip() for line in result.stdout.splitlines() if line.strip()]
+
+    def _read_info(self, udid: str) -> Dict[str, str]:
+        if not Path(self.ideviceinfo).is_file():
+            return {}
+        result = self.runner.run([self.ideviceinfo, "-u", udid])
+        return _parse_key_values(result.stdout) if result.ok else {}
+
+    def _read_battery(self, udid: str) -> Optional[int]:
+        if not Path(self.ideviceinfo).is_file():
+            return None
+        for domain in ("com.apple.mobile.battery", None):
+            args = [self.ideviceinfo, "-u", udid]
+            if domain:
+                args.extend(["-q", domain])
+            result = self.runner.run(args, timeout=30)
+            data = _parse_key_values(result.stdout)
+            for key in ("BatteryLevel", "BatteryCurrentCapacity", "BatteryLevelPercent"):
+                if key in data:
+                    try:
+                        return int(float(data[key]))
+                    except ValueError:
+                        continue
+        return None
+
+    def detect(self) -> DeviceInfo:
+        """优先检测正常模式，其次用 irecovery 判断恢复/DFU。"""
+        udids = self.list_devices()
+        if udids:
+            udid = udids[0]
+            data = self._read_info(udid)
+            return DeviceInfo(
+                udid=udid,
+                mode=MODE_NORMAL,
+                product_type=data.get("ProductType", ""),
+                model_name=model_name(data.get("ProductType", "")),
+                ios_version=data.get("ProductVersion", ""),
+                ecid=data.get("ECID", ""),
+                serial=data.get("SerialNumber", ""),
+                activation=data.get("ActivationState", ""),
+                battery=self._read_battery(udid),
+                extra=data,
+            )
+
+        if Path(self.irecovery).is_file():
+            result = self.runner.run([self.irecovery, "-q"], timeout=30)
+            if result.ok:
+                data = _parse_key_values(result.stdout)
+                state = (data.get("MODE") or data.get("State") or "").lower()
+                mode = MODE_DFU if "dfu" in state else MODE_RECOVERY if state else MODE_UNKNOWN
+                product = data.get("PRODUCT", data.get("ProductType", ""))
+                return DeviceInfo(
+                    mode=mode,
+                    product_type=product,
+                    model_name=model_name(product),
+                    ecid=data.get("ECID", ""),
+                    extra=data,
+                )
+        return DeviceInfo()
+
+    def check_driver(self) -> bool:
+        """检测 Apple Mobile Device Service；非 Windows 平台视为无需检测。"""
+        if not sys.platform.startswith("win"):
+            return True
+        result = self.runner.run(["sc", "query", "Apple Mobile Device Service"], timeout=30)
+        return result.ok and "RUNNING" in result.stdout.upper()
+
+    def enter_recovery(self, udid: str) -> CommandResult:
+        tool = paths.tool_path("ideviceenterrecovery")
+        return self.runner.run([tool, udid], timeout=60)
+
+    def exit_recovery(self) -> CommandResult:
+        return self.runner.run([self.irecovery, "-n"], timeout=60)

@@ -1,1 +1,49 @@
-IiIi6Lev5b6E6Kej5p6Q77ya5omA5pyJ55uu5b2V6YO955u45a+55LqO6aG555uu5qC555uu5b2V77yM5L6/5LqO5rqQ56CB6L+Q6KGM5LiOIFB5SW5zdGFsbGVyIOaJk+WMheOAgiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCgpkZWYgcm9vdF9kaXIoKSAtPiBQYXRoOgogICAgIiIi6aG555uu5qC555uu5b2V44CC5omT5YyF5ZCOIGV4ZSDmiYDlnKjnm67lvZXljbPmoLnnm67lvZXjgIIiIiIKICAgIGlmIGdldGF0dHIoc3lzLCAiZnJvemVuIiwgRmFsc2UpOgogICAgICAgIHJldHVybiBQYXRoKHN5cy5leGVjdXRhYmxlKS5yZXNvbHZlKCkucGFyZW50CiAgICByZXR1cm4gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMl0KCgpkZWYgYmluX2RpcigpIC0+IFBhdGg6CiAgICAiIiJsaWJpbW9iaWxlZGV2aWNlIOezu+WIl+WRveS7pOihjOW3peWFt+ebruW9leOAgiIiIgogICAgZGlyZWN0b3J5ID0gcm9vdF9kaXIoKSAvICJiaW4iCiAgICBpZiBnZXRhdHRyKHN5cywgImZyb3plbiIsIEZhbHNlKSBhbmQgKHJvb3RfZGlyKCkgLyAiYmluIikuZXhpc3RzKCk6CiAgICAgICAgcmV0dXJuIHJvb3RfZGlyKCkgLyAiYmluIgogICAgaWYgKHJvb3RfZGlyKCkgLyAiZGlzdCIgLyAiYmluIikuZXhpc3RzKCk6CiAgICAgICAgcmV0dXJuIHJvb3RfZGlyKCkgLyAiZGlzdCIgLyAiYmluIgogICAgcmV0dXJuIGRpcmVjdG9yeQoKCmRlZiB0b29sX3BhdGgobmFtZTogc3RyKSAtPiBQYXRoOgogICAgIiIi6L+U5Zue5bmz5Y+w5a+55bqU55qE5Y+v5omn6KGM5paH5Lu25a6M5pW06Lev5b6E44CCIiIiCiAgICBzdWZmaXggPSAiLmV4ZSIgaWYgc3lzLnBsYXRmb3JtLnN0YXJ0c3dpdGgoIndpbiIpIGFuZCBub3QgbmFtZS5lbmRzd2l0aCgiLmV4ZSIpIGVsc2UgIiIKICAgIHJldHVybiBiaW5fZGlyKCkgLyAobmFtZSArIHN1ZmZpeCkKCgpkZWYgZG9jc19kaXIoKSAtPiBQYXRoOgogICAgcmV0dXJuIHJvb3RfZGlyKCkgLyAiZG9jcyIKCgpkZWYgbG9nc19kaXIoKSAtPiBQYXRoOgogICAgcmV0dXJuIHJvb3RfZGlyKCkgLyAibG9ncyIKCgpkZWYgYmFja3Vwc19kaXIoKSAtPiBQYXRoOgogICAgcmV0dXJuIHJvb3RfZGlyKCkgLyAiYmFja3VwcyIKCgpkZWYgZG93bmxvYWRzX2RpcigpIC0+IFBhdGg6CiAgICByZXR1cm4gcm9vdF9kaXIoKSAvICJkb3dubG9hZHMiCgoKZGVmIGNvbmZpZ19wYXRoKCkgLT4gUGF0aDoKICAgIHJldHVybiByb290X2RpcigpIC8gImNvbmZpZy5qc29uIgo=
+"""路径解析：所有目录都相对于项目根目录，便于源码运行与 PyInstaller 打包。"""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+
+def root_dir() -> Path:
+    """项目根目录。打包后 exe 所在目录即根目录。"""
+    if getattr(sys, "frozen", False):
+        return Path(sys.executable).resolve().parent
+    return Path(__file__).resolve().parents[2]
+
+
+def bin_dir() -> Path:
+    """libimobiledevice 系列命令行工具目录。"""
+    directory = root_dir() / "bin"
+    if getattr(sys, "frozen", False) and (root_dir() / "bin").exists():
+        return root_dir() / "bin"
+    if (root_dir() / "dist" / "bin").exists():
+        return root_dir() / "dist" / "bin"
+    return directory
+
+
+def tool_path(name: str) -> Path:
+    """返回平台对应的可执行文件完整路径。"""
+    suffix = ".exe" if sys.platform.startswith("win") and not name.endswith(".exe") else ""
+    return bin_dir() / (name + suffix)
+
+
+def docs_dir() -> Path:
+    return root_dir() / "docs"
+
+
+def logs_dir() -> Path:
+    return root_dir() / "logs"
+
+
+def backups_dir() -> Path:
+    return root_dir() / "backups"
+
+
+def downloads_dir() -> Path:
+    return root_dir() / "downloads"
+
+
+def config_path() -> Path:
+    return root_dir() / "config.json"

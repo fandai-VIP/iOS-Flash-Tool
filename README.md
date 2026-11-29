@@ -1,1 +1,122 @@
-IyBpT1MgRmxhc2ggVG9vbO+8iGlPUyDliLfmnLrlt6XlhbfvvIkKCuS4reaWhyB8IFtFbmdsaXNoXShSRUFETUVfRU4ubWQpCgo+IOWfuuS6jiBgbGliaW1vYmlsZWRldmljZWAgLyBgaWRldmljZXJlc3RvcmVgIOW8gOa6kOW6k+WwgeijheeahCBXaW5kb3dzIOahjOmdouerryBpT1Mg5Yi35py65bel5YW344CC5byA5rqQ44CB5peg5bm/5ZGK44CB5peg5o2G57uR44CB56iz5a6a5LyY5YWI44CCCgo+ICMjIOKaoO+4jyDlhY3otKPlo7DmmI4KPgo+ICoq5Yi35py65pyJ6aOO6Zmp77yM5pON5L2c6ZyA6LCo5oWO77yM5LuF5L2c5oqA5pyv5Lqk5rWB5L2/55So77yBKiog5pON5L2c5LiN5b2T5Y+v6IO95a+86Ie06K6+5aSH5Y+Y56CW44CB5pWw5o2u5rC45LmF5Lii5aSx5oiW5aSx5Y675L+d5L+u44CCCj4g5L2c6ICF5LiO6LSh54yu6ICF5LiN5a+55Lu75L2V6K6+5aSH5o2f5Z2P44CB5pWw5o2u5Lii5aSx5oiW55Sx5q2k5Lqn55Sf55qE6Ze05o6l5o2f5aSx5om/5ouF6LSj5Lu744CCCj4g5L2/55So5YmN6K+35a6M5pW06ZiF6K+7IFvlhY3otKPlo7DmmI5dKGRvY3Mv5YWN6LSj5aOw5piOLm1kKe+8jOW5tuiHquihjOWkh+S7vemHjeimgei1hOaWmeOAggoKPiAjIyDinIUg5ZCI6KeE5aOw5piOCj4KPiAqKuacrOW3peWFt+S7heaUr+aMgeiLueaenOWumOaWuSBJUFNXIOWbuuS7tu+8jOS4jeaPkOS+m+i2iueLseOAgee7lSBJROOAgeegtOino+a/gOa0u+OAgee7lei/h+iLueaenOetvuWQjeetieS7u+S9lei/neinhOWKn+iDveOAgioqCj4g5Zu65Lu25YWD5pWw5o2u5LuF55So5LqO5Yik5pat6Iu55p6c5piv5ZCm5LuN5Zyo562+5ZCN77yM5LiL6L295Zyw5Z2A5YWo6YOo5oyH5ZCRIEFwcGxlIOWumOaWuSBDRE7jgILmnKzlt6XlhbfkuI3miZjnrqHjgIHkuI3kv67mlLnjgIHkuI3ph43mlrDliIblj5Hku7vkvZXlm7rku7bjgIIKCi0tLQoKIyMg6aG555uu5LuL57uNCgpgaWRldmljZXJlc3RvcmVgIOaYryBsaWJpbW9iaWxlZGV2aWNlIOekvuWMuuWvuSBpT1Mg5oGi5aSN5rWB56iL55qE5a6M5pW05byA5rqQ5a6e546w77yM5L2G5a6D5piv5LiA5Liq5ZG95Luk6KGM5bel5YW377yM57y65bCR6Z2i5ZCR5pmu6YCa55So5oi355qE5byV5a+844CB5qCh6aqM5LiO5a6J5YWo6Zeo5o6n44CC5pys6aG555uu57uZ5a6D6KOF5LiK44CM5oqk5qCP44CN77ya5omA5pyJ5Y2x6Zmp5pON5L2c6ZuG5Lit5YiwIGBTYWZldHlHdWFyZGDvvIznrb7lkI3lpLHmlYjjgIHlm7rku7bmoKHpqozlpLHotKXjgIHnlLXph4/kuI3otrPnm7TmjqXnpoHnlKjliLfmnLrvvJvkv53otYTmlpnljYfnuqflvLrliLbmj5DnpLrlpIfku73vvIzlrozmlbTliLfmnLrlv4XpobvovpPlhaXnoa7orqTmloflrZfjgIIKCiMjIOWKn+iDveeJueaApwoKLSAqKuiuvuWkh+ivhuWIq+S4jumpseWKqOajgOa1iyoq77ya5q2j5bi4IC8g5oGi5aSNIC8gREZVIOS4ieaAgeivhuWIq++8m+ivu+WPluacuuWei+OAgUVDSUTjgIFpT1Mg54mI5pys44CB5bqP5YiX5Y+344CB5r+A5rS754q25oCB77ybQXBwbGUgTW9iaWxlIERldmljZSBTZXJ2aWNlIOajgOa1i+S4juWumOaWuempseWKqOW8leWvvO+8m+eUtemHj+S9juS6jiAyMCUg5oum5oiq44CCCi0gKirlrpjmlrnlm7rku7bnrqHnkIYqKu+8muWunuaXtuafpeivouW9k+WJjeacuuWei+S7jeiiq+etvuWQjeeahOWumOaWueeJiOacrO+8m+S7heaOpeWPlyBBcHBsZSDlrpjmlrkgQ0ROIOebtOmTvu+8m+a1geW8j+S4i+i9veaYvuekuui/m+W6puS4jumAn+W6pu+8m+acrOWcsCBJUFNXIOWvvOWFpeW5tuagoemqjCBTSEExIOS4juWumOaWueS4gOiHtOOAggotICoq5peg5o2f5Yi35py65byV5pOOKirvvJrkv53otYTmlpnljYfnuqfvvIjpu5jorqTmm7TmlrDvvIzlsL3ph4/kv53nlZnmlbDmja7vvInkuI7lrozmlbTliLfmnLrvvIhgLS1lcmFzZWAg5riF56m677yJ77yb5Yi35py65YmN5by65Yi25aSH5Lu95o+Q56S677yb6Kej5Y6LIC8g6aqM6K+BIC8g5YaZ5YWlIC8g6YeN5ZCv5YWo6Zi25q615pel5b+X5Y+v6KeG77yb5aSx6LSl5ZCO6K6+5aSH6YCa5bi45YGc55WZ5Zyo5oGi5aSN5qih5byP77yM5Y+v55u05o6l6YeN5Yi35pWR56CW44CCCi0gKirovoXliqnlt6Xlhbfpm4YqKu+8muS4gOmUrui/m+WFpSAvIOmAgOWHuuaBouWkjeaooeW8j++8m+aMieacuuWei+ezu+WIl+aPkOS+myBERlUg5YiG5q2l5byV5a+877yb5aSH5Lu955uu5b2V566h55CG44CB5a6M5pW05oCn5aSN6aqM5LiO6YCJ5oup5oCn5a+85Ye677yb5bi46KeB6ZSZ6K+v56CB6Ieq5Yqo6Kej5p6Q44CCCi0gKiror4rmlq3kuI7ml6Xlv5cqKu+8muWujOaVtOaXpeW/l+a7muWKqOS/neWtmO+8jOS4gOmUruWvvOWHuuiviuaWreWMhe+8m+W8guW4uOiHquWKqOeUn+aIkOiviuaWreaKpeWRiu+8m+WGhee9riBGQVEg6KaG55uW57ud5aSn5aSa5pWw5Yi35py65oql6ZSZ44CCCi0gKirkuK3oi7Hlj4zor63nlYzpnaIqKu+8mum7mOiupOS4reaWh++8jOW3peWFt+agj+OAjOivreiogOOAjeS4i+aLieahhuWNs+aXtuWIh+aNou+8m+ehruiupOaWh+Wtl+maj+ivreiogOWQjOatpe+8iOS4reaWh+OAjOehruiupOaJp+ihjOOAjS8g6Iux5paHIGBDT05GSVJNYO+8ieOAggoKIyMg55WM6Z2i6aKE6KeICgpgYGAK4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQCuKUgiDimqAg5YWN6LSj5aOw5piO77ya5Yi35py65pyJ6aOO6Zmp77yB5LuF5L2/55So6Iu55p6c5a6Y5pa5IElQU1fvvIzkuI3mj5Dkvpvotorni7Ev57uVIElEIOWKn+iDveOAgiAg4pSCCuKUgiDlt6XkvZzmqKHlvI/vvJpb5L+d6LWE5paZ5Y2H57qnIOKWvF0gIOivreiogO+8mlvkuK3mlocg4pa8XSAgIFvph43mlrDmo4DmtYvorr7lpIddICAgICAgICAgICAgIOKUggrilIIg4pSMIOiuvuWkh+eKtuaAgSDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilJAg4pSCCuKUgiDilIIg54q25oCBOiDmraPluLjmqKHlvI8gIOacuuWeizogaVBob25lIDEzIFBybyAg5Luj5Y+3OiBpUGhvbmUxNCwyICBpT1M6MTcuNS4xIOKUgiDilIIK4pSCIOKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmCDilIIK4pSCIFvorr7lpIfkuI7pqbHliqhdW+WbuuS7tuS4juetvuWQjV1b5aSH5Lu9566h55CGXVvliLfmnLpdW0RGVSDmjIfljZddW+aXpeW/l10gICAgICAgICAgICAgIOKUggrilIIg5Yi35py66aG177ya562+5ZCN54mI5pys6KGoICsg5aSH5Lu95Yu+6YCJICsg6Zi25q616L+b5bqmICsg5byA5aeLL+mHjeWItyAgICAgICAgICAgICAgICAgICDilIIK4pSU4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSYCmBgYAoKIyMg5LiL6L295Zyw5Z2ACgotIOa6kOegge+8mmBnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL2ZhbmRhaS1WSVAvaU9TLUZsYXNoLVRvb2wuZ2l0YAotIOeos+WumueJiCBleGXvvJrku5PlupPlj7PkvqcgKipSZWxlYXNlcyoqIOmhtemdou+8iFRhZyDoh6rliqjmnoTlu7rlubbpmYTluKYgU0hBMjU2IOagoemqjOegge+8ieOAggotIGxpYmltb2JpbGVkZXZpY2Ug5bel5YW377ya5oyJIFtiaW4vUkVBRE1FLm1kXShiaW4vUkVBRE1FLm1kKSDoh6rooYzmlL7nva7lrpjmlrnnqLPlrprniYjkuozov5vliLbjgIIKCiMjIOS+nei1luivtOaYjgoKfCDkvp3otZYgfCDnlKjpgJQgfCDmmK/lkKbpmo/ku5PlupPliIblj5EgfAp8IC0tLSB8IC0tLSB8IC0tLSB8CnwgUHl0aG9uIDMuMTArIHwg6L+Q6KGM5rqQ56CBIHwg5ZCmIHwKfCBQeVF0NSB8IOahjOmdoueVjOmdoiB8IOmAmui/hyBwaXAg5a6J6KOFIHwKfCBQeUluc3RhbGxlciB8IOaJk+WMheWNleaWh+S7tiBleGUgfCDpgJrov4cgcGlwIOWuieijhSB8CnwgbGliaW1vYmlsZWRldmljZSAvIGlkZXZpY2VyZXN0b3JlIHwg6K6+5aSH6YCa5L+h5LiO5Yi35py65byV5pOOIHwg5ZCm77yM6ZyA6Ieq6KGM5pS+5YWlIGBiaW4vYCB8CnwgQXBwbGUgTW9iaWxlIERldmljZSBTZXJ2aWNlIHwgV2luZG93cyBVU0Ig6amx5Yqo5pyN5YqhIHwg5ZCm77yM6ZqPIGlUdW5lcyAvIEFwcGxlIOmpseWKqOWuieijhSB8CgojIyDlv6vpgJ/lvIDlp4sKCmBgYGJhdApnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL2ZhbmRhaS1WSVAvaU9TLUZsYXNoLVRvb2wuZ2l0CmNkIGlPUy1GbGFzaC1Ub29sCnBpcCBpbnN0YWxsIC1yIHJlcXVpcmVtZW50cy50eHQKcHl0aG9uIC1tIHNyYy5tYWluCmBgYAoK6K+m57uG5q2l6aqk6KeBIFvkvb/nlKjmlZnnqItdKGRvY3Mv5L2/55So5pWZ56iLLm1kKe+8jERGVSDmk43kvZzop4EgW0RGVSDlvJXlr7zmjIfljZddKGRvY3MvREZV5byV5a+85oyH5Y2XLm1kKe+8jOWIt+acuuWksei0peWFiOeciyBb5bi46KeB5oql6ZSZ6Kej5YazXShkb2NzL+W4uOingeaKpemUmeino+WGsy5tZCnjgIIKCuaJk+WMheS4juWPkeW4g+ingSBb5omT5YyF5LiO5Y+R5biD5oyH5Y2XXShkb2NzL+aJk+WMheS4juWPkeW4g+aMh+WNly5tZCnjgIIKCiMjIOWuieWFqOe6oue6vwoKMS4g5LuF5pSv5oyB6Iu55p6c5a6Y5pa5IElQU1fvvIznpoHmraLkv67mlLnlm7rku7bjgIHoh6rlrprkuYnlm7rku7bkuI7otorni7HjgIIKMi4g5LuF5YWB6K645Yi35YWl5LuN5Zyo562+5ZCN55qE54mI5pys77yM57ud5LiN57uV6L+H6Iu55p6c562+5ZCN5py65Yi244CCCjMuIOS/nei1hOaWmeWNh+e6p+WJjeW/hemhu+aPkOekuuWkh+S7ve+8jOS4lOS4jeaJv+ivuiAxMDAlIOaVsOaNruS/neeVmeOAggo0LiDmiYDmnInliLfmnLrmk43kvZzlv4XpobvkuozmrKHnoa7orqTvvJvlrozmlbTliLfmnLrpnIDmiYvliqjovpPlhaXnoa7orqTmloflrZflubblvLnlh7rnuqLoibLlvLrorablkYrjgIIKNS4g5LiN5o+Q5L6b57uVIElE44CB56C06Kej5r+A5rS76ZSB5oiW5Lu75L2V6L+d5Y+NIEFwcGxlIOacjeWKoeadoeasvueahOWKn+iDveOAggoK6L+Z5Lqb6KeE5YiZ5a6e546w5ZyoIGBzcmMvY29yZS9zYWZldHkucHlgIOS4jiBgc3JjL2NvcmUvZmlybXdhcmUucHlg77yM56S+5Yy65L+u5pS55pe25LiN5b6X57uV6L+H44CCCgojIyDpobnnm67nu5PmnoQKCmBgYAppb3MtZmxhc2gtdG9vbC8K4pSc4pSA4pSAIHNyYy8K4pSCICAg4pSc4pSA4pSAIHVpLyAgICAgICAgICAjIFB5UXQ1IOeVjOmdouWxggrilIIgICDilJzilIDilIAgY29yZS8gICAgICAgICMg6K6+5aSH44CB5Zu65Lu244CB5aSH5Lu944CB5Yi35py644CB5a6J5YWo6Zeo5o6nCuKUgiAgIOKUlOKUgOKUgCB1dGlscy8gICAgICAgIyDmoKHpqozjgIHnrb7lkI3mn6Xor6LovoXliqnjgIHml6Xlv5fjgIHplJnor6/op6PmnpDjgIFpMThuCuKUnOKUgOKUgCBiaW4vICAgICAgICAgICAgICMg5pS+572uIGxpYmltb2JpbGVkZXZpY2Ug5a6Y5pa556iz5a6a54mI5LqM6L+b5Yi2CuKUnOKUgOKUgCBkb2NzLyAgICAgICAgICAgICMg5L2/55So5pWZ56iL44CBREZVIOaMh+WNl+OAgeaKpemUmeino+WGs+OAgeWFjei0o+WjsOaYjuOAgeaJk+WMheWPkeW4gwrilJzilIDilIAgLmdpdGh1Yi93b3JrZmxvd3MvCuKUnOKUgOKUgCAuZ2l0aHViL0lTU1VFX1RFTVBMQVRFLwrilJzilIDilIAgUkVBRE1FLm1kIC8gUkVBRE1FX0VOLm1kCuKUnOKUgOKUgCBMSUNFTlNFCuKUnOKUgOKUgCByZXF1aXJlbWVudHMudHh0CuKUnOKUgOKUgCBidWlsZC5iYXQK4pSU4pSA4pSAIENPTlRSSUJVVElORy5tZCAvIENPTlRSSUJVVElOR19FTi5tZApgYGAKCiMjIOW3peWFt+efqemYtQoKLSBBbmRyb2lkIOmAmueUqOWIt+acuuW3peWFt++8mlthbmRyb2lkLWZsYXNoLXRvb2xdKGh0dHBzOi8vZ2l0aHViLmNvbS9mYW5kYWktVklQL2FuZHJvaWQtZmxhc2gtdG9vbCkKLSBpT1Mg5a6Y5pa55Zu65Lu25Yi35py65bel5YW377ya5pys5LuT5bqTCgojIyDlhY3otKPlo7DmmI4KCuacrOmhueebruaMieOAjOWOn+agt+OAjeaPkOS+m++8jOS4jeaPkOS+m+S7u+S9leaYjuekuuaIluaal+ekuuaLheS/neOAguWIt+acuuWxnuS6jumrmOmjjumZqeaTjeS9nO+8jCoq6K+36Ieq6KGM5om/5ouF5YWo6YOo5ZCO5p6cKirjgILlrozmlbTmlofmnKzop4EgW2RvY3Mv5YWN6LSj5aOw5piOLm1kXShkb2NzL+WFjei0o+WjsOaYji5tZCnjgIIKCiMjIOi0oeeMruaMh+WNlwoK5qyi6L+OIElzc3VlIOS4jiBQdWxsIFJlcXVlc3TjgILor7flhYjpmIXor7sgW0NPTlRSSUJVVElORy5tZF0oQ09OVFJJQlVUSU5HLm1kKe+8jOmBteWuiCBQRVA477yM5bm26ZmE55yf5a6e6K6+5aSH5rWL6K+V6K6w5b2V5LiO6ISx5pWP5pel5b+X44CCCgojIyDorrjlj6/or4EKCuacrOmhueebrumHh+eUqCBbTUlUIExpY2Vuc2VdKExJQ0VOU0Up44CCYGxpYmltb2JpbGVkZXZpY2VgIOS4jiBgaWRldmljZXJlc3RvcmVgIOS4uueLrOeri+W8gOa6kOmhueebru+8jOmBteW+quWQhOiHquiuuOWPr+ivge+8iExHUEwtMy4w77yJ77yM5pys6aG555uu5LuF6LCD55So5YW25ZG95Luk6KGM5bel5YW377yM5LiN5L+u5pS55YW25rqQ56CB44CCCg==
+# iOS Flash Tool（iOS 刷机工具）
+
+中文 | [English](README_EN.md)
+
+> 📚 [快捷跳转目录 / Quick Navigation](INDEX.md) — 找不到主程序？点这里直达 `src/main.py` 和全部文档。
+
+> 基于 `libimobiledevice` / `idevicerestore` 开源库封装的 Windows 桌面端 iOS 刷机工具。开源、无广告、无捆绑、稳定优先。
+
+> ## ⚠️ 免责声明
+>
+> **刷机有风险，操作需谨慎，仅作技术交流使用！** 操作不当可能导致设备变砖、数据永久丢失或失去保修。
+> 作者与贡献者不对任何设备损坏、数据丢失或由此产生的间接损失承担责任。
+> 使用前请完整阅读 [免责声明](docs/免责声明.md)，并自行备份重要资料。
+
+> ## ✅ 合规声明
+>
+> **本工具仅支持苹果官方 IPSW 固件，不提供越狱、绕 ID、破解激活、绕过苹果签名等任何违规功能。**
+> 固件元数据仅用于判断苹果是否仍在签名，下载地址全部指向 Apple 官方 CDN。本工具不托管、不修改、不重新分发任何固件。
+
+---
+
+## 项目介绍
+
+`idevicerestore` 是 libimobiledevice 社区对 iOS 恢复流程的完整开源实现，但它是一个命令行工具，缺少面向普通用户的引导、校验与安全门控。本项目给它装上「护栏」：所有危险操作集中到 `SafetyGuard`，签名失效、固件校验失败、电量不足直接禁用刷机；保资料升级强制提示备份，完整刷机必须输入确认文字。
+
+## 功能特性
+
+- **设备识别与驱动检测**：正常 / 恢复 / DFU 三态识别；读取机型、ECID、iOS 版本、序列号、激活状态；Apple Mobile Device Service 检测与官方驱动引导；电量低于 20% 拦截。
+- **官方固件管理**：实时查询当前机型仍被签名的官方版本；仅接受 Apple 官方 CDN 直链；流式下载显示进度与速度；本地 IPSW 导入并校验 SHA1 与官方一致。
+- **无损刷机引擎**：保资料升级（默认更新，尽量保留数据）与完整刷机（`--erase` 清空）；刷机前强制备份提示；解压 / 验证 / 写入 / 重启全阶段日志可视；失败后设备通常停留在恢复模式，可直接重刷救砖。
+- **辅助工具集**：一键进入 / 退出恢复模式；按机型系列提供 DFU 分步引导；备份目录管理、完整性复验与选择性导出；常见错误码自动解析。
+- **诊断与日志**：完整日志滚动保存，一键导出诊断包；异常自动生成诊断报告；内置 FAQ 覆盖绝大多数刷机报错。
+- **中英双语界面**：默认中文，工具栏「语言」下拉框即时切换；确认文字随语言同步（中文「确认执行」/ 英文 `CONFIRM`）。
+
+## 界面预览
+
+```
+┌──────────────────────────────────────────────────────────────────────┐
+│ ⚠ 免责声明：刷机有风险！仅使用苹果官方 IPSW，不提供越狱/绕 ID 功能。  │
+│ 工作模式：[保资料升级 ▼]  语言：[中文 ▼]   [重新检测设备]             │
+│ ┌ 设备状态 ────────────────────────────────────────────────────────┐ │
+│ │ 状态: 正常模式  机型: iPhone 13 Pro  代号: iPhone14,2  iOS:17.5.1 │ │
+│ └──────────────────────────────────────────────────────────────────┘ │
+│ [设备与驱动][固件与签名][备份管理][刷机][DFU 指南][日志]              │
+│ 刷机页：签名版本表 + 备份勾选 + 阶段进度 + 开始/重刷                   │
+└──────────────────────────────────────────────────────────────────────┘
+```
+
+## 下载地址
+
+- 源码：`git clone https://github.com/fandai-VIP/iOS-Flash-Tool.git`
+- 稳定版 exe：仓库右侧 **Releases** 页面（Tag 自动构建并附带 SHA256 校验码）。
+- libimobiledevice 工具：按 [bin/README.md](bin/README.md) 自行放置官方稳定版二进制。
+
+## 依赖说明
+
+| 依赖 | 用途 | 是否随仓库分发 |
+| --- | --- | --- |
+| Python 3.10+ | 运行源码 | 否 |
+| PyQt5 | 桌面界面 | 通过 pip 安装 |
+| PyInstaller | 打包单文件 exe | 通过 pip 安装 |
+| libimobiledevice / idevicerestore | 设备通信与刷机引擎 | 否，需自行放入 `bin/` |
+| Apple Mobile Device Service | Windows USB 驱动服务 | 否，随 iTunes / Apple 驱动安装 |
+
+## 快速开始
+
+```bat
+git clone https://github.com/fandai-VIP/iOS-Flash-Tool.git
+cd iOS-Flash-Tool
+pip install -r requirements.txt
+python -m src.main
+```
+
+详细步骤见 [使用教程](docs/使用教程.md)，DFU 操作见 [DFU 引导指南](docs/DFU引导指南.md)，刷机失败先看 [常见报错解决](docs/常见报错解决.md)。
+
+打包与发布见 [打包与发布指南](docs/打包与发布指南.md)。
+
+## 安全红线
+
+1. 仅支持苹果官方 IPSW，禁止修改固件、自定义固件与越狱。
+2. 仅允许刷入仍在签名的版本，绝不绕过苹果签名机制。
+3. 保资料升级前必须提示备份，且不承诺 100% 数据保留。
+4. 所有刷机操作必须二次确认；完整刷机需手动输入确认文字并弹出红色强警告。
+5. 不提供绕 ID、破解激活锁或任何违反 Apple 服务条款的功能。
+
+这些规则实现在 `src/core/safety.py` 与 `src/core/firmware.py`，社区修改时不得绕过。
+
+## 项目结构
+
+```
+ios-flash-tool/
+├── src/
+│   ├── ui/          # PyQt5 界面层
+│   ├── core/        # 设备、固件、备份、刷机、安全门控
+│   └── utils/       # 校验、签名查询辅助、日志、错误解析、i18n
+├── bin/             # 放置 libimobiledevice 官方稳定版二进制
+├── docs/            # 使用教程、DFU 指南、报错解决、免责声明、打包发布
+├── .github/workflows/
+├── .github/ISSUE_TEMPLATE/
+├── README.md / README_EN.md
+├── LICENSE
+├── requirements.txt
+├── build.bat
+└── CONTRIBUTING.md / CONTRIBUTING_EN.md
+```
+
+## 工具矩阵
+
+- Android 通用刷机工具：[android-flash-tool](https://github.com/fandai-VIP/android-flash-tool)
+- iOS 官方固件刷机工具：本仓库
+
+## 免责声明
+
+本项目按「原样」提供，不提供任何明示或暗示担保。刷机属于高风险操作，**请自行承担全部后果**。完整文本见 [docs/免责声明.md](docs/免责声明.md)。
+
+## 贡献指南
+
+欢迎 Issue 与 Pull Request。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)，遵守 PEP8，并附真实设备测试记录与脱敏日志。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。`libimobiledevice` 与 `idevicerestore` 为独立开源项目，遵循各自许可证（LGPL-3.0），本项目仅调用其命令行工具，不修改其源码。

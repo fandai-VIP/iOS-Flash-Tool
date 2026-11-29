@@ -1,1 +1,29 @@
-IiIiaU9TIEZsYXNoIFRvb2wg5YWl5Y+j44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgc3lzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKZnJvbSBQeVF0NS5RdFdpZGdldHMgaW1wb3J0IFFBcHBsaWNhdGlvbgoKaWYgX19wYWNrYWdlX18gaW4gKE5vbmUsICIiKToKICAgIHN5cy5wYXRoLmluc2VydCgwLCBzdHIoUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0pKQogICAgZnJvbSBzcmMudWkubWFpbl93aW5kb3cgaW1wb3J0IE1haW5XaW5kb3cgICMgdHlwZTogaWdub3JlW25vLXJlZGVmXQogICAgZnJvbSBzcmMudXRpbHMgaW1wb3J0IGkxOG4gICMgdHlwZTogaWdub3JlW25vLXJlZGVmXQplbHNlOgogICAgZnJvbSAudWkubWFpbl93aW5kb3cgaW1wb3J0IE1haW5XaW5kb3cKICAgIGZyb20gLnV0aWxzIGltcG9ydCBpMThuCgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICBhcHAgPSBRQXBwbGljYXRpb24oc3lzLmFyZ3YpCiAgICBhcHAuc2V0QXBwbGljYXRpb25OYW1lKGkxOG4udHIoImlPUyBGbGFzaCBUb29s77yIaU9TIOWIt+acuuW3peWFt++8iSIpKQogICAgYXBwLnNldE9yZ2FuaXphdGlvbk5hbWUoIk9wZW5Tb3VyY2UiKQogICAgd2luZG93ID0gTWFpbldpbmRvdygpCiAgICB3aW5kb3cuc2hvdygpCiAgICByZXR1cm4gYXBwLmV4ZWNfKCkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgcmFpc2UgU3lzdGVtRXhpdChtYWluKCkpCg==
+"""iOS Flash Tool 入口。"""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+from PyQt5.QtWidgets import QApplication
+
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from src.ui.main_window import MainWindow  # type: ignore[no-redef]
+    from src.utils import i18n  # type: ignore[no-redef]
+else:
+    from .ui.main_window import MainWindow
+    from .utils import i18n
+
+
+def main() -> int:
+    app = QApplication(sys.argv)
+    app.setApplicationName(i18n.tr("iOS Flash Tool（iOS 刷机工具）"))
+    app.setOrganizationName("OpenSource")
+    window = MainWindow()
+    window.show()
+    return app.exec_()
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

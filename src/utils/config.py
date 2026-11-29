@@ -1,1 +1,38 @@
-IiIiSlNPTiDphY3nva7lrZjlgqjvvJrkv53lrZjor63oqIDjgIHliLfmnLrmqKHlvI/jgIHlpIfku73nm67lvZXnrYnnlKjmiLflgY/lpb3jgIIiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHR5cGluZyBpbXBvcnQgQW55LCBEaWN0Cgpmcm9tIC4gaW1wb3J0IHBhdGhzCgoKY2xhc3MgQ29uZmlnOgogICAgIiIi6L276YeP6ZSu5YC86YWN572u77yM5YaZ5YWl5aSx6LSl5pe25LuF6K6w5b2V5Yiw5YaF5a2Y77yM5LiN5b2x5ZON5Li75rWB56iL44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHBhdGg6IFBhdGggfCBOb25lID0gTm9uZSkgLT4gTm9uZToKICAgICAgICBzZWxmLnBhdGggPSBwYXRoIG9yIHBhdGhzLmNvbmZpZ19wYXRoKCkKICAgICAgICBzZWxmLmRhdGE6IERpY3Rbc3RyLCBBbnldID0ge30KICAgICAgICBzZWxmLmxvYWQoKQoKICAgIGRlZiBsb2FkKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgaWYgbm90IHNlbGYucGF0aC5leGlzdHMoKToKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgdHJ5OgogICAgICAgICAgICBzZWxmLmRhdGEgPSBqc29uLmxvYWRzKHNlbGYucGF0aC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgZXhjZXB0IChPU0Vycm9yLCBWYWx1ZUVycm9yKToKICAgICAgICAgICAgc2VsZi5kYXRhID0ge30KCiAgICBkZWYgZ2V0KHNlbGYsIGtleTogc3RyLCBkZWZhdWx0OiBBbnkgPSBOb25lKSAtPiBBbnk6CiAgICAgICAgcmV0dXJuIHNlbGYuZGF0YS5nZXQoa2V5LCBkZWZhdWx0KQoKICAgIGRlZiBzZXQoc2VsZiwga2V5OiBzdHIsIHZhbHVlOiBBbnkpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5kYXRhW2tleV0gPSB2YWx1ZQoKICAgIGRlZiBzYXZlKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5wYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgc2VsZi5wYXRoLndyaXRlX3RleHQoCiAgICAgICAgICAgIGpzb24uZHVtcHMoc2VsZi5kYXRhLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSwgZW5jb2Rpbmc9InV0Zi04IgogICAgICAgICkK
+"""JSON 配置存储：保存语言、刷机模式、备份目录等用户偏好。"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any, Dict
+
+from . import paths
+
+
+class Config:
+    """轻量键值配置，写入失败时仅记录到内存，不影响主流程。"""
+
+    def __init__(self, path: Path | None = None) -> None:
+        self.path = path or paths.config_path()
+        self.data: Dict[str, Any] = {}
+        self.load()
+
+    def load(self) -> None:
+        if not self.path.exists():
+            return
+        try:
+            self.data = json.loads(self.path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            self.data = {}
+
+    def get(self, key: str, default: Any = None) -> Any:
+        return self.data.get(key, default)
+
+    def set(self, key: str, value: Any) -> None:
+        self.data[key] = value
+
+    def save(self) -> None:
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_text(
+            json.dumps(self.data, ensure_ascii=False, indent=2), encoding="utf-8"
+        )

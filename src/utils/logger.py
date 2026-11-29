@@ -1,1 +1,79 @@
-IiIi5pel5b+X57O757uf77ya5rua5Yqo5paH5Lu25pel5b+XICsg5o6n5Yi25Y+w6L6T5Ye6ICsg5LiA6ZSu5a+85Ye66K+K5pat5YyF44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgbG9nZ2luZwppbXBvcnQgemlwZmlsZQpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQpmcm9tIGxvZ2dpbmcuaGFuZGxlcnMgaW1wb3J0IFJvdGF0aW5nRmlsZUhhbmRsZXIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBJdGVyYWJsZSwgT3B0aW9uYWwKCmZyb20gLiBpbXBvcnQgcGF0aHMKZnJvbSAuaTE4biBpbXBvcnQgdHIKCl9MT0dHRVJfTkFNRSA9ICJpb3NfZmxhc2hfdG9vbCIKX2NvbmZpZ3VyZWQgPSBGYWxzZQoKCmRlZiBzZXR1cF9sb2dnaW5nKGxldmVsOiBpbnQgPSBsb2dnaW5nLklORk8pIC0+IGxvZ2dpbmcuTG9nZ2VyOgogICAgIiIi5Yid5aeL5YyW5YWo5bGA5pel5b+X5Zmo77yM6YeN5aSN6LCD55So5a6J5YWo44CCIiIiCiAgICBnbG9iYWwgX2NvbmZpZ3VyZWQKICAgIGxvZ2dlciA9IGxvZ2dpbmcuZ2V0TG9nZ2VyKF9MT0dHRVJfTkFNRSkKICAgIGlmIF9jb25maWd1cmVkOgogICAgICAgIHJldHVybiBsb2dnZXIKCiAgICBsb2dnZXIuc2V0TGV2ZWwobGV2ZWwpCiAgICBsb2dnZXIucHJvcGFnYXRlID0gRmFsc2UKICAgIHBhdGhzLmxvZ3NfZGlyKCkubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQoKICAgIGZvcm1hdHRlciA9IGxvZ2dpbmcuRm9ybWF0dGVyKAogICAgICAgIGZtdD0iJShhc2N0aW1lKXMgWyUobGV2ZWxuYW1lKXNdICUobmFtZSlzOiAlKG1lc3NhZ2UpcyIsCiAgICAgICAgZGF0ZWZtdD0iJVktJW0tJWQgJUg6JU06JVMiLAogICAgKQoKICAgIGZpbGVfaGFuZGxlciA9IFJvdGF0aW5nRmlsZUhhbmRsZXIoCiAgICAgICAgcGF0aHMubG9nc19kaXIoKSAvICJpZnQubG9nIiwKICAgICAgICBtYXhCeXRlcz01ICogMTAyNCAqIDEwMjQsCiAgICAgICAgYmFja3VwQ291bnQ9NSwKICAgICAgICBlbmNvZGluZz0idXRmLTgiLAogICAgKQogICAgZmlsZV9oYW5kbGVyLnNldEZvcm1hdHRlcihmb3JtYXR0ZXIpCiAgICBsb2dnZXIuYWRkSGFuZGxlcihmaWxlX2hhbmRsZXIpCgogICAgY29uc29sZV9oYW5kbGVyID0gbG9nZ2luZy5TdHJlYW1IYW5kbGVyKCkKICAgIGNvbnNvbGVfaGFuZGxlci5zZXRGb3JtYXR0ZXIoZm9ybWF0dGVyKQogICAgY29uc29sZV9oYW5kbGVyLnNldExldmVsKGxvZ2dpbmcuV0FSTklORykKICAgIGxvZ2dlci5hZGRIYW5kbGVyKGNvbnNvbGVfaGFuZGxlcikKCiAgICBfY29uZmlndXJlZCA9IFRydWUKICAgIGxvZ2dlci5pbmZvKHRyKCLml6Xlv5fns7vnu5/lt7LliJ3lp4vljJYiKSkKICAgIHJldHVybiBsb2dnZXIKCgpkZWYgZ2V0X2xvZ2dlcihuYW1lOiBPcHRpb25hbFtzdHJdID0gTm9uZSkgLT4gbG9nZ2luZy5Mb2dnZXI6CiAgICAiIiLojrflj5blrZDml6Xlv5flmajjgIIiIiIKICAgIHNldHVwX2xvZ2dpbmcoKQogICAgaWYgbm90IG5hbWU6CiAgICAgICAgcmV0dXJuIGxvZ2dpbmcuZ2V0TG9nZ2VyKF9MT0dHRVJfTkFNRSkKICAgIHJldHVybiBsb2dnaW5nLmdldExvZ2dlcihmIntfTE9HR0VSX05BTUV9LntuYW1lfSIpCgoKZGVmIGV4cG9ydF9kaWFnbm9zdGljcygKICAgIG91dHB1dF9wYXRoOiBQYXRoLCBleHRyYV9maWxlczogT3B0aW9uYWxbSXRlcmFibGVbUGF0aF1dID0gTm9uZQopIC0+IFBhdGg6CiAgICAiIiLmiorml6Xlv5fmlofku7bkuI7lj6/pgInmlofku7bmiZPljIXkuLror4rmlq0gemlw44CCIiIiCiAgICBvdXRwdXRfcGF0aCA9IFBhdGgob3V0cHV0X3BhdGgpCiAgICBvdXRwdXRfcGF0aC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgZmlsZXMgPSBzb3J0ZWQocGF0aHMubG9nc19kaXIoKS5nbG9iKCIqLmxvZyIpKQogICAgaWYgZXh0cmFfZmlsZXM6CiAgICAgICAgZmlsZXMuZXh0ZW5kKFBhdGgoaXRlbSkgZm9yIGl0ZW0gaW4gZXh0cmFfZmlsZXMgaWYgUGF0aChpdGVtKS5leGlzdHMoKSkKICAgIHdpdGggemlwZmlsZS5aaXBGaWxlKG91dHB1dF9wYXRoLCAidyIsIHppcGZpbGUuWklQX0RFRkxBVEVEKSBhcyBhcmNoaXZlOgogICAgICAgIGZvciBpdGVtIGluIGZpbGVzOgogICAgICAgICAgICBhcmNoaXZlLndyaXRlKGl0ZW0sIGFyY25hbWU9aXRlbS5uYW1lKQogICAgICAgIGFyY2hpdmUud3JpdGVzdHIoCiAgICAgICAgICAgICJSRUFETUUudHh0IiwKICAgICAgICAgICAgdHIoImlPUyBGbGFzaCBUb29sIOiviuaWreWMheOAguaPkOS6pCBJc3N1ZSDliY3or7fmo4Dmn6XlubbliKDpmaTpmpDnp4Hkv6Hmga/jgIJcbiIpCiAgICAgICAgICAgICsgZiJ7dHIoJ+eUn+aIkOaXtumXtCcpfToge2RhdGV0aW1lLm5vdygpLmlzb2Zvcm1hdCh0aW1lc3BlYz0nc2Vjb25kcycpfVxuIiwKICAgICAgICApCiAgICByZXR1cm4gb3V0cHV0X3BhdGgK
+"""日志系统：滚动文件日志 + 控制台输出 + 一键导出诊断包。"""
+
+from __future__ import annotations
+
+import logging
+import zipfile
+from datetime import datetime
+from logging.handlers import RotatingFileHandler
+from pathlib import Path
+from typing import Iterable, Optional
+
+from . import paths
+from .i18n import tr
+
+_LOGGER_NAME = "ios_flash_tool"
+_configured = False
+
+
+def setup_logging(level: int = logging.INFO) -> logging.Logger:
+    """初始化全局日志器，重复调用安全。"""
+    global _configured
+    logger = logging.getLogger(_LOGGER_NAME)
+    if _configured:
+        return logger
+
+    logger.setLevel(level)
+    logger.propagate = False
+    paths.logs_dir().mkdir(parents=True, exist_ok=True)
+
+    formatter = logging.Formatter(
+        fmt="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
+        datefmt="%Y-%m-%d %H:%M:%S",
+    )
+
+    file_handler = RotatingFileHandler(
+        paths.logs_dir() / "ift.log",
+        maxBytes=5 * 1024 * 1024,
+        backupCount=5,
+        encoding="utf-8",
+    )
+    file_handler.setFormatter(formatter)
+    logger.addHandler(file_handler)
+
+    console_handler = logging.StreamHandler()
+    console_handler.setFormatter(formatter)
+    console_handler.setLevel(logging.WARNING)
+    logger.addHandler(console_handler)
+
+    _configured = True
+    logger.info(tr("日志系统已初始化"))
+    return logger
+
+
+def get_logger(name: Optional[str] = None) -> logging.Logger:
+    """获取子日志器。"""
+    setup_logging()
+    if not name:
+        return logging.getLogger(_LOGGER_NAME)
+    return logging.getLogger(f"{_LOGGER_NAME}.{name}")
+
+
+def export_diagnostics(
+    output_path: Path, extra_files: Optional[Iterable[Path]] = None
+) -> Path:
+    """把日志文件与可选文件打包为诊断 zip。"""
+    output_path = Path(output_path)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    files = sorted(paths.logs_dir().glob("*.log"))
+    if extra_files:
+        files.extend(Path(item) for item in extra_files if Path(item).exists())
+    with zipfile.ZipFile(output_path, "w", zipfile.ZIP_DEFLATED) as archive:
+        for item in files:
+            archive.write(item, arcname=item.name)
+        archive.writestr(
+            "README.txt",
+            tr("iOS Flash Tool 诊断包。提交 Issue 前请检查并删除隐私信息。\n")
+            + f"{tr('生成时间')}: {datetime.now().isoformat(timespec='seconds')}\n",
+        )
+    return output_path

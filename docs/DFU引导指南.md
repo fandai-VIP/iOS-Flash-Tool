@@ -1,1 +1,53 @@
-IyBERlUg5byV5a+85oyH5Y2XCgrkuK3mlocgfCBbRW5nbGlzaF0oREZV5byV5a+85oyH5Y2XX0VOLm1kKQoKPiBERlXvvIhEZXZpY2UgRmlybXdhcmUgVXBkYXRl77yJ5qih5byP55So5LqO5Zyo6K6+5aSH5peg5rOV5q2j5bi45ZCv5Yqo5pe26L+b6KGM5bqV5bGC5oGi5aSN44CC5bGP5bmV5bqU5L+d5oyBKirlhajpu5EqKu+8m+iLpeWHuueOsCBBcHBsZSBMb2dv77yM6K+05piO5rKh5pyJ6L+b5YWlIERGVeOAggoKIyMg6YCa55So5YeG5aSHCgoxLiDlhbPpl63orr7lpIfjgIIKMi4g5L2/55So5Y6f6KOF5oiWIE1GaSDmlbDmja7nur/ov57mjqXnlLXohJHjgIIKMy4g56Gu5L+dIEFwcGxlIE1vYmlsZSBEZXZpY2UgU2VydmljZSDmraPlnKjov5DooYzjgIIKNC4g5omT5byA5pys5bel5YW344CM6K6+5aSH5LiO6amx5Yqo44CN6aG177yM5L6/5LqO5a6e5pe26KeC5a+f5qih5byP5Y+Y5YyW44CCCgojIyBpUGhvbmUgOCDlj4rmm7TmlrDmnLrlnovvvIjlkKsgaVBob25lIFggLyBYUyAvIDExIC8gMTIgLyAxMyAvIDE0IC8gMTUgLyAxNiDns7vliJfvvIkKCjEuIOWFs+acuuOAggoyLiDlv6vpgJ/mjInkuIDkuIvjgIzpn7Pph48gK+OAjeW5tuadvuW8gOOAggozLiDlv6vpgJ/mjInkuIDkuIvjgIzpn7Pph48gLeOAjeW5tuadvuW8gOOAggo0LiDnq4vljbPplb/mjInlj7PkvqfjgIzkvqfovrnmjInpkq7jgI3vvIzkuI3opoHmnb7miYvjgIIKNS4g5bGP5bmV5L+d5oyB5YWo6buR77yM5bel5YW35pi+56S644CMREZVIOaooeW8j+OAjeWQjuWNs+WPr+advuW8gOOAggoKPiDoi6XnnIvliLAgQXBwbGUgTG9nb++8jOivtOaYjuaMieS+p+i+ueaMiemSruaXtumXtOi/h+mVv++8jOivt+S7juatpemqpCAxIOmHjeadpeOAggoKIyMgaVBob25lIDcgLyA3IFBsdXMKCjEuIOWFs+acuuOAggoyLiDlkIzml7bplb/mjInjgIzpn7Pph48gLeOAjeWSjOOAjOS+p+i+ueaMiemSruOAjeOAggozLiDlsY/luZXlj5jpu5HlkI7vvIwqKueri+WNs+advuW8gOS+p+i+ueaMiemSrioq77yM57un57ut5oyJ5L2P44CM6Z+z6YePIC3jgI3nuqYgNSDnp5LjgIIKNC4g5bGP5bmV5L+d5oyB5YWo6buR77yM5bel5YW35pi+56S644CMREZVIOaooeW8j+OAjeWQjuadvuW8gOOAggoKIyMgaVBob25lIDZzIOWPiuabtOaXqeacuuWei++8iOWQqyBpUGhvbmUgU0Ug56ys5LiA5Luj77yJCgoxLiDlhbPmnLrjgIIKMi4g5ZCM5pe26ZW/5oyJIEhvbWUg6ZSu5LiO5L6n6L6577yI5oiW6aG26YOo77yJ5oyJ6ZKuIDEwIOenkuOAggozLiDmnb7lvIDkvqfovrnvvIjmiJbpobbpg6jvvInmjInpkq7vvIznu6fnu63mjInkvY8gSG9tZSDplK7nuqYgNSDnp5LjgIIKNC4g5bGP5bmV5L+d5oyB5YWo6buR77yM5bel5YW35pi+56S644CMREZVIOaooeW8j+OAjeWQjuadvuW8gCBIb21lIOmUruOAggoKIyMgaVBhZCDor7TmmI4KCuW4piBIb21lIOmUrueahCBpUGFkIOS4jiBpUGhvbmUgNnMg5rWB56iL55u45ZCM77yb5pegIEhvbWUg6ZSu55qEIGlQYWQgUHJvIC8gaVBhZCBBaXIgNCDlj4rmm7TmlrDmnLrlnovkuI4gaVBob25lIDgg5rWB56iL55u45ZCM44CCCgojIyDov5vlhaUgREZVIOWQjuWBmuS7gOS5iAoKMS4g5Zue5Yiw44CM5Zu65Lu25LiO562+5ZCN44CN6aG177yM6YCJ5oup5LuN6KKr562+5ZCN55qE5a6Y5pa554mI5pys44CCCjIuIOWcqOOAjOWIt+acuuOAjemhteeUn+aIkOiuoeWIkuW5tuW8gOWni+WIt+acuuOAggozLiDliLfmnLrlrozmiJDlkI7orr7lpIfkvJroh6rliqjph43lkK/jgIIKCiMjIOW4uOingemXrumimAoKLSAqKuW3peWFt+S4gOebtOaYvuekuuacqui/nuaOpSoq77ya5o2i5pWw5o2u57q/44CB5o2iIFVTQiDlj6PjgIHph43oo4UgQXBwbGUg6amx5Yqo44CCCi0gKirlsY/luZXkuq7otbflubbmmL7npLogQXBwbGUgTG9nbyoq77ya5rKh5pyJ6L+b5YWlIERGVe+8jOmHjeaWsOaTjeS9nOOAggotICoqaXJlY292ZXJ5IOaKpeadg+mZkOmUmeivryoq77ya5Lul566h55CG5ZGY6Lqr5Lu96L+Q6KGM5pys5bel5YW344CCCi0gKirov5vlhaUgREZVIOWQjuS7jeaXoOazleWIt+acuioq77ya56Gu6K6k5Zu65Lu25LuN5Zyo562+5ZCN5LiUIFNIQTEg5LiO5a6Y5pa55LiA6Ie044CCCg==
+# DFU 引导指南
+
+中文 | [English](DFU引导指南_EN.md)
+
+> DFU（Device Firmware Update）模式用于在设备无法正常启动时进行底层恢复。屏幕应保持**全黑**；若出现 Apple Logo，说明没有进入 DFU。
+
+## 通用准备
+
+1. 关闭设备。
+2. 使用原装或 MFi 数据线连接电脑。
+3. 确保 Apple Mobile Device Service 正在运行。
+4. 打开本工具「设备与驱动」页，便于实时观察模式变化。
+
+## iPhone 8 及更新机型（含 iPhone X / XS / 11 / 12 / 13 / 14 / 15 / 16 系列）
+
+1. 关机。
+2. 快速按一下「音量 +」并松开。
+3. 快速按一下「音量 -」并松开。
+4. 立即长按右侧「侧边按钮」，不要松手。
+5. 屏幕保持全黑，工具显示「DFU 模式」后即可松开。
+
+> 若看到 Apple Logo，说明按侧边按钮时间过长，请从步骤 1 重来。
+
+## iPhone 7 / 7 Plus
+
+1. 关机。
+2. 同时长按「音量 -」和「侧边按钮」。
+3. 屏幕变黑后，**立即松开侧边按钮**，继续按住「音量 -」约 5 秒。
+4. 屏幕保持全黑，工具显示「DFU 模式」后松开。
+
+## iPhone 6s 及更早机型（含 iPhone SE 第一代）
+
+1. 关机。
+2. 同时长按 Home 键与侧边（或顶部）按钮 10 秒。
+3. 松开侧边（或顶部）按钮，继续按住 Home 键约 5 秒。
+4. 屏幕保持全黑，工具显示「DFU 模式」后松开 Home 键。
+
+## iPad 说明
+
+带 Home 键的 iPad 与 iPhone 6s 流程相同；无 Home 键的 iPad Pro / iPad Air 4 及更新机型与 iPhone 8 流程相同。
+
+## 进入 DFU 后做什么
+
+1. 回到「固件与签名」页，选择仍被签名的官方版本。
+2. 在「刷机」页生成计划并开始刷机。
+3. 刷机完成后设备会自动重启。
+
+## 常见问题
+
+- **工具一直显示未连接**：换数据线、换 USB 口、重装 Apple 驱动。
+- **屏幕亮起并显示 Apple Logo**：没有进入 DFU，重新操作。
+- **irecovery 报权限错误**：以管理员身份运行本工具。
+- **进入 DFU 后仍无法刷机**：确认固件仍在签名且 SHA1 与官方一致。

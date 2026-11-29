@@ -1,1 +1,100 @@
-IiIi5a6J5YWo6Zeo5o6n77ya5omA5pyJ5Y2x6Zmp5pON5L2c5b+F6aG757uP6L+H5q2k5aSE77yM56aB5q2i55WM6Z2i5bGC57uV6L+H44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgpmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBkYXRhY2xhc3MsIGZpZWxkCmZyb20gdHlwaW5nIGltcG9ydCBBbnksIENhbGxhYmxlLCBMaXN0LCBPcHRpb25hbAoKZnJvbSAuLnV0aWxzLmkxOG4gaW1wb3J0IHRyCmZyb20gLmRldmljZSBpbXBvcnQgRGV2aWNlSW5mbywgTU9ERV9ERlUsIE1PREVfTk9STUFMLCBNT0RFX1JFQ09WRVJZCmZyb20gLmZpcm13YXJlIGltcG9ydCBGaXJtd2FyZUluZm8KCkNvbmZpcm1DYWxsYmFjayA9IENhbGxhYmxlW1tzdHIsIHN0ciwgc3RyXSwgYm9vbF0KCk1PREVfUFJFU0VSVkUgPSAicHJlc2VydmUiCk1PREVfRVJBU0UgPSAiZXJhc2UiCgoKQGRhdGFjbGFzcwpjbGFzcyBTYWZldHlEZWNpc2lvbjoKICAgIGFsbG93ZWQ6IGJvb2wKICAgIHJlYXNvbnM6IExpc3Rbc3RyXSA9IGZpZWxkKGRlZmF1bHRfZmFjdG9yeT1saXN0KQoKCmRlZiBlcmFzZV90b2tlbigpIC0+IHN0cjoKICAgICIiIuWujOaVtOWIt+acuuW/hemhu+aJi+WKqOi+k+WFpeeahOehruiupOaWh+Wtl++8jOmaj+eVjOmdouivreiogOWPmOWMluOAgiIiIgogICAgcmV0dXJuIHRyKCLmuIXnqbrorr7lpIciKQoKCmNsYXNzIFNhZmV0eUd1YXJkOgogICAgIiIi6ZuG5Lit566h55CG5LqM5qyh56Gu6K6k5LiO5LiN5Y+v56qB56C055qE57qi57q/44CCIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGNvbmZpZzogQW55LCBjb25maXJtZXI6IE9wdGlvbmFsW0NvbmZpcm1DYWxsYmFja10gPSBOb25lKSAtPiBOb25lOgogICAgICAgIHNlbGYuY29uZmlnID0gY29uZmlnCiAgICAgICAgc2VsZi5jb25maXJtZXIgPSBjb25maXJtZXIKCiAgICBkZWYgY29uZmlybShzZWxmLCB0aXRsZTogc3RyLCBtZXNzYWdlOiBzdHIsIGV4cGVjdGVkOiBzdHIgPSAiIikgLT4gYm9vbDoKICAgICAgICAiIiLml6Dnoa7orqTlmajml7bkuIDlvovmi5Lnu53vvIznu53kuI3pnZnpu5jmlL7ooYzjgIIiIiIKICAgICAgICBpZiBzZWxmLmNvbmZpcm1lciBpcyBOb25lOgogICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgICAgICByZXR1cm4gYm9vbChzZWxmLmNvbmZpcm1lcih0aXRsZSwgbWVzc2FnZSwgZXhwZWN0ZWQpKQoKICAgIGRlZiBwcmVmbGlnaHQoCiAgICAgICAgc2VsZiwKICAgICAgICBkZXZpY2U6IERldmljZUluZm8sCiAgICAgICAgZmlybXdhcmU6IE9wdGlvbmFsW0Zpcm13YXJlSW5mb10sCiAgICAgICAgdmVyaWZpZWQ6IGJvb2wsCiAgICAgICAgbW9kZTogc3RyLAogICAgICAgIGJhY2t1cF9kb25lOiBib29sLAogICAgICAgIGJhdHRlcnlfYWNrOiBib29sLAogICAgKSAtPiBTYWZldHlEZWNpc2lvbjoKICAgICAgICAiIiLliLfmnLrliY3mo4Dmn6XvvJvku7vkuIDnuqLnur/op6blj5HljbPnpoHmraLliLfmnLrjgIIiIiIKICAgICAgICByZWFzb25zOiBMaXN0W3N0cl0gPSBbXQoKICAgICAgICBpZiBkZXZpY2UubW9kZSBub3QgaW4gKE1PREVfTk9STUFMLCBNT0RFX1JFQ09WRVJZLCBNT0RFX0RGVSk6CiAgICAgICAgICAgIHJlYXNvbnMuYXBwZW5kKHRyKCLmnKrmo4DmtYvliLDorr7lpIfjgILor7fnoa7orqTmlbDmja7nur/jgIFVU0Ig56uv5Y+j5LiO6amx5Yqo44CCIikpCgogICAgICAgIGlmIGZpcm13YXJlIGlzIE5vbmU6CiAgICAgICAgICAgIHJlYXNvbnMuYXBwZW5kKHRyKCLku4UgQXBwbGUg5a6Y5pa5IElQU1cg6KKr5o6l5Y+X77yM56aB5q2i5L+u5pS55Zu65Lu25oiW6Ieq5a6a5LmJ5Zu65Lu244CCIikpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgaWYgbm90IGZpcm13YXJlLnNpZ25lZDoKICAgICAgICAgICAgICAgIHJlYXNvbnMuYXBwZW5kKHRyKCLor6XniYjmnKzlt7LlgZzmraLnrb7lkI3vvIznpoHmraLliLfmnLrjgIIiKSkKICAgICAgICAgICAgaWYgbm90IHZlcmlmaWVkOgogICAgICAgICAgICAgICAgcmVhc29ucy5hcHBlbmQodHIoIuWbuuS7tiBTSEExIOS4juWumOaWueS4jeS4gOiHtO+8jOemgeatouWIt+acuuOAgiIpKQoKICAgICAgICBpZiBub3QgdmVyaWZpZWQ6CiAgICAgICAgICAgIHJlYXNvbnMuYXBwZW5kKHRyKCLlm7rku7bmoKHpqozlpLHotKXvvJrph43mlrDku44gQXBwbGUg5a6Y5pa5IENETiDkuIvovb0gSVBTV++8jOWLv+S9v+eUqOS/ruaUuei/h+eahOWbuuS7tuOAgiIpKQoKICAgICAgICBpZiBkZXZpY2UuYmF0dGVyeSBpcyBub3QgTm9uZSBhbmQgZGV2aWNlLmJhdHRlcnkgPCAyMDoKICAgICAgICAgICAgcmVhc29ucy5hcHBlbmQodHIoIueUtemHj+S4jei2s++8muW9k+WJjSAlcyUl77yM6K+35YWI5YWF55S15ZCO5YaN5Yi35py644CCIikgJSBkZXZpY2UuYmF0dGVyeSkKICAgICAgICBlbGlmIGRldmljZS5iYXR0ZXJ5IGlzIE5vbmUgYW5kIG5vdCBiYXR0ZXJ5X2FjazoKICAgICAgICAgICAgcmVhc29ucy5hcHBlbmQodHIoIuaXoOazleivu+WPlueUtemHj++8jOivt+iHquihjOehruiupOeUtemHj+WFhei2s+OAgiIpKQoKICAgICAgICBpZiBtb2RlID09IE1PREVfUFJFU0VSVkUgYW5kIG5vdCBiYWNrdXBfZG9uZToKICAgICAgICAgICAgcmVhc29ucy5hcHBlbmQodHIoIuS/nei1hOaWmeWNh+e6p+S4jeaJv+ivuiAxMDAlIOS/neeVmeaVsOaNru+8jOWIt+acuuWJjeW/hemhu+WFiOWkh+S7veOAgiIpKQoKICAgICAgICBpZiBtb2RlIG5vdCBpbiAoTU9ERV9QUkVTRVJWRSwgTU9ERV9FUkFTRSk6CiAgICAgICAgICAgIHJlYXNvbnMuYXBwZW5kKHRyKCLliLfmnLrmqKHlvI/ml6DmlYjjgIIiKSkKCiAgICAgICAgcmV0dXJuIFNhZmV0eURlY2lzaW9uKGFsbG93ZWQ9bm90IHJlYXNvbnMsIHJlYXNvbnM9cmVhc29ucykKCiAgICBkZWYgY29uZmlybV9mbGFzaChzZWxmLCB0YXJnZXQ6IHN0ciwgbW9kZTogc3RyKSAtPiBib29sOgogICAgICAgICIiIuavj+S4gOasoeWIt+acuumDveW/hemhu+WNleeLrOehruiupOOAgiIiIgogICAgICAgIG1lc3NhZ2UgPSAoCiAgICAgICAgICAgIGYie3RyKCfliLfmnLonKX06IHt0YXJnZXR9XG4iCiAgICAgICAgICAgIGYie3RyKCflt6XkvZzmqKHlvI/vvJonKX0ge3RyKCfkv53otYTmlpnljYfnuqcnKSBpZiBtb2RlID09IE1PREVfUFJFU0VSVkUgZWxzZSB0cign5a6M5pW05Yi35py677yI5riF56m66K6+5aSH77yJJyl9XG5cbiIKICAgICAgICAgICAgKyB0cigi5omA5pyJ5Yi35py65pON5L2c5b+F6aG75LqM5qyh56Gu6K6k44CCIikKICAgICAgICAgICAgKyAiXG4iCiAgICAgICAgICAgICsgdHIoIuWIt+acuui/h+eoi+S4reivt+WLv+aWreW8gCBVU0Ig5oiW5YWz6Zet56iL5bqP44CCIikKICAgICAgICApCiAgICAgICAgcmV0dXJuIHNlbGYuY29uZmlybSh0cigi5Yi35py656Gu6K6kIiksIG1lc3NhZ2UsICIiKQoKICAgIGRlZiBjb25maXJtX2VyYXNlKHNlbGYsIHRhcmdldDogc3RyKSAtPiBib29sOgogICAgICAgICIiIuWujOaVtOWIt+acuumineWkluimgeaxguaJi+WKqOi+k+WFpeehruiupOaWh+Wtl+OAgiIiIgogICAgICAgIHRva2VuID0gZXJhc2VfdG9rZW4oKQogICAgICAgIG1lc3NhZ2UgPSAoCiAgICAgICAgICAgIGYie3RyKCfimqAg5a6M5pW05Yi35py65Lya5rC45LmF5riF56m66K6+5aSH5LiK55qE5omA5pyJ5pWw5o2u77yM5LiU5LiN5Y+v5pKk6ZSA77yBJyl9XG5cbiIKICAgICAgICAgICAgZiJ7dGFyZ2V0fVxuXG4iCiAgICAgICAgICAgIGYie3RyKCfor7fovpPlhaXjgIwlc+OAjeS7pee7p+e7re+8micpICUgdG9rZW59IgogICAgICAgICkKICAgICAgICByZXR1cm4gc2VsZi5jb25maXJtKHRyKCLlhY3otKPlo7DmmI4iKSwgbWVzc2FnZSwgdG9rZW4pCg==
+"""安全门控：所有危险操作必须经过此处，禁止界面层绕过。"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from typing import Any, Callable, List, Optional
+
+from ..utils.i18n import tr
+from .device import DeviceInfo, MODE_DFU, MODE_NORMAL, MODE_RECOVERY
+from .firmware import FirmwareInfo
+
+ConfirmCallback = Callable[[str, str, str], bool]
+
+MODE_PRESERVE = "preserve"
+MODE_ERASE = "erase"
+
+
+@dataclass
+class SafetyDecision:
+    allowed: bool
+    reasons: List[str] = field(default_factory=list)
+
+
+def erase_token() -> str:
+    """完整刷机必须手动输入的确认文字，随界面语言变化。"""
+    return tr("清空设备")
+
+
+class SafetyGuard:
+    """集中管理二次确认与不可突破的红线。"""
+
+    def __init__(self, config: Any, confirmer: Optional[ConfirmCallback] = None) -> None:
+        self.config = config
+        self.confirmer = confirmer
+
+    def confirm(self, title: str, message: str, expected: str = "") -> bool:
+        """无确认器时一律拒绝，绝不静默放行。"""
+        if self.confirmer is None:
+            return False
+        return bool(self.confirmer(title, message, expected))
+
+    def preflight(
+        self,
+        device: DeviceInfo,
+        firmware: Optional[FirmwareInfo],
+        verified: bool,
+        mode: str,
+        backup_done: bool,
+        battery_ack: bool,
+    ) -> SafetyDecision:
+        """刷机前检查；任一红线触发即禁止刷机。"""
+        reasons: List[str] = []
+
+        if device.mode not in (MODE_NORMAL, MODE_RECOVERY, MODE_DFU):
+            reasons.append(tr("未检测到设备。请确认数据线、USB 端口与驱动。"))
+
+        if firmware is None:
+            reasons.append(tr("仅 Apple 官方 IPSW 被接受，禁止修改固件或自定义固件。"))
+        else:
+            if not firmware.signed:
+                reasons.append(tr("该版本已停止签名，禁止刷机。"))
+            if not verified:
+                reasons.append(tr("固件 SHA1 与官方不一致，禁止刷机。"))
+
+        if not verified:
+            reasons.append(tr("固件校验失败：重新从 Apple 官方 CDN 下载 IPSW，勿使用修改过的固件。"))
+
+        if device.battery is not None and device.battery < 20:
+            reasons.append(tr("电量不足：当前 %s%%，请先充电后再刷机。") % device.battery)
+        elif device.battery is None and not battery_ack:
+            reasons.append(tr("无法读取电量，请自行确认电量充足。"))
+
+        if mode == MODE_PRESERVE and not backup_done:
+            reasons.append(tr("保资料升级不承诺 100% 保留数据，刷机前必须先备份。"))
+
+        if mode not in (MODE_PRESERVE, MODE_ERASE):
+            reasons.append(tr("刷机模式无效。"))
+
+        return SafetyDecision(allowed=not reasons, reasons=reasons)
+
+    def confirm_flash(self, target: str, mode: str) -> bool:
+        """每一次刷机都必须单独确认。"""
+        message = (
+            f"{tr('刷机')}: {target}\n"
+            f"{tr('工作模式：')} {tr('保资料升级') if mode == MODE_PRESERVE else tr('完整刷机（清空设备）')}\n\n"
+            + tr("所有刷机操作必须二次确认。")
+            + "\n"
+            + tr("刷机过程中请勿断开 USB 或关闭程序。")
+        )
+        return self.confirm(tr("刷机确认"), message, "")
+
+    def confirm_erase(self, target: str) -> bool:
+        """完整刷机额外要求手动输入确认文字。"""
+        token = erase_token()
+        message = (
+            f"{tr('⚠ 完整刷机会永久清空设备上的所有数据，且不可撤销！')}\n\n"
+            f"{target}\n\n"
+            f"{tr('请输入「%s」以继续：') % token}"
+        )
+        return self.confirm(tr("免责声明"), message, token)

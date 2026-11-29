@@ -1,1 +1,24 @@
-IiIi5rWB5byP5ZOI5biM5bel5YW377ya55So5LqOIElQU1cg5LiO5aSH5Lu95paH5Lu25a6M5pW05oCn5qCh6aqM44CCIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgaGFzaGxpYgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB0eXBpbmcgaW1wb3J0IFR1cGxlCgoKZGVmIGhhc2hfZmlsZShwYXRoOiBQYXRoLCBhbGdvcml0aG06IHN0ciA9ICJzaGExIiwgY2h1bmtfc2l6ZTogaW50ID0gMTAyNCAqIDEwMjQpIC0+IHN0cjoKICAgICIiIua1geW8j+iuoeeul+aWh+S7tuWTiOW4jO+8jOmBv+WFjeWkpyBJUFNXIOS4gOasoeivu+WFpeWGheWtmOOAgiIiIgogICAgZGlnZXN0ID0gaGFzaGxpYi5uZXcoYWxnb3JpdGhtKQogICAgd2l0aCBQYXRoKHBhdGgpLm9wZW4oInJiIikgYXMgaGFuZGxlOgogICAgICAgIGZvciBjaHVuayBpbiBpdGVyKGxhbWJkYTogaGFuZGxlLnJlYWQoY2h1bmtfc2l6ZSksIGIiIik6CiAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoY2h1bmspCiAgICByZXR1cm4gZGlnZXN0LmhleGRpZ2VzdCgpLmxvd2VyKCkKCgpkZWYgdmVyaWZ5X2hhc2goCiAgICBwYXRoOiBQYXRoLCBleHBlY3RlZDogc3RyLCBhbGdvcml0aG06IHN0ciA9ICJzaGExIgopIC0+IFR1cGxlW2Jvb2wsIHN0cl06CiAgICAiIiLov5Tlm54gKOaYr+WQpuWMuemFjSwg5a6e6ZmF5ZOI5biMKeOAgmV4cGVjdGVkIOS4uuepuuaXtuinhuS4uuagoemqjOWksei0peOAgiIiIgogICAgYWN0dWFsID0gaGFzaF9maWxlKHBhdGgsIGFsZ29yaXRobSkKICAgIHJldHVybiAoYm9vbChleHBlY3RlZCkgYW5kIGFjdHVhbCA9PSBleHBlY3RlZC5zdHJpcCgpLmxvd2VyKCksIGFjdHVhbCkK
+"""流式哈希工具：用于 IPSW 与备份文件完整性校验。"""
+
+from __future__ import annotations
+
+import hashlib
+from pathlib import Path
+from typing import Tuple
+
+
+def hash_file(path: Path, algorithm: str = "sha1", chunk_size: int = 1024 * 1024) -> str:
+    """流式计算文件哈希，避免大 IPSW 一次读入内存。"""
+    digest = hashlib.new(algorithm)
+    with Path(path).open("rb") as handle:
+        for chunk in iter(lambda: handle.read(chunk_size), b""):
+            digest.update(chunk)
+    return digest.hexdigest().lower()
+
+
+def verify_hash(
+    path: Path, expected: str, algorithm: str = "sha1"
+) -> Tuple[bool, str]:
+    """返回 (是否匹配, 实际哈希)。expected 为空时视为校验失败。"""
+    actual = hash_file(path, algorithm)
+    return (bool(expected) and actual == expected.strip().lower(), actual)

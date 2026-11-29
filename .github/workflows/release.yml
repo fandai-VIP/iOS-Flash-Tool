@@ -1,1 +1,63 @@
-bmFtZTogUmVsZWFzZQoKb246CiAgcHVzaDoKICAgIHRhZ3M6CiAgICAgIC0gInYqIgoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHdyaXRlCgpqb2JzOgogIGJ1aWxkOgogICAgbmFtZTogQnVpbGQgV2luZG93cyBleGUgd2l0aCBjaGVja3N1bQogICAgcnVucy1vbjogd2luZG93cy1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IENoZWNrb3V0CiAgICAgICAgdXNlczogYWN0aW9ucy9jaGVja291dEB2NAoKICAgICAgLSBuYW1lOiBTZXQgdXAgUHl0aG9uCiAgICAgICAgdXNlczogYWN0aW9ucy9zZXR1cC1weXRob25AdjUKICAgICAgICB3aXRoOgogICAgICAgICAgcHl0aG9uLXZlcnNpb246ICIzLjEwIgoKICAgICAgLSBuYW1lOiBJbnN0YWxsIGRlcGVuZGVuY2llcwogICAgICAgIHJ1bjogfAogICAgICAgICAgcHl0aG9uIC1tIHBpcCBpbnN0YWxsIC0tdXBncmFkZSBwaXAKICAgICAgICAgIHB5dGhvbiAtbSBwaXAgaW5zdGFsbCAtciByZXF1aXJlbWVudHMudHh0CgogICAgICAtIG5hbWU6IEJ1aWxkIHdpdGggUHlJbnN0YWxsZXIKICAgICAgICBydW46IGNtZCAvYyBidWlsZC5iYXQKCiAgICAgIC0gbmFtZTogR2VuZXJhdGUgU0hBMjU2IGNoZWNrc3VtcwogICAgICAgIHNoZWxsOiBwb3dlcnNoZWxsCiAgICAgICAgcnVuOiB8CiAgICAgICAgICAkZmlsZXMgPSBAKCJkaXN0XElPU0ZsYXNoVG9vbC5leGUiKQogICAgICAgICAgJGxpbmVzID0gZm9yZWFjaCAoJGYgaW4gJGZpbGVzKSB7CiAgICAgICAgICAgIGlmIChUZXN0LVBhdGggJGYpIHsKICAgICAgICAgICAgICAkaGFzaCA9IChHZXQtRmlsZUhhc2ggLUFsZ29yaXRobSBTSEEyNTYgLVBhdGggJGYpLkhhc2guVG9Mb3dlcigpCiAgICAgICAgICAgICAgIiRoYXNoICAkKFtTeXN0ZW0uSU8uUGF0aF06OkdldEZpbGVOYW1lKCRmKSkiCiAgICAgICAgICAgIH0KICAgICAgICAgIH0KICAgICAgICAgICRsaW5lcyB8IFNldC1Db250ZW50IC1FbmNvZGluZyB1dGY4IFNIQTI1NlNVTVMudHh0CiAgICAgICAgICBHZXQtQ29udGVudCBTSEEyNTZTVU1TLnR4dAoKICAgICAgLSBuYW1lOiBVcGxvYWQgYXJ0aWZhY3QKICAgICAgICB1c2VzOiBhY3Rpb25zL3VwbG9hZC1hcnRpZmFjdEB2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBuYW1lOiBJT1NGbGFzaFRvb2wKICAgICAgICAgIHBhdGg6IHwKICAgICAgICAgICAgZGlzdC9JT1NGbGFzaFRvb2wuZXhlCiAgICAgICAgICAgIFNIQTI1NlNVTVMudHh0CgogICAgICAtIG5hbWU6IFB1Ymxpc2ggR2l0SHViIFJlbGVhc2UKICAgICAgICB1c2VzOiBzb2Z0cHJvcHMvYWN0aW9uLWdoLXJlbGVhc2VAdjIKICAgICAgICB3aXRoOgogICAgICAgICAgZmlsZXM6IHwKICAgICAgICAgICAgZGlzdC9JT1NGbGFzaFRvb2wuZXhlCiAgICAgICAgICAgIFNIQTI1NlNVTVMudHh0CiAgICAgICAgICBnZW5lcmF0ZV9yZWxlYXNlX25vdGVzOiB0cnVlCiAgICAgICAgICBib2R5OiB8CiAgICAgICAgICAgIOKaoCDliLfmnLrmnInpo47pmanvvIzkvb/nlKjliY3or7fpmIXor7sgUkVBRE1FIOS4reeahOWFjei0o+WjsOaYjuOAggogICAgICAgICAgICDmnKzlj5HluIPljIXkuI3ljIXlkKsgbGliaW1vYmlsZWRldmljZSDkuozov5vliLbvvIzor7fmjIkgYmluL1JFQURNRS5tZCDoh6rooYzmlL7lhaXjgIIKICAgICAgICAgICAg5q+P5LiqIGV4ZSDlnYfpmYTluKYgU0hBMjU2U1VNUy50eHQg5qCh6aqM56CB44CCCg==
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build Windows exe with checksum
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Build with PyInstaller
+        run: cmd /c build.bat
+
+      - name: Generate SHA256 checksums
+        shell: powershell
+        run: |
+          $files = @("dist\IOSFlashTool.exe")
+          $lines = foreach ($f in $files) {
+            if (Test-Path $f) {
+              $hash = (Get-FileHash -Algorithm SHA256 -Path $f).Hash.ToLower()
+              "$hash  $([System.IO.Path]::GetFileName($f))"
+            }
+          }
+          $lines | Set-Content -Encoding utf8 SHA256SUMS.txt
+          Get-Content SHA256SUMS.txt
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: IOSFlashTool
+          path: |
+            dist/IOSFlashTool.exe
+            SHA256SUMS.txt
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/IOSFlashTool.exe
+            SHA256SUMS.txt
+          generate_release_notes: true
+          body: |
+            ⚠ 刷机有风险，使用前请阅读 README 中的免责声明。
+            本发布包不包含 libimobiledevice 二进制，请按 bin/README.md 自行放入。
+            每个 exe 均附带 SHA256SUMS.txt 校验码。

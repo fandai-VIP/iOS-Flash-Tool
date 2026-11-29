@@ -1,1 +1,43 @@
-IyDotKHnjK7mjIfljZcKCuS4reaWhyB8IFtFbmdsaXNoXShDT05UUklCVVRJTkdfRU4ubWQpCgrmhJ/osKLkvaDmhL/mhI/orqnov5nkuKrlt6Xlhbfmm7TlronlhajkuIDngrnjgILov5nph4znmoTmr4/kuIDooYzku6PnoIHpg73lj6/og73lvbHlk43liKvkurrnmoTorr7lpIfvvIzor7fosKjmhY7jgIIKCiMjIOW8gOWPkeeOr+WigwoKLSBXaW5kb3dzIDEwLzExICsgUHl0aG9uIDMuMTArCi0gYHBpcCBpbnN0YWxsIC1yIHJlcXVpcmVtZW50cy50eHRgCi0gYHB5dGhvbiAtbSBzcmMubWFpbmAg5ZCv5YqoCi0g6Ieq6KGM5YeG5aSHIGBiaW4vYCDkuIvnmoQgbGliaW1vYmlsZWRldmljZSDlrpjmlrnnqLPlrprniYjlt6XlhbcKCiMjIOaPkOS6pOa1geeoiwoKMS4gRm9yayDku5PlupPvvIzliJvlu7rliIbmlK/vvJpgZmVhdHVyZS94eHhg44CBYGZpeC94eHhg44CBYGRvY3MveHh4YOOAggoyLiDpgbXlroggUEVQOO+8mjQg56m65qC857yp6L+b77yM6KGM5a695bu66K6u5LiN6LaF6L+HIDEyMO+8jOazqOmHiuivtOaYjuOAjOS4uuS7gOS5iOOAjeiAjOS4jeWPquaYr+OAjOWBmuS7gOS5iOOAjeOAggozLiDmlrDlip/og73lv4XpobvpmYTluKbvvJrkvb/nlKjlnLrmma/jgIHlronlhajlvbHlk43liIbmnpDjgIHnnJ/lrp7orr7lpIfmiJbmqKHmi5/mtYvor5XorrDlvZXjgIIKNC4g5pys5Zyw5omn6KGMIGBweXRob24gLW0gY29tcGlsZWFsbCAtcSBzcmNgIOS4jiBgZmxha2U4IHNyYyAtLW1heC1saW5lLWxlbmd0aD0xMjAgLS1leHRlbmQtaWdub3JlPUU1MDEsVzUwM2DjgIIKNS4g5o+Q5LqkIFBS77yM5o+P6L+w5pS55Yqo6IyD5Zu05LiO6aqM6K+B5pa55byP44CCCgojIyDkuI3lj6/op6bnorDnmoTnuqLnur8KCi0g5LiN5b6X57uV6L+HIGBzcmMvY29yZS9zYWZldHkucHlgIOeahOS6jOasoeehruiupOOAggotIOS4jeW+l+WFgeiuuOmdnuWumOaWuSBJUFNX44CB6LaK54ux5Zu65Lu25oiW5L+u5pS56L+H55qE5Zu65Lu244CCCi0g5LiN5b6X57uV6L+HIEFwcGxlIOetvuWQjeacuuWItu+8jOS4jeW+l+mbhuaIkCBUU1Mg56Wo5o2u5Lyq6YCg5oiWIFNIU0gg57uV6L+H44CCCi0g5LiN5b6X5re75Yqg6LaK54ux44CB57uVIElE44CB56C06Kej5r+A5rS744CB5bm/5ZGK44CB6YGl5rWL5oiW6Zet5rqQ5L6d6LWW44CCCi0g5LiN5b6X6Z2Z6buY5LiK5Lyg5pel5b+X44CB6K6+5aSH5L+h5oGv5oiW5Zu65Lu25Yiw5Lu75L2V5pyN5Yqh5Zmo44CCCi0g5LiN5b6X5oqKIGxpYmltb2JpbGVkZXZpY2Ug5LqM6L+b5Yi25oiW5L+u5pS56L+H55qE5LiK5ri45rqQ56CB5o+Q5Lqk5Yiw5LuT5bqT44CCCgojIyBJc3N1ZSDop4TojIMKCi0gQnVnIOWPjemmiO+8muS9v+eUqCBCdWcg5qih5p2/77yM5aGr5YaZ5py65Z6L44CBUHJvZHVjdFR5cGXjgIFpT1Mg54mI5pys44CB5Yi35py65qih5byP5LiO6ISx5pWP6ZSZ6K+v5pel5b+X44CCCi0g5Yqf6IO95bu66K6u77ya5L2/55So5bu66K6u5qih5p2/77yM6K+05piO55yf5a6e5Zy65pmv77yM5bm256Gu6K6k5LiN5raJ5Y+K6L+d6KeE5Yqf6IO944CCCi0g5raJ5Y+K5Y+Y56CW55qEIElzc3VlIOivt+eri+WNs+WBnOatoue7p+e7reWIt+acuu+8jOW5tuS7juOAjOaXpeW/l+OAjemhteWvvOWHuuiviuaWreWMheOAggoKIyMg6KGM5Li65YeG5YiZCgrlsIrph43mr4/kuIDkvY3otKHnjK7ogIXjgILkuI3opoHmj5DkuqTlkKvmnInmgbbmhI/ku6PnoIHjgIHlub/lkYrjgIHpgaXmtYvmiJbpl63mupDkvp3otZbnmoTooaXkuIHjgIIKCiMjIOiuuOWPr+ivgQoK5o+Q5Lqk5Y2z6KGo56S65L2g5ZCM5oSP6Ieq5bex55qE6LSh54yu5LulIE1JVCDorrjlj6/or4Hlj5HluIPjgIIK
+# 贡献指南
+
+中文 | [English](CONTRIBUTING_EN.md)
+
+感谢你愿意让这个工具更安全一点。这里的每一行代码都可能影响别人的设备，请谨慎。
+
+## 开发环境
+
+- Windows 10/11 + Python 3.10+
+- `pip install -r requirements.txt`
+- `python -m src.main` 启动
+- 自行准备 `bin/` 下的 libimobiledevice 官方稳定版工具
+
+## 提交流程
+
+1. Fork 仓库，创建分支：`feature/xxx`、`fix/xxx`、`docs/xxx`。
+2. 遵守 PEP8：4 空格缩进，行宽建议不超过 120，注释说明「为什么」而不只是「做什么」。
+3. 新功能必须附带：使用场景、安全影响分析、真实设备或模拟测试记录。
+4. 本地执行 `python -m compileall -q src` 与 `flake8 src --max-line-length=120 --extend-ignore=E501,W503`。
+5. 提交 PR，描述改动范围与验证方式。
+
+## 不可触碰的红线
+
+- 不得绕过 `src/core/safety.py` 的二次确认。
+- 不得允许非官方 IPSW、越狱固件或修改过的固件。
+- 不得绕过 Apple 签名机制，不得集成 TSS 票据伪造或 SHSH 绕过。
+- 不得添加越狱、绕 ID、破解激活、广告、遥测或闭源依赖。
+- 不得静默上传日志、设备信息或固件到任何服务器。
+- 不得把 libimobiledevice 二进制或修改过的上游源码提交到仓库。
+
+## Issue 规范
+
+- Bug 反馈：使用 Bug 模板，填写机型、ProductType、iOS 版本、刷机模式与脱敏错误日志。
+- 功能建议：使用建议模板，说明真实场景，并确认不涉及违规功能。
+- 涉及变砖的 Issue 请立即停止继续刷机，并从「日志」页导出诊断包。
+
+## 行为准则
+
+尊重每一位贡献者。不要提交含有恶意代码、广告、遥测或闭源依赖的补丁。
+
+## 许可证
+
+提交即表示你同意自己的贡献以 MIT 许可证发布。

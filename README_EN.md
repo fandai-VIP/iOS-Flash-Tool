@@ -1,1 +1,120 @@
-IyBpT1MgRmxhc2ggVG9vbAoKW+S4reaWh10oUkVBRE1FLm1kKSB8IEVuZ2xpc2gKCj4gQSBXaW5kb3dzIGRlc2t0b3AgaU9TIGZsYXNoaW5nIHV0aWxpdHkgd3JhcHBpbmcgdGhlIG9wZW4tc291cmNlIGBsaWJpbW9iaWxlZGV2aWNlYCAvIGBpZGV2aWNlcmVzdG9yZWAgbGlicmFyaWVzLiBPcGVuIHNvdXJjZSwgYWQtZnJlZSwgbm8gYnVuZGxlcywgc3RhYmlsaXR5IGZpcnN0LgoKPiAjIyDimqDvuI8gRGlzY2xhaW1lcgo+Cj4gKipGbGFzaGluZyBpcyByaXNreS4gUHJvY2VlZCB3aXRoIGNhdXRpb24uIEZvciB0ZWNobmljYWwgZXhjaGFuZ2Ugb25seSEqKiBJbXByb3BlciBvcGVyYXRpb24gbWF5IGJyaWNrIHRoZSBkZXZpY2UsIHBlcm1hbmVudGx5IGVyYXNlIGRhdGEsIG9yIHZvaWQgdGhlIHdhcnJhbnR5Lgo+IFRoZSBhdXRob3IgYW5kIGNvbnRyaWJ1dG9ycyBhcmUgbm90IGxpYWJsZSBmb3IgYW55IGRldmljZSBkYW1hZ2UsIGRhdGEgbG9zcywgb3IgaW5kaXJlY3QgZGFtYWdlcy4KPiBSZWFkIHRoZSBmdWxsIFtEaXNjbGFpbWVyXShkb2NzL+WFjei0o+WjsOaYjl9FTi5tZCkgYmVmb3JlIHVzZSBhbmQgYmFjayB1cCBpbXBvcnRhbnQgZGF0YSB5b3Vyc2VsZi4KCj4gIyMg4pyFIENvbXBsaWFuY2UKPgo+ICoqVGhpcyB0b29sIHN1cHBvcnRzIG9mZmljaWFsIEFwcGxlIElQU1cgZmlybXdhcmUgb25seS4gSXQgcHJvdmlkZXMgbm8gamFpbGJyZWFrLCBpQ2xvdWQvYWN0aXZhdGlvbi1sb2NrIGJ5cGFzcywgb3IgQXBwbGUgc2lnbmF0dXJlIGJ5cGFzcy4qKgo+IFNpZ25pbmcgbWV0YWRhdGEgaXMgdXNlZCBvbmx5IHRvIGRldGVybWluZSB3aGV0aGVyIEFwcGxlIHN0aWxsIHNpZ25zIGEgdmVyc2lvbi4gQWxsIGRvd25sb2FkIFVSTHMgcG9pbnQgdG8gQXBwbGUncyBvZmZpY2lhbCBDRE4uIFRoZSB0b29sIGRvZXMgbm90IGhvc3QsIG1vZGlmeSwgb3IgcmVkaXN0cmlidXRlIGZpcm13YXJlLgoKLS0tCgojIyBJbnRyb2R1Y3Rpb24KCmBpZGV2aWNlcmVzdG9yZWAgaXMgdGhlIGxpYmltb2JpbGVkZXZpY2UgY29tbXVuaXR5J3MgY29tcGxldGUgb3Blbi1zb3VyY2UgaW1wbGVtZW50YXRpb24gb2YgdGhlIGlPUyByZXN0b3JlIGZsb3csIGJ1dCBpdCBpcyBhIGNvbW1hbmQtbGluZSB0b29sIHdpdGhvdXQgdXNlciBndWlkYW5jZSwgdmVyaWZpY2F0aW9uLCBvciBzYWZldHkgZ2F0ZXMuIFRoaXMgcHJvamVjdCBhZGRzIHRoZSBndWFyZHJhaWxzOiBhbGwgZGFuZ2Vyb3VzIG9wZXJhdGlvbnMgZ28gdGhyb3VnaCBgU2FmZXR5R3VhcmRgOyBmbGFzaGluZyBpcyBkaXNhYmxlZCB3aGVuIHNpZ25pbmcgZXhwaXJlZCwgdmVyaWZpY2F0aW9uIGZhaWxzLCBvciB0aGUgYmF0dGVyeSBpcyB0b28gbG93LiBQcmVzZXJ2ZS1kYXRhIHVwZGF0ZXMgcmVxdWlyZSBhIGJhY2t1cCBwcm9tcHQsIGFuZCBmdWxsIHJlc3RvcmVzIHJlcXVpcmUgdHlwZWQgY29uZmlybWF0aW9uLgoKIyMgRmVhdHVyZXMKCi0gKipEZXZpY2UgYW5kIGRyaXZlciBkZXRlY3Rpb24qKjogbm9ybWFsIC8gcmVjb3ZlcnkgLyBERlUgbW9kZXM7IHJlYWRzIG1vZGVsLCBFQ0lELCBpT1MgdmVyc2lvbiwgc2VyaWFsLCBhbmQgYWN0aXZhdGlvbiBzdGF0ZTsgY2hlY2tzIEFwcGxlIE1vYmlsZSBEZXZpY2UgU2VydmljZTsgYmxvY2tzIGJlbG93IDIwJSBiYXR0ZXJ5LgotICoqT2ZmaWNpYWwgZmlybXdhcmUgbWFuYWdlbWVudCoqOiBsaXN0cyB2ZXJzaW9ucyBjdXJyZW50bHkgc2lnbmVkIGZvciB0aGUgZGV2aWNlOyBhY2NlcHRzIEFwcGxlIENETiBVUkxzIG9ubHk7IHN0cmVhbXMgZG93bmxvYWRzIHdpdGggc3BlZWQvcHJvZ3Jlc3M7IGltcG9ydHMgbG9jYWwgSVBTVyB3aXRoIFNIQTEgdmVyaWZpY2F0aW9uIGFnYWluc3QgQXBwbGUncyB2YWx1ZS4KLSAqKkxvc3NsZXNzIGZsYXNoaW5nIGVuZ2luZSoqOiBwcmVzZXJ2ZS1kYXRhIHVwZGF0ZSAoZGVmYXVsdCkgYW5kIGZ1bGwgcmVzdG9yZSAoYC0tZXJhc2VgKTsgbWFuZGF0b3J5IGJhY2t1cCBwcm9tcHQ7IHZpc2libGUgZXh0cmFjdCAvIHZlcmlmeSAvIHdyaXRlIC8gcmVib290IHBoYXNlczsgZmFpbHVyZXMgdXN1YWxseSBsZWF2ZSB0aGUgZGV2aWNlIGluIFJlY292ZXJ5IG1vZGUgZm9yIGFuIGltbWVkaWF0ZSByZS1mbGFzaCByZXNjdWUuCi0gKipIZWxwZXIgdG9vbHMqKjogZW50ZXIgLyBleGl0IFJlY292ZXJ5OyBtb2RlbC1zcGVjaWZpYyBERlUgZ3VpZGVzOyBiYWNrdXAgbWFuYWdlbWVudCwgaW50ZWdyaXR5IHZlcmlmaWNhdGlvbiwgYW5kIHNlbGVjdGl2ZSBleHBvcnQ7IGF1dG9tYXRpYyBlcnJvci1jb2RlIGV4cGxhbmF0aW9ucy4KLSAqKkRpYWdub3N0aWNzIGFuZCBsb2dzKio6IHJvbGxpbmcgbG9ncywgb25lLWNsaWNrIGRpYWdub3N0aWMgZXhwb3J0LCBjcmFzaCByZXBvcnRzIGZvciBJc3N1ZXMsIGFuZCBhbiBGQVEgY292ZXJpbmcgdGhlIHZhc3QgbWFqb3JpdHkgb2YgZmxhc2hpbmcgZXJyb3JzLgotICoqQmlsaW5ndWFsIFVJKio6IENoaW5lc2UgYnkgZGVmYXVsdCwgaW5zdGFudCBzd2l0Y2ggdmlhIHRoZSB0b29sYmFyIExhbmd1YWdlIGRyb3AtZG93bjsgY29uZmlybWF0aW9uIHRva2VucyBmb2xsb3cgdGhlIGxhbmd1YWdlIChg56Gu6K6k5omn6KGMYCAvIGBDT05GSVJNYCkuCgojIyBVSSBQcmV2aWV3CgpgYGAK4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQCuKUgiDimqAgRGlzY2xhaW1lcjogZmxhc2hpbmcgaXMgcmlza3kuIE9mZmljaWFsIElQU1cgb25seTsgbm8gYnlwYXNzL2phaWxicmVhay4g4pSCCuKUgiBNb2RlOiBbUHJlc2VydmUgRGF0YSB2XSAgTGFuZ3VhZ2U6IFtFbmdsaXNoIHZdICBbUmVzY2FuIERldmljZV0gICAgICAg4pSCCuKUgiDilIwgRGV2aWNlIFN0YXR1cyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilJAg4pSCCuKUgiDilIIgU3RhdGU6IE5vcm1hbCAgTW9kZWw6IGlQaG9uZSAxMyBQcm8gIENvZGVuYW1lOiBpUGhvbmUxNCwyIGlPUzoxNy41LjHilIIK4pSCIOKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmCDilIIK4pSCIFtEZXZpY2VdW0Zpcm13YXJlXVtCYWNrdXBdW0ZsYXNoXVtERlUgR3VpZGVdW0xvZ10gICAgICAgICAgICAgICAgICAgIOKUggrilIIgRmxhc2ggdGFiOiBzaWduZWQgdmVyc2lvbnMgKyBiYWNrdXAgZ2F0ZXMgKyBwaGFzZXMgKyBTdGFydC9SZXNjdWUgICAg4pSCCuKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmApgYGAKCiMjIERvd25sb2FkcwoKLSBTb3VyY2U6IGBnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL2ZhbmRhaS1WSVAvaU9TLUZsYXNoLVRvb2wuZ2l0YAotIFN0YWJsZSBleGU6IHRoZSAqKlJlbGVhc2VzKiogcGFnZSAodGFncyBidWlsZCBhdXRvbWF0aWNhbGx5IHdpdGggU0hBMjU2IGNoZWNrc3VtcykuCi0gbGliaW1vYmlsZWRldmljZSB0b29sczogcGxhY2Ugb2ZmaWNpYWwgc3RhYmxlIGJpbmFyaWVzIHBlciBbYmluL1JFQURNRV9FTi5tZF0oYmluL1JFQURNRV9FTi5tZCkuCgojIyBEZXBlbmRlbmNpZXMKCnwgRGVwZW5kZW5jeSB8IFB1cnBvc2UgfCBEaXN0cmlidXRlZD8gfAp8IC0tLSB8IC0tLSB8IC0tLSB8CnwgUHl0aG9uIDMuMTArIHwgUnVuIGZyb20gc291cmNlIHwgTm8gfAp8IFB5UXQ1IHwgRGVza3RvcCBVSSB8IHZpYSBwaXAgfAp8IFB5SW5zdGFsbGVyIHwgU2luZ2xlLWZpbGUgZXhlIHwgdmlhIHBpcCB8CnwgbGliaW1vYmlsZWRldmljZSAvIGlkZXZpY2VyZXN0b3JlIHwgRGV2aWNlIEkvTyBhbmQgcmVzdG9yZSBlbmdpbmUgfCBObywgcGxhY2UgaW4gYGJpbi9gIHwKfCBBcHBsZSBNb2JpbGUgRGV2aWNlIFNlcnZpY2UgfCBXaW5kb3dzIFVTQiBkcml2ZXIgc2VydmljZSB8IE5vLCBmcm9tIGlUdW5lcyAvIEFwcGxlIGRyaXZlciB8CgojIyBRdWljayBTdGFydAoKYGBgYmF0CmdpdCBjbG9uZSBodHRwczovL2dpdGh1Yi5jb20vZmFuZGFpLVZJUC9pT1MtRmxhc2gtVG9vbC5naXQKY2QgaU9TLUZsYXNoLVRvb2wKcGlwIGluc3RhbGwgLXIgcmVxdWlyZW1lbnRzLnR4dApweXRob24gLW0gc3JjLm1haW4KYGBgCgpTZWUgdGhlIFtVc2VyIEd1aWRlXShkb2NzL+S9v+eUqOaVmeeoi19FTi5tZCksIHRoZSBbREZVIEd1aWRlXShkb2NzL0RGVeW8leWvvOaMh+WNl19FTi5tZCksIGFuZCB0aGUgW0ZBUV0oZG9jcy/luLjop4HmiqXplJnop6PlhrNfRU4ubWQpLiBCdWlsZCBhbmQgcmVsZWFzZSBpbnN0cnVjdGlvbnM6IFtQYWNrYWdpbmcgJiBSZWxlYXNlXShkb2NzL+aJk+WMheS4juWPkeW4g+aMh+WNl19FTi5tZCkuCgojIyBTYWZldHkgUnVsZXMKCjEuIE9mZmljaWFsIEFwcGxlIElQU1cgb25seTsgbm8gbW9kaWZpZWQsIGN1c3RvbSwgb3IgamFpbGJyb2tlbiBmaXJtd2FyZS4KMi4gT25seSBzaWduZWQgdmVyc2lvbnMgbWF5IGJlIGZsYXNoZWQ7IEFwcGxlJ3Mgc2lnbmF0dXJlIG1lY2hhbmlzbSBpcyBuZXZlciBieXBhc3NlZC4KMy4gUHJlc2VydmUtZGF0YSB1cGdyYWRlcyBtdXN0IHByb21wdCBmb3IgYmFja3VwIGFuZCBkbyBub3QgZ3VhcmFudGVlIDEwMCUgZGF0YSByZXRlbnRpb24uCjQuIEV2ZXJ5IGZsYXNoIHJlcXVpcmVzIHNlY29uZGFyeSBjb25maXJtYXRpb247IGEgZnVsbCByZXN0b3JlIHJlcXVpcmVzIGEgdHlwZWQgdG9rZW4gYW5kIGEgcmVkIHdhcm5pbmcuCjUuIE5vIGlDbG91ZC9hY3RpdmF0aW9uLWxvY2sgYnlwYXNzIG9yIG90aGVyIHRlcm1zLXZpb2xhdGluZyBmZWF0dXJlcy4KClRoZXNlIHJ1bGVzIGxpdmUgaW4gYHNyYy9jb3JlL3NhZmV0eS5weWAgYW5kIGBzcmMvY29yZS9maXJtd2FyZS5weWAgYW5kIG11c3Qgbm90IGJlIGJ5cGFzc2VkLgoKIyMgUHJvamVjdCBTdHJ1Y3R1cmUKCmBgYAppb3MtZmxhc2gtdG9vbC8K4pSc4pSA4pSAIHNyYy8K4pSCICAg4pSc4pSA4pSAIHVpLyAgICAgICAgICAjIFB5UXQ1IFVJCuKUgiAgIOKUnOKUgOKUgCBjb3JlLyAgICAgICAgIyBEZXZpY2UsIGZpcm13YXJlLCBiYWNrdXAsIGZsYXNoLCBzYWZldHkgZ2F0ZQrilIIgICDilJTilIDilIAgdXRpbHMvICAgICAgICMgSGFzaGluZywgbG9nZ2luZywgZXJyb3IgZXhwbGFuYXRpb25zLCBpMThuCuKUnOKUgOKUgCBiaW4vICAgICAgICAgICAgICMgbGliaW1vYmlsZWRldmljZSBzdGFibGUgYmluYXJpZXMgKHVzZXItcHJvdmlkZWQpCuKUnOKUgOKUgCBkb2NzLyAgICAgICAgICAgICMgR3VpZGUsIERGVSwgRkFRLCBkaXNjbGFpbWVyLCBwYWNrYWdpbmcK4pSc4pSA4pSAIC5naXRodWIvd29ya2Zsb3dzLwrilJzilIDilIAgLmdpdGh1Yi9JU1NVRV9URU1QTEFURS8K4pSc4pSA4pSAIFJFQURNRS5tZCAvIFJFQURNRV9FTi5tZArilJzilIDilIAgTElDRU5TRQrilJzilIDilIAgcmVxdWlyZW1lbnRzLnR4dArilJzilIDilIAgYnVpbGQuYmF0CuKUlOKUgOKUgCBDT05UUklCVVRJTkcubWQgLyBDT05UUklCVVRJTkdfRU4ubWQKYGBgCgojIyBUb29sIE1hdHJpeAoKLSBBbmRyb2lkIGZsYXNoaW5nIHRvb2w6IFthbmRyb2lkLWZsYXNoLXRvb2xdKGh0dHBzOi8vZ2l0aHViLmNvbS9mYW5kYWktVklQL2FuZHJvaWQtZmxhc2gtdG9vbCkKLSBpT1Mgb2ZmaWNpYWwtZmlybXdhcmUgdG9vbDogdGhpcyByZXBvc2l0b3J5CgojIyBEaXNjbGFpbWVyCgpQcm92aWRlZCAiYXMgaXMiLCB3aXRob3V0IGV4cHJlc3Mgb3IgaW1wbGllZCB3YXJyYW50eS4gRmxhc2hpbmcgaXMgaGlnaC1yaXNrOyAqKnlvdSBhY2NlcHQgYWxsIGNvbnNlcXVlbmNlcyoqLiBGdWxsIHRleHQ6IFtkb2NzL+WFjei0o+WjsOaYjl9FTi5tZF0oZG9jcy/lhY3otKPlo7DmmI5fRU4ubWQpLgoKIyMgQ29udHJpYnV0aW5nCgpJc3N1ZXMgYW5kIFBScyBhcmUgd2VsY29tZS4gUmVhZCBbQ09OVFJJQlVUSU5HX0VOLm1kXShDT05UUklCVVRJTkdfRU4ubWQpLCBmb2xsb3cgUEVQOCwgYW5kIGluY2x1ZGUgcmVhbC1kZXZpY2UgdGVzdCByZWNvcmRzIHdpdGggc2FuaXRpemVkIGxvZ3MuCgojIyBMaWNlbnNlCgpSZWxlYXNlZCB1bmRlciB0aGUgW01JVCBMaWNlbnNlXShMSUNFTlNFKS4gYGxpYmltb2JpbGVkZXZpY2VgIGFuZCBgaWRldmljZXJlc3RvcmVgIGFyZSBpbmRlcGVuZGVudCBwcm9qZWN0cyB1bmRlciBMR1BMLTMuMDsgdGhpcyB0b29sIG9ubHkgaW52b2tlcyB0aGVpciBDTEkgYmluYXJpZXMgYW5kIGRvZXMgbm90IG1vZGlmeSB0aGVpciBzb3VyY2UuCg==
+# iOS Flash Tool
+
+[中文](README.md) | English
+
+> 📚 [Quick Navigation / 快捷跳转目录](INDEX.md) — Can't find the main program? Jump directly to `src/main.py` and all docs.
+
+> A Windows desktop iOS flashing utility wrapping the open-source `libimobiledevice` / `idevicerestore` libraries. Open source, ad-free, no bundles, stability first.
+
+> ## ⚠️ Disclaimer
+>
+> **Flashing is risky. Proceed with caution. For technical exchange only!** Improper operation may brick the device, permanently erase data, or void the warranty.
+> The author and contributors are not liable for any device damage, data loss, or indirect damages.
+> Read the full [Disclaimer](docs/免责声明_EN.md) before use and back up important data yourself.
+
+> ## ✅ Compliance
+>
+> **This tool supports official Apple IPSW firmware only. It provides no jailbreak, iCloud/activation-lock bypass, or Apple signature bypass.**
+> Signing metadata is used only to determine whether Apple still signs a version. All download URLs point to Apple's official CDN. The tool does not host, modify, or redistribute firmware.
+
+---
+
+## Introduction
+
+`idevicerestore` is the libimobiledevice community's complete open-source implementation of the iOS restore flow, but it is a command-line tool without user guidance, verification, or safety gates. This project adds the guardrails: all dangerous operations go through `SafetyGuard`; flashing is disabled when signing expired, verification fails, or the battery is too low. Preserve-data updates require a backup prompt, and full restores require typed confirmation.
+
+## Features
+
+- **Device and driver detection**: normal / recovery / DFU modes; reads model, ECID, iOS version, serial, and activation state; checks Apple Mobile Device Service; blocks below 20% battery.
+- **Official firmware management**: lists versions currently signed for the device; accepts Apple CDN URLs only; streams downloads with speed/progress; imports local IPSW with SHA1 verification against Apple's value.
+- **Lossless flashing engine**: preserve-data update (default) and full restore (`--erase`); mandatory backup prompt; visible extract / verify / write / reboot phases; failures usually leave the device in Recovery mode for an immediate re-flash rescue.
+- **Helper tools**: enter / exit Recovery; model-specific DFU guides; backup management, integrity verification, and selective export; automatic error-code explanations.
+- **Diagnostics and logs**: rolling logs, one-click diagnostic export, crash reports for Issues, and an FAQ covering the vast majority of flashing errors.
+- **Bilingual UI**: Chinese by default, instant switch via the toolbar Language drop-down; confirmation tokens follow the language (`确认执行` / `CONFIRM`).
+
+## UI Preview
+
+```
+┌──────────────────────────────────────────────────────────────────────┐
+│ ⚠ Disclaimer: flashing is risky. Official IPSW only; no bypass/jailbreak. │
+│ Mode: [Preserve Data v]  Language: [English v]  [Rescan Device]       │
+│ ┌ Device Status ────────────────────────────────────────────────────┐ │
+│ │ State: Normal  Model: iPhone 13 Pro  Codename: iPhone14,2 iOS:17.5.1│
+│ └──────────────────────────────────────────────────────────────────┘ │
+│ [Device][Firmware][Backup][Flash][DFU Guide][Log]                    │
+│ Flash tab: signed versions + backup gates + phases + Start/Rescue    │
+└──────────────────────────────────────────────────────────────────────┘
+```
+
+## Downloads
+
+- Source: `git clone https://github.com/fandai-VIP/iOS-Flash-Tool.git`
+- Stable exe: the **Releases** page (tags build automatically with SHA256 checksums).
+- libimobiledevice tools: place official stable binaries per [bin/README_EN.md](bin/README_EN.md).
+
+## Dependencies
+
+| Dependency | Purpose | Distributed? |
+| --- | --- | --- |
+| Python 3.10+ | Run from source | No |
+| PyQt5 | Desktop UI | via pip |
+| PyInstaller | Single-file exe | via pip |
+| libimobiledevice / idevicerestore | Device I/O and restore engine | No, place in `bin/` |
+| Apple Mobile Device Service | Windows USB driver service | No, from iTunes / Apple driver |
+
+## Quick Start
+
+```bat
+git clone https://github.com/fandai-VIP/iOS-Flash-Tool.git
+cd iOS-Flash-Tool
+pip install -r requirements.txt
+python -m src.main
+```
+
+See the [User Guide](docs/使用教程_EN.md), the [DFU Guide](docs/DFU引导指南_EN.md), and the [FAQ](docs/常见报错解决_EN.md). Build and release instructions: [Packaging & Release](docs/打包与发布指南_EN.md).
+
+## Safety Rules
+
+1. Official Apple IPSW only; no modified, custom, or jailbroken firmware.
+2. Only signed versions may be flashed; Apple's signature mechanism is never bypassed.
+3. Preserve-data upgrades must prompt for backup and do not guarantee 100% data retention.
+4. Every flash requires secondary confirmation; a full restore requires a typed token and a red warning.
+5. No iCloud/activation-lock bypass or other terms-violating features.
+
+These rules live in `src/core/safety.py` and `src/core/firmware.py` and must not be bypassed.
+
+## Project Structure
+
+```
+ios-flash-tool/
+├── src/
+│   ├── ui/          # PyQt5 UI
+│   ├── core/        # Device, firmware, backup, flash, safety gate
+│   └── utils/       # Hashing, logging, error explanations, i18n
+├── bin/             # libimobiledevice stable binaries (user-provided)
+├── docs/            # Guide, DFU, FAQ, disclaimer, packaging
+├── .github/workflows/
+├── .github/ISSUE_TEMPLATE/
+├── README.md / README_EN.md
+├── LICENSE
+├── requirements.txt
+├── build.bat
+└── CONTRIBUTING.md / CONTRIBUTING_EN.md
+```
+
+## Tool Matrix
+
+- Android flashing tool: [android-flash-tool](https://github.com/fandai-VIP/android-flash-tool)
+- iOS official-firmware tool: this repository
+
+## Disclaimer
+
+Provided "as is", without express or implied warranty. Flashing is high-risk; **you accept all consequences**. Full text: [docs/免责声明_EN.md](docs/免责声明_EN.md).
+
+## Contributing
+
+Issues and PRs are welcome. Read [CONTRIBUTING_EN.md](CONTRIBUTING_EN.md), follow PEP8, and include real-device test records with sanitized logs.
+
+## License
+
+Released under the [MIT License](LICENSE). `libimobiledevice` and `idevicerestore` are independent projects under LGPL-3.0; this tool only invokes their CLI binaries and does not modify their source.

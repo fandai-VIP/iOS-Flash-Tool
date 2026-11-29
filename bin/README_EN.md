@@ -1,1 +1,20 @@
-IyBsaWJpbW9iaWxlZGV2aWNlIFRvb2xzIERpcmVjdG9yeQoKW+S4reaWh10oUkVBRE1FLm1kKSB8IEVuZ2xpc2gKCkZvciBsaWNlbnNpbmcsIHNpemUsIGFuZCBjcm9zcy1wbGF0Zm9ybSBidWlsZCByZWFzb25zLCB0aGlzIHJlcG9zaXRvcnkgKipkb2VzIG5vdCBidW5kbGUqKiBhbnkgbGliaW1vYmlsZWRldmljZSBiaW5hcmllcy4KClBsYWNlIHRoZSBvZmZpY2lhbCBzdGFibGUgZXhlY3V0YWJsZXMgaW4gdGhpcyBkaXJlY3RvcnkgKG9uIFdpbmRvd3MsIGAuZXhlYCBmaWxlcyk6CgotIGBpZGV2aWNlX2lkLmV4ZWAKLSBgaWRldmljZWluZm8uZXhlYAotIGBpZGV2aWNlYmFja3VwMi5leGVgCi0gYGlkZXZpY2VyZXN0b3JlLmV4ZWAKLSBgaXJlY292ZXJ5LmV4ZWAKLSBgaWRldmljZWVudGVycmVjb3ZlcnkuZXhlYAoKcGx1cyBhbnkgRExMcyB0aGV5IHJlcXVpcmUuCgpSZWNvbW1lbmRlZCBzb3VyY2VzOiBvZmZpY2lhbCBsaWJpbW9iaWxlZGV2aWNlIHJlbGVhc2VzIG9yIGNvbW11bml0eS1tYWludGFpbmVkIHN0YWJsZSBidWlsZHMgdmlhIE1TWVMyLiAqKkRvIG5vdCB1c2UgYmluYXJpZXMgZnJvbSB1bmtub3duIHNvdXJjZXMuKioKCldoZW4gYnVpbGRpbmcgYSByZWxlYXNlLCBgYnVpbGQuYmF0YCBjb3BpZXMgdGhlIHdob2xlIGBiaW5gIGRpcmVjdG9yeSB0byBgZGlzdC9iaW4vYCwgYW5kIHRoZSBwcm9ncmFtIHJlYWRzIGl0cyB0b29scyBmcm9tIHRoZXJlIGF0IHJ1bnRpbWUuCg==
+# libimobiledevice Tools Directory
+
+[中文](README.md) | English
+
+For licensing, size, and cross-platform build reasons, this repository **does not bundle** any libimobiledevice binaries.
+
+Place the official stable executables in this directory (on Windows, `.exe` files):
+
+- `idevice_id.exe`
+- `ideviceinfo.exe`
+- `idevicebackup2.exe`
+- `idevicerestore.exe`
+- `irecovery.exe`
+- `ideviceenterrecovery.exe`
+
+plus any DLLs they require.
+
+Recommended sources: official libimobiledevice releases or community-maintained stable builds via MSYS2. **Do not use binaries from unknown sources.**
+
+When building a release, `build.bat` copies the whole `bin` directory to `dist/bin/`, and the program reads its tools from there at runtime.

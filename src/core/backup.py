@@ -1,1 +1,153 @@
-IiIi5aSH5Lu9566h55CG77yaaWRldmljZWJhY2t1cDIg5pW05py65aSH5Lu9ICsgTWFuaWZlc3QuZGIg5paH5Lu25rWP6KeI5LiO6YCJ5oup5oCn5a+85Ye644CCCgrlkIjop4Tor7TmmI7vvJppZGV2aWNlYmFja3VwMiDmnKzouqvkuI3mlK/mjIHjgIzpgInmi6nmgKfov5jljp/liLDorr7lpIfjgI3vvIzmnKzmqKHlnZfkuI3kvKrpgKDor6Xlip/og73vvJsK5Y+q5o+Q5L6bIHNlbGVjdGl2ZSBleHBvcnTvvIzlr7zlh7rnmoTmlofku7blpoLkvZXlpITnkIbnlLHnlKjmiLfoh6rooYzlhrPlrprjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgc2h1dGlsCmltcG9ydCBzcWxpdGUzCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcwpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB0eXBpbmcgaW1wb3J0IENhbGxhYmxlLCBMaXN0LCBPcHRpb25hbCwgVHVwbGUKCmZyb20gLi51dGlscyBpbXBvcnQgcGF0aHMKZnJvbSAuLnV0aWxzLmxvZ2dlciBpbXBvcnQgZ2V0X2xvZ2dlcgpmcm9tIC5jb21tYW5kIGltcG9ydCBDb21tYW5kUmVzdWx0LCBDb21tYW5kUnVubmVyCgpsb2cgPSBnZXRfbG9nZ2VyKCJiYWNrdXAiKQoKTUFOSUZFU1RfTkFNRSA9ICIuaWZ0X21hbmlmZXN0Lmpzb24iCgoKQGRhdGFjbGFzcwpjbGFzcyBCYWNrdXBGaWxlOgogICAgZG9tYWluOiBzdHIKICAgIHJlbGF0aXZlX3BhdGg6IHN0cgogICAgZmlsZV9pZDogc3RyCgogICAgQHByb3BlcnR5CiAgICBkZWYgZGlzcGxheShzZWxmKSAtPiBzdHI6CiAgICAgICAgcmV0dXJuIGYie3NlbGYuZG9tYWlufSAvIHtzZWxmLnJlbGF0aXZlX3BhdGh9IgoKCmNsYXNzIEJhY2t1cE1hbmFnZXI6CiAgICAiIiLmlbTmnLrlpIfku73jgIHlrozmlbTmgKfmoKHpqozjgIHmlofku7bmtY/op4jkuI7lr7zlh7rjgIIiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgcnVubmVyOiBPcHRpb25hbFtDb21tYW5kUnVubmVyXSA9IE5vbmUpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5ydW5uZXIgPSBydW5uZXIgb3IgQ29tbWFuZFJ1bm5lcigpCiAgICAgICAgc2VsZi50b29sID0gcGF0aHMudG9vbF9wYXRoKCJpZGV2aWNlYmFja3VwMiIpCgogICAgZGVmIGF2YWlsYWJsZShzZWxmKSAtPiBib29sOgogICAgICAgIHJldHVybiBQYXRoKHNlbGYudG9vbCkuaXNfZmlsZSgpCgogICAgZGVmIGNyZWF0ZV9iYWNrdXAoCiAgICAgICAgc2VsZiwgdWRpZDogc3RyLCBsYWJlbDogc3RyID0gImRldmljZSIsIG9uX2xpbmU6IE9wdGlvbmFsW0NhbGxhYmxlW1tzdHJdLCBOb25lXV0gPSBOb25lCiAgICApIC0+IFR1cGxlW1BhdGgsIENvbW1hbmRSZXN1bHRdOgogICAgICAgICIiIuaJp+ihjOaVtOacuuWkh+S7ve+8jOaIkOWKn+WQjuWGmeWFpeWujOaVtOaAp+a4heWNleOAgiIiIgogICAgICAgIHN0YW1wID0gZGF0ZXRpbWUubm93KCkuc3RyZnRpbWUoIiVZJW0lZF8lSCVNJVMiKQogICAgICAgIHRhcmdldCA9IHBhdGhzLmJhY2t1cHNfZGlyKCkgLyBmIntsYWJlbH1fe3N0YW1wfSIKICAgICAgICB0YXJnZXQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgICAgIGFyZ3MgPSBbc2VsZi50b29sLCAiYmFja3VwIiwgIi0tZnVsbCIsICItdSIsIHVkaWQsIHN0cih0YXJnZXQpXQogICAgICAgIHJlc3VsdCA9ICgKICAgICAgICAgICAgc2VsZi5ydW5uZXIuc3RyZWFtKGFyZ3MsIG9uX2xpbmUpCiAgICAgICAgICAgIGlmIG9uX2xpbmUKICAgICAgICAgICAgZWxzZSBzZWxmLnJ1bm5lci5ydW4oYXJncykKICAgICAgICApCiAgICAgICAgaWYgcmVzdWx0Lm9rOgogICAgICAgICAgICBzZWxmLl93cml0ZV9tYW5pZmVzdCh0YXJnZXQpCiAgICAgICAgcmV0dXJuIHRhcmdldCwgcmVzdWx0CgogICAgZGVmIHJlc3RvcmVfYmFja3VwKAogICAgICAgIHNlbGYsIHVkaWQ6IHN0ciwgZm9sZGVyOiBQYXRoLCBvbl9saW5lOiBPcHRpb25hbFtDYWxsYWJsZVtbc3RyXSwgTm9uZV1dID0gTm9uZQogICAgKSAtPiBDb21tYW5kUmVzdWx0OgogICAgICAgICIiIuaVtOacuui/mOWOn++8m+iwg+eUqOaWueW/hemhu+WFiOWujOaIkOmrmOmjjumZqeehruiupOOAgiIiIgogICAgICAgIGFyZ3MgPSBbc2VsZi50b29sLCAicmVzdG9yZSIsICItdSIsIHVkaWQsIHN0cihmb2xkZXIpXQogICAgICAgIHJldHVybiBzZWxmLnJ1bm5lci5zdHJlYW0oYXJncywgb25fbGluZSkgaWYgb25fbGluZSBlbHNlIHNlbGYucnVubmVyLnJ1bihhcmdzKQoKICAgIGRlZiBsaXN0X2JhY2t1cHMoc2VsZikgLT4gTGlzdFtQYXRoXToKICAgICAgICByb290ID0gcGF0aHMuYmFja3Vwc19kaXIoKQogICAgICAgIGlmIG5vdCByb290LmV4aXN0cygpOgogICAgICAgICAgICByZXR1cm4gW10KICAgICAgICByZXR1cm4gc29ydGVkKAogICAgICAgICAgICAoaXRlbSBmb3IgaXRlbSBpbiByb290Lml0ZXJkaXIoKSBpZiBpdGVtLmlzX2RpcigpKSwKICAgICAgICAgICAga2V5PWxhbWJkYSBpdGVtOiBpdGVtLnN0YXQoKS5zdF9tdGltZSwKICAgICAgICAgICAgcmV2ZXJzZT1UcnVlLAogICAgICAgICkKCiAgICBkZWYgX3dyaXRlX21hbmlmZXN0KHNlbGYsIGZvbGRlcjogUGF0aCkgLT4gTm9uZToKICAgICAgICBlbnRyaWVzID0ge30KICAgICAgICBmb3IgaXRlbSBpbiBzb3J0ZWQoZm9sZGVyLnJnbG9iKCIqIikpOgogICAgICAgICAgICBpZiBpdGVtLmlzX2ZpbGUoKSBhbmQgaXRlbS5uYW1lICE9IE1BTklGRVNUX05BTUU6CiAgICAgICAgICAgICAgICBlbnRyaWVzW2l0ZW0ucmVsYXRpdmVfdG8oZm9sZGVyKS5hc19wb3NpeCgpXSA9IGhhc2hsaWIuc2hhMjU2KAogICAgICAgICAgICAgICAgICAgIGl0ZW0ucmVhZF9ieXRlcygpCiAgICAgICAgICAgICAgICApLmhleGRpZ2VzdCgpCiAgICAgICAgKGZvbGRlciAvIE1BTklGRVNUX05BTUUpLndyaXRlX3RleHQoCiAgICAgICAgICAgIGpzb24uZHVtcHMoZW50cmllcywgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MiksIGVuY29kaW5nPSJ1dGYtOCIKICAgICAgICApCgogICAgZGVmIHZlcmlmeV9iYWNrdXAoc2VsZiwgZm9sZGVyOiBQYXRoKSAtPiBib29sOgogICAgICAgICIiIuaMiea4heWNleWkjemqjOWkh+S7veaWh+S7tuWTiOW4jOOAgiIiIgogICAgICAgIG1hbmlmZXN0X3BhdGggPSBQYXRoKGZvbGRlcikgLyBNQU5JRkVTVF9OQU1FCiAgICAgICAgaWYgbm90IG1hbmlmZXN0X3BhdGguZXhpc3RzKCk6CiAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIHRyeToKICAgICAgICAgICAgZW50cmllcyA9IGpzb24ubG9hZHMobWFuaWZlc3RfcGF0aC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgZXhjZXB0IChPU0Vycm9yLCBWYWx1ZUVycm9yKToKICAgICAgICAgICAgcmV0dXJuIEZhbHNlCiAgICAgICAgZm9yIHJlbGF0aXZlLCBleHBlY3RlZCBpbiBlbnRyaWVzLml0ZW1zKCk6CiAgICAgICAgICAgIGl0ZW0gPSBQYXRoKGZvbGRlcikgLyByZWxhdGl2ZQogICAgICAgICAgICBpZiBub3QgaXRlbS5pc19maWxlKCk6CiAgICAgICAgICAgICAgICByZXR1cm4gRmFsc2UKICAgICAgICAgICAgYWN0dWFsID0gaGFzaGxpYi5zaGEyNTYoaXRlbS5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpCiAgICAgICAgICAgIGlmIGFjdHVhbCAhPSBleHBlY3RlZDoKICAgICAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIHJldHVybiBUcnVlCgogICAgQHN0YXRpY21ldGhvZAogICAgZGVmIF9maWxlX2lkX2NhbmRpZGF0ZXMoZG9tYWluOiBzdHIsIHJlbGF0aXZlOiBzdHIpIC0+IExpc3Rbc3RyXToKICAgICAgICAiIiJpT1Mg5aSH5Lu95paH5Lu25ZCN55SxIGRvbWFpbi9yZWxhdGl2ZVBhdGgg5rS+55Sf77yM5YW85a655Lik56eN5Y6G5Y+y566X5rOV44CCIiIiCiAgICAgICAgam9pbmVkID0gZiJ7ZG9tYWlufS17cmVsYXRpdmV9IgogICAgICAgIHJldHVybiBbCiAgICAgICAgICAgIGhhc2hsaWIuc2hhMShqb2luZWQuZW5jb2RlKCJ1dGYtOCIpKS5oZXhkaWdlc3QoKSwKICAgICAgICAgICAgaGFzaGxpYi5zaGExKChkb21haW4gKyByZWxhdGl2ZSkuZW5jb2RlKCJ1dGYtOCIpKS5oZXhkaWdlc3QoKSwKICAgICAgICBdCgogICAgZGVmIF9sb2NhdGVfZmlsZShzZWxmLCBmb2xkZXI6IFBhdGgsIGl0ZW06IEJhY2t1cEZpbGUpIC0+IE9wdGlvbmFsW1BhdGhdOgogICAgICAgIGZvciBmaWxlX2lkIGluIChpdGVtLmZpbGVfaWQsICpzZWxmLl9maWxlX2lkX2NhbmRpZGF0ZXMoaXRlbS5kb21haW4sIGl0ZW0ucmVsYXRpdmVfcGF0aCkpOgogICAgICAgICAgICBjYW5kaWRhdGUgPSBmb2xkZXIgLyBmaWxlX2lkWzoyXSAvIGZpbGVfaWQKICAgICAgICAgICAgaWYgY2FuZGlkYXRlLmlzX2ZpbGUoKToKICAgICAgICAgICAgICAgIHJldHVybiBjYW5kaWRhdGUKICAgICAgICByZXR1cm4gTm9uZQoKICAgIGRlZiBsaXN0X2ZpbGVzKHNlbGYsIGZvbGRlcjogUGF0aCwgbGltaXQ6IGludCA9IDUwMDApIC0+IExpc3RbQmFja3VwRmlsZV06CiAgICAgICAgIiIi5LuOIE1hbmlmZXN0LmRiIOivu+WPluWPr+WvvOWHuuaWh+S7tuWIl+ihqOOAgiIiIgogICAgICAgIGRiX3BhdGggPSBQYXRoKGZvbGRlcikgLyAiTWFuaWZlc3QuZGIiCiAgICAgICAgaWYgbm90IGRiX3BhdGguaXNfZmlsZSgpOgogICAgICAgICAgICByZXR1cm4gW10KICAgICAgICByZXN1bHQ6IExpc3RbQmFja3VwRmlsZV0gPSBbXQogICAgICAgIHdpdGggc3FsaXRlMy5jb25uZWN0KGYiZmlsZTp7ZGJfcGF0aH0/bW9kZT1ybyIsIHVyaT1UcnVlKSBhcyBjb25uZWN0aW9uOgogICAgICAgICAgICBjdXJzb3IgPSBjb25uZWN0aW9uLmV4ZWN1dGUoCiAgICAgICAgICAgICAgICAiU0VMRUNUIGZpbGVJRCwgZG9tYWluLCByZWxhdGl2ZVBhdGggRlJPTSBGaWxlcyBMSU1JVCA/IiwgKGxpbWl0LCkKICAgICAgICAgICAgKQogICAgICAgICAgICBmb3IgZmlsZV9pZCwgZG9tYWluLCByZWxhdGl2ZSBpbiBjdXJzb3I6CiAgICAgICAgICAgICAgICBpZiBub3QgcmVsYXRpdmU6CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIHJlc3VsdC5hcHBlbmQoQmFja3VwRmlsZShzdHIoZG9tYWluKSwgc3RyKHJlbGF0aXZlKSwgc3RyKGZpbGVfaWQpKSkKICAgICAgICByZXR1cm4gcmVzdWx0CgogICAgZGVmIGV4cG9ydF9maWxlKHNlbGYsIGZvbGRlcjogUGF0aCwgaXRlbTogQmFja3VwRmlsZSwgZGVzdGluYXRpb246IFBhdGgpIC0+IFBhdGg6CiAgICAgICAgIiIi5a+85Ye65LiA5Liq5aSH5Lu95YaF5paH5Lu25Yiw5oyH5a6a6Lev5b6E77yb5LiN5YaZ5Zue6K6+5aSH44CCIiIiCiAgICAgICAgc291cmNlID0gc2VsZi5fbG9jYXRlX2ZpbGUoUGF0aChmb2xkZXIpLCBpdGVtKQogICAgICAgIGlmIHNvdXJjZSBpcyBOb25lOgogICAgICAgICAgICByYWlzZSBGaWxlTm90Rm91bmRFcnJvcihmImJhY2t1cCBmaWxlIG5vdCBmb3VuZDoge2l0ZW0uZGlzcGxheX0iKQogICAgICAgIGRlc3RpbmF0aW9uID0gUGF0aChkZXN0aW5hdGlvbikKICAgICAgICBkZXN0aW5hdGlvbi5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgICAgIGlmIGRlc3RpbmF0aW9uLmV4aXN0cygpOgogICAgICAgICAgICByYWlzZSBGaWxlRXhpc3RzRXJyb3Ioc3RyKGRlc3RpbmF0aW9uKSkKICAgICAgICBzaHV0aWwuY29weTIoc291cmNlLCBkZXN0aW5hdGlvbikKICAgICAgICByZXR1cm4gZGVzdGluYXRpb24K
+"""备份管理：idevicebackup2 整机备份 + Manifest.db 文件浏览与选择性导出。
+
+合规说明：idevicebackup2 本身不支持「选择性还原到设备」，本模块不伪造该功能；
+只提供 selective export，导出的文件如何处理由用户自行决定。
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import shutil
+import sqlite3
+from dataclasses import dataclass
+from datetime import datetime
+from pathlib import Path
+from typing import Callable, List, Optional, Tuple
+
+from ..utils import paths
+from ..utils.logger import get_logger
+from .command import CommandResult, CommandRunner
+
+log = get_logger("backup")
+
+MANIFEST_NAME = ".ift_manifest.json"
+
+
+@dataclass
+class BackupFile:
+    domain: str
+    relative_path: str
+    file_id: str
+
+    @property
+    def display(self) -> str:
+        return f"{self.domain} / {self.relative_path}"
+
+
+class BackupManager:
+    """整机备份、完整性校验、文件浏览与导出。"""
+
+    def __init__(self, runner: Optional[CommandRunner] = None) -> None:
+        self.runner = runner or CommandRunner()
+        self.tool = paths.tool_path("idevicebackup2")
+
+    def available(self) -> bool:
+        return Path(self.tool).is_file()
+
+    def create_backup(
+        self, udid: str, label: str = "device", on_line: Optional[Callable[[str], None]] = None
+    ) -> Tuple[Path, CommandResult]:
+        """执行整机备份，成功后写入完整性清单。"""
+        stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        target = paths.backups_dir() / f"{label}_{stamp}"
+        target.mkdir(parents=True, exist_ok=True)
+        args = [self.tool, "backup", "--full", "-u", udid, str(target)]
+        result = (
+            self.runner.stream(args, on_line)
+            if on_line
+            else self.runner.run(args)
+        )
+        if result.ok:
+            self._write_manifest(target)
+        return target, result
+
+    def restore_backup(
+        self, udid: str, folder: Path, on_line: Optional[Callable[[str], None]] = None
+    ) -> CommandResult:
+        """整机还原；调用方必须先完成高风险确认。"""
+        args = [self.tool, "restore", "-u", udid, str(folder)]
+        return self.runner.stream(args, on_line) if on_line else self.runner.run(args)
+
+    def list_backups(self) -> List[Path]:
+        root = paths.backups_dir()
+        if not root.exists():
+            return []
+        return sorted(
+            (item for item in root.iterdir() if item.is_dir()),
+            key=lambda item: item.stat().st_mtime,
+            reverse=True,
+        )
+
+    def _write_manifest(self, folder: Path) -> None:
+        entries = {}
+        for item in sorted(folder.rglob("*")):
+            if item.is_file() and item.name != MANIFEST_NAME:
+                entries[item.relative_to(folder).as_posix()] = hashlib.sha256(
+                    item.read_bytes()
+                ).hexdigest()
+        (folder / MANIFEST_NAME).write_text(
+            json.dumps(entries, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+
+    def verify_backup(self, folder: Path) -> bool:
+        """按清单复验备份文件哈希。"""
+        manifest_path = Path(folder) / MANIFEST_NAME
+        if not manifest_path.exists():
+            return False
+        try:
+            entries = json.loads(manifest_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return False
+        for relative, expected in entries.items():
+            item = Path(folder) / relative
+            if not item.is_file():
+                return False
+            actual = hashlib.sha256(item.read_bytes()).hexdigest()
+            if actual != expected:
+                return False
+        return True
+
+    @staticmethod
+    def _file_id_candidates(domain: str, relative: str) -> List[str]:
+        """iOS 备份文件名由 domain/relativePath 派生，兼容两种历史算法。"""
+        joined = f"{domain}-{relative}"
+        return [
+            hashlib.sha1(joined.encode("utf-8")).hexdigest(),
+            hashlib.sha1((domain + relative).encode("utf-8")).hexdigest(),
+        ]
+
+    def _locate_file(self, folder: Path, item: BackupFile) -> Optional[Path]:
+        for file_id in (item.file_id, *self._file_id_candidates(item.domain, item.relative_path)):
+            candidate = folder / file_id[:2] / file_id
+            if candidate.is_file():
+                return candidate
+        return None
+
+    def list_files(self, folder: Path, limit: int = 5000) -> List[BackupFile]:
+        """从 Manifest.db 读取可导出文件列表。"""
+        db_path = Path(folder) / "Manifest.db"
+        if not db_path.is_file():
+            return []
+        result: List[BackupFile] = []
+        with sqlite3.connect(f"file:{db_path}?mode=ro", uri=True) as connection:
+            cursor = connection.execute(
+                "SELECT fileID, domain, relativePath FROM Files LIMIT ?", (limit,)
+            )
+            for file_id, domain, relative in cursor:
+                if not relative:
+                    continue
+                result.append(BackupFile(str(domain), str(relative), str(file_id)))
+        return result
+
+    def export_file(self, folder: Path, item: BackupFile, destination: Path) -> Path:
+        """导出一个备份内文件到指定路径；不写回设备。"""
+        source = self._locate_file(Path(folder), item)
+        if source is None:
+            raise FileNotFoundError(f"backup file not found: {item.display}")
+        destination = Path(destination)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        if destination.exists():
+            raise FileExistsError(str(destination))
+        shutil.copy2(source, destination)
+        return destination

@@ -1,1 +1,116 @@
-IiIi5a2Q6L+b56iL5bCB6KOF77ya5omA5pyJ5aSW6YOo5ZG95Luk5Z2H5L2/55So5Y+C5pWw5YiX6KGo6LCD55So77yM57ud5LiN5ou85o6lIHNoZWxsIOWtl+espuS4suOAgiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IHN1YnByb2Nlc3MKZnJvbSBkYXRhY2xhc3NlcyBpbXBvcnQgZGF0YWNsYXNzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHR5cGluZyBpbXBvcnQgQ2FsbGFibGUsIExpc3QsIE9wdGlvbmFsLCBTZXF1ZW5jZQoKZnJvbSAuLnV0aWxzLmxvZ2dlciBpbXBvcnQgZ2V0X2xvZ2dlcgoKbG9nID0gZ2V0X2xvZ2dlcigiY29tbWFuZCIpCgoKQGRhdGFjbGFzcwpjbGFzcyBDb21tYW5kUmVzdWx0OgogICAgIiIi5LiA5qyh5ZG95Luk5omn6KGM55qE57uT5p6c44CCIiIiCgogICAgYXJnczogTGlzdFtzdHJdCiAgICByZXR1cm5jb2RlOiBpbnQKICAgIHN0ZG91dDogc3RyCiAgICBzdGRlcnI6IHN0cgoKICAgIEBwcm9wZXJ0eQogICAgZGVmIG9rKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIHNlbGYucmV0dXJuY29kZSA9PSAwCgogICAgQHByb3BlcnR5CiAgICBkZWYgb3V0cHV0KHNlbGYpIC0+IHN0cjoKICAgICAgICByZXR1cm4gIlxuIi5qb2luKHBhcnQgZm9yIHBhcnQgaW4gKHNlbGYuc3Rkb3V0LCBzZWxmLnN0ZGVycikgaWYgcGFydCkuc3RyaXAoKQoKCmNsYXNzIENvbW1hbmRSdW5uZXI6CiAgICAiIiLnu5/kuIDmiafooYwgbGliaW1vYmlsZWRldmljZSDns7vliJflkb3ku6TjgIIiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgdGltZW91dDogaW50ID0gOTAwKSAtPiBOb25lOgogICAgICAgIHNlbGYudGltZW91dCA9IHRpbWVvdXQKCiAgICBAc3RhdGljbWV0aG9kCiAgICBkZWYgX2FyZ3MoYXJnczogU2VxdWVuY2Vbc3RyXSkgLT4gTGlzdFtzdHJdOgogICAgICAgIHJldHVybiBbc3RyKGFyZykgZm9yIGFyZyBpbiBhcmdzXQoKICAgIGRlZiBydW4oc2VsZiwgYXJnczogU2VxdWVuY2Vbc3RyXSwgdGltZW91dDogT3B0aW9uYWxbaW50XSA9IE5vbmUpIC0+IENvbW1hbmRSZXN1bHQ6CiAgICAgICAgYXJndiA9IHNlbGYuX2FyZ3MoYXJncykKICAgICAgICBsb2cuZGVidWcoInJ1bjogJXMiLCAiICIuam9pbihhcmd2KSkKICAgICAgICB0cnk6CiAgICAgICAgICAgIGNvbXBsZXRlZCA9IHN1YnByb2Nlc3MucnVuKAogICAgICAgICAgICAgICAgYXJndiwKICAgICAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUsCiAgICAgICAgICAgICAgICB0ZXh0PVRydWUsCiAgICAgICAgICAgICAgICBlbmNvZGluZz0idXRmLTgiLAogICAgICAgICAgICAgICAgZXJyb3JzPSJyZXBsYWNlIiwKICAgICAgICAgICAgICAgIHRpbWVvdXQ9dGltZW91dCBvciBzZWxmLnRpbWVvdXQsCiAgICAgICAgICAgICAgICBzaGVsbD1GYWxzZSwKICAgICAgICAgICAgICAgIGNoZWNrPUZhbHNlLAogICAgICAgICAgICApCiAgICAgICAgICAgIHJldHVybiBDb21tYW5kUmVzdWx0KAogICAgICAgICAgICAgICAgYXJncz1hcmd2LAogICAgICAgICAgICAgICAgcmV0dXJuY29kZT1jb21wbGV0ZWQucmV0dXJuY29kZSwKICAgICAgICAgICAgICAgIHN0ZG91dD1jb21wbGV0ZWQuc3Rkb3V0IG9yICIiLAogICAgICAgICAgICAgICAgc3RkZXJyPWNvbXBsZXRlZC5zdGRlcnIgb3IgIiIsCiAgICAgICAgICAgICkKICAgICAgICBleGNlcHQgRmlsZU5vdEZvdW5kRXJyb3I6CiAgICAgICAgICAgIG1lc3NhZ2UgPSBmImV4ZWN1dGFibGUgbm90IGZvdW5kOiB7YXJndlswXX0iCiAgICAgICAgICAgIGxvZy5lcnJvcihtZXNzYWdlKQogICAgICAgICAgICByZXR1cm4gQ29tbWFuZFJlc3VsdChhcmd2LCAtMiwgIiIsIG1lc3NhZ2UpCiAgICAgICAgZXhjZXB0IHN1YnByb2Nlc3MuVGltZW91dEV4cGlyZWQgYXMgZXhjOgogICAgICAgICAgICBtZXNzYWdlID0gZiJjb21tYW5kIHRpbWVkIG91dDoge2FyZ3ZbMF19IgogICAgICAgICAgICBsb2cuZXJyb3IobWVzc2FnZSkKICAgICAgICAgICAgcmV0dXJuIENvbW1hbmRSZXN1bHQoYXJndiwgLTMsIGV4Yy5zdGRvdXQgb3IgIiIsIG1lc3NhZ2UpCiAgICAgICAgZXhjZXB0IE9TRXJyb3IgYXMgZXhjOgogICAgICAgICAgICBsb2cuZXJyb3IoImNvbW1hbmQgZmFpbGVkOiAlcyIsIGV4YykKICAgICAgICAgICAgcmV0dXJuIENvbW1hbmRSZXN1bHQoYXJndiwgLTEsICIiLCBzdHIoZXhjKSkKCiAgICBkZWYgc3RyZWFtKAogICAgICAgIHNlbGYsCiAgICAgICAgYXJnczogU2VxdWVuY2Vbc3RyXSwKICAgICAgICBvbl9saW5lOiBDYWxsYWJsZVtbc3RyXSwgTm9uZV0sCiAgICAgICAgdGltZW91dDogT3B0aW9uYWxbaW50XSA9IE5vbmUsCiAgICApIC0+IENvbW1hbmRSZXN1bHQ6CiAgICAgICAgIiIi6YCQ6KGM6L6T5Ye65omn6KGM57uT5p6c77yM55So5LqO5Yi35py65LiO5aSH5Lu955qE6L+b5bqm5bGV56S644CCIiIiCiAgICAgICAgYXJndiA9IHNlbGYuX2FyZ3MoYXJncykKICAgICAgICBsb2cuZGVidWcoInN0cmVhbTogJXMiLCAiICIuam9pbihhcmd2KSkKICAgICAgICBzdGRvdXRfbGluZXM6IExpc3Rbc3RyXSA9IFtdCiAgICAgICAgdHJ5OgogICAgICAgICAgICB3aXRoIHN1YnByb2Nlc3MuUG9wZW4oCiAgICAgICAgICAgICAgICBhcmd2LAogICAgICAgICAgICAgICAgc3Rkb3V0PXN1YnByb2Nlc3MuUElQRSwKICAgICAgICAgICAgICAgIHN0ZGVycj1zdWJwcm9jZXNzLlNURE9VVCwKICAgICAgICAgICAgICAgIHRleHQ9VHJ1ZSwKICAgICAgICAgICAgICAgIGVuY29kaW5nPSJ1dGYtOCIsCiAgICAgICAgICAgICAgICBlcnJvcnM9InJlcGxhY2UiLAogICAgICAgICAgICAgICAgYnVmc2l6ZT0xLAogICAgICAgICAgICAgICAgc2hlbGw9RmFsc2UsCiAgICAgICAgICAgICkgYXMgcHJvY2VzczoKICAgICAgICAgICAgICAgIGFzc2VydCBwcm9jZXNzLnN0ZG91dCBpcyBub3QgTm9uZQogICAgICAgICAgICAgICAgZm9yIGxpbmUgaW4gcHJvY2Vzcy5zdGRvdXQ6CiAgICAgICAgICAgICAgICAgICAgY2xlYW5lZCA9IGxpbmUucnN0cmlwKCJcclxuIikKICAgICAgICAgICAgICAgICAgICBzdGRvdXRfbGluZXMuYXBwZW5kKGNsZWFuZWQpCiAgICAgICAgICAgICAgICAgICAgb25fbGluZShjbGVhbmVkKQogICAgICAgICAgICAgICAgcmV0dXJuY29kZSA9IHByb2Nlc3Mud2FpdCh0aW1lb3V0PXRpbWVvdXQgb3Igc2VsZi50aW1lb3V0KQogICAgICAgICAgICByZXR1cm4gQ29tbWFuZFJlc3VsdChhcmd2LCByZXR1cm5jb2RlLCAiXG4iLmpvaW4oc3Rkb3V0X2xpbmVzKSwgIiIpCiAgICAgICAgZXhjZXB0IEZpbGVOb3RGb3VuZEVycm9yOgogICAgICAgICAgICBtZXNzYWdlID0gZiJleGVjdXRhYmxlIG5vdCBmb3VuZDoge2FyZ3ZbMF19IgogICAgICAgICAgICBsb2cuZXJyb3IobWVzc2FnZSkKICAgICAgICAgICAgcmV0dXJuIENvbW1hbmRSZXN1bHQoYXJndiwgLTIsICIiLCBtZXNzYWdlKQogICAgICAgIGV4Y2VwdCBzdWJwcm9jZXNzLlRpbWVvdXRFeHBpcmVkOgogICAgICAgICAgICBtZXNzYWdlID0gZiJjb21tYW5kIHRpbWVkIG91dDoge2FyZ3ZbMF19IgogICAgICAgICAgICBsb2cuZXJyb3IobWVzc2FnZSkKICAgICAgICAgICAgcmV0dXJuIENvbW1hbmRSZXN1bHQoYXJndiwgLTMsICJcbiIuam9pbihzdGRvdXRfbGluZXMpLCBtZXNzYWdlKQogICAgICAgIGV4Y2VwdCBPU0Vycm9yIGFzIGV4YzoKICAgICAgICAgICAgbG9nLmVycm9yKCJjb21tYW5kIGZhaWxlZDogJXMiLCBleGMpCiAgICAgICAgICAgIHJldHVybiBDb21tYW5kUmVzdWx0KGFyZ3YsIC0xLCAiXG4iLmpvaW4oc3Rkb3V0X2xpbmVzKSwgc3RyKGV4YykpCgogICAgZGVmIGF2YWlsYWJsZShzZWxmLCBwYXRoOiBQYXRoKSAtPiBib29sOgogICAgICAgIHJldHVybiBQYXRoKHBhdGgpLmlzX2ZpbGUoKQo=
+"""子进程封装：所有外部命令均使用参数列表调用，绝不拼接 shell 字符串。"""
+
+from __future__ import annotations
+
+import subprocess
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Callable, List, Optional, Sequence
+
+from ..utils.logger import get_logger
+
+log = get_logger("command")
+
+
+@dataclass
+class CommandResult:
+    """一次命令执行的结果。"""
+
+    args: List[str]
+    returncode: int
+    stdout: str
+    stderr: str
+
+    @property
+    def ok(self) -> bool:
+        return self.returncode == 0
+
+    @property
+    def output(self) -> str:
+        return "\n".join(part for part in (self.stdout, self.stderr) if part).strip()
+
+
+class CommandRunner:
+    """统一执行 libimobiledevice 系列命令。"""
+
+    def __init__(self, timeout: int = 900) -> None:
+        self.timeout = timeout
+
+    @staticmethod
+    def _args(args: Sequence[str]) -> List[str]:
+        return [str(arg) for arg in args]
+
+    def run(self, args: Sequence[str], timeout: Optional[int] = None) -> CommandResult:
+        argv = self._args(args)
+        log.debug("run: %s", " ".join(argv))
+        try:
+            completed = subprocess.run(
+                argv,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                timeout=timeout or self.timeout,
+                shell=False,
+                check=False,
+            )
+            return CommandResult(
+                args=argv,
+                returncode=completed.returncode,
+                stdout=completed.stdout or "",
+                stderr=completed.stderr or "",
+            )
+        except FileNotFoundError:
+            message = f"executable not found: {argv[0]}"
+            log.error(message)
+            return CommandResult(argv, -2, "", message)
+        except subprocess.TimeoutExpired as exc:
+            message = f"command timed out: {argv[0]}"
+            log.error(message)
+            return CommandResult(argv, -3, exc.stdout or "", message)
+        except OSError as exc:
+            log.error("command failed: %s", exc)
+            return CommandResult(argv, -1, "", str(exc))
+
+    def stream(
+        self,
+        args: Sequence[str],
+        on_line: Callable[[str], None],
+        timeout: Optional[int] = None,
+    ) -> CommandResult:
+        """逐行输出执行结果，用于刷机与备份的进度展示。"""
+        argv = self._args(args)
+        log.debug("stream: %s", " ".join(argv))
+        stdout_lines: List[str] = []
+        try:
+            with subprocess.Popen(
+                argv,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                bufsize=1,
+                shell=False,
+            ) as process:
+                assert process.stdout is not None
+                for line in process.stdout:
+                    cleaned = line.rstrip("\r\n")
+                    stdout_lines.append(cleaned)
+                    on_line(cleaned)
+                returncode = process.wait(timeout=timeout or self.timeout)
+            return CommandResult(argv, returncode, "\n".join(stdout_lines), "")
+        except FileNotFoundError:
+            message = f"executable not found: {argv[0]}"
+            log.error(message)
+            return CommandResult(argv, -2, "", message)
+        except subprocess.TimeoutExpired:
+            message = f"command timed out: {argv[0]}"
+            log.error(message)
+            return CommandResult(argv, -3, "\n".join(stdout_lines), message)
+        except OSError as exc:
+            log.error("command failed: %s", exc)
+            return CommandResult(argv, -1, "\n".join(stdout_lines), str(exc))
+
+    def available(self, path: Path) -> bool:
+        return Path(path).is_file()

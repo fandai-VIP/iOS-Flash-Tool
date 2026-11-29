@@ -1,1 +1,246 @@
-IiIi6L276YeP5Y+M6K+t57+76K+R5Lit5p6i77ya5Lul5Lit5paH5Y6f5paH5L2c6ZSu77yM6buY6K6k566A5L2T5Lit5paH77yM5Y+v5YiH5o2i6Iux5paH44CCCgrorr7orqHljp/liJnvvJoKLSDkuK3mlofljp/mlofljbPplK7vvIzmlrDlop7mlofmoYjml7bml6DpnIDlj6bpgKDotYTmupAgSUTvvJsKLSDmnKrmlLblvZXnmoTplK7ljp/moLfov5Tlm57vvIznlYzpnaLkuI3kvJrlh7rnjrDnqbrnmb3vvJsKLSDor63oqIDlgY/lpb3nlLHosIPnlKjmlrnlhpnlhaUgQ29uZmln77yM5qih5Z2X5pys6Lqr5LiN5L6d6LWW6YWN572u5paH5Lu277yM6YG/5YWN5b6q546v5a+85YWl44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKZnJvbSB0eXBpbmcgaW1wb3J0IEFueQoKTEFOR19aSCA9ICJ6aC1DTiIKTEFOR19FTiA9ICJlbi1VUyIKX2xhbmd1YWdlID0gTEFOR19aSAoKVFJBTlNMQVRJT05TOiBkaWN0W3N0ciwgc3RyXSA9IHsKICAgICMg6YCa55SoCiAgICAi56Gu6K6kIjogIkNvbmZpcm0iLAogICAgIuWPlua2iCI6ICJDYW5jZWwiLAogICAgIuWFs+mXrSI6ICJDbG9zZSIsCiAgICAi5pyq55+lIjogIlVua25vd24iLAogICAgIuaYryI6ICJZZXMiLAogICAgIuWQpiI6ICJObyIsCiAgICAi6YeN6K+VIjogIlJldHJ5IiwKICAgICLliLfmlrAiOiAiUmVmcmVzaCIsCiAgICAi5qOA5rWLIjogIkRldGVjdCIsCiAgICAi5byA5aeLIjogIlN0YXJ0IiwKICAgICLlrozmiJAiOiAiRG9uZSIsCiAgICAi5aSx6LSlIjogIkZhaWxlZCIsCiAgICAi5oiQ5YqfIjogIlN1Y2Nlc3MiLAogICAgIuitpuWRiiI6ICJXYXJuaW5nIiwKICAgICLplJnor68iOiAiRXJyb3IiLAogICAgIuaPkOekuiI6ICJOb3RpY2UiLAogICAgIuivtOaYjiI6ICJEZXRhaWxzIiwKICAgICLlpIfms6giOiAiTm90ZXMiLAogICAgIuWkp+WwjyI6ICJTaXplIiwKICAgICLniYjmnKwiOiAiVmVyc2lvbiIsCiAgICAi5p6E5bu65Y+3IjogIkJ1aWxkIiwKICAgICLnirbmgIEiOiAiU3RhdGUiLAogICAgIuacuuWeiyI6ICJNb2RlbCIsCiAgICAi5Luj5Y+3IjogIkNvZGVuYW1lIiwKICAgICLluo/liJflj7ciOiAiU2VyaWFsIiwKICAgICLlt7Lnrb7lkI0iOiAiU2lnbmVkIiwKICAgICLmnKrnrb7lkI0iOiAiVW5zaWduZWQiLAogICAgIuWumOaWueWbuuS7tiI6ICJPZmZpY2lhbCBJUFNXIiwKICAgICLku4Xoi7nmnpzlrpjmlrnlm7rku7YiOiAiT2ZmaWNpYWwgQXBwbGUgSVBTVyBvbmx5IiwKICAgICMg56qX5Y+j5LiO5qCH562+CiAgICAiaU9TIEZsYXNoIFRvb2zvvIhpT1Mg5Yi35py65bel5YW377yJIjogImlPUyBGbGFzaCBUb29sIiwKICAgICLorr7lpIfkuI7pqbHliqgiOiAiRGV2aWNlICYgRHJpdmVycyIsCiAgICAi5Zu65Lu25LiO562+5ZCNIjogIkZpcm13YXJlICYgU2lnbmluZyIsCiAgICAi5aSH5Lu9566h55CGIjogIkJhY2t1cCIsCiAgICAi5Yi35py6IjogIkZsYXNoIiwKICAgICJERlUg5oyH5Y2XIjogIkRGVSBHdWlkZSIsCiAgICAi5pel5b+XIjogIkxvZyIsCiAgICAi5bel5L2c5qih5byP77yaIjogIkZsYXNoIG1vZGU6IiwKICAgICLor63oqIDvvJoiOiAiTGFuZ3VhZ2U6IiwKICAgICLkv53otYTmlpnljYfnuqciOiAiUHJlc2VydmUgRGF0YSBVcGRhdGUiLAogICAgIuWujOaVtOWIt+acuu+8iOa4heepuuiuvuWkh++8iSI6ICJGdWxsIFJlc3RvcmUgKEVyYXNlKSIsCiAgICAi6YeN5paw5qOA5rWL6K6+5aSHIjogIlJlc2NhbiBEZXZpY2UiLAogICAgIuS4reaWhyI6ICLkuK3mlociLAogICAgIkVuZ2xpc2giOiAiRW5nbGlzaCIsCiAgICAjIOWFjei0o+WjsOaYjgogICAgIuWFjei0o+WjsOaYjiI6ICJEaXNjbGFpbWVyIiwKICAgICLliLfmnLrmnInpo47pmanvvIzmk43kvZzpnIDosKjmhY7vvIzku4XkvZzmioDmnK/kuqTmtYHkvb/nlKjjgIIiOgogICAgICAgICJGbGFzaGluZyBpcyByaXNreS4gUHJvY2VlZCB3aXRoIGNhdXRpb24uIEZvciB0ZWNobmljYWwgZXhjaGFuZ2Ugb25seS4iLAogICAgIuKaoCDlhY3otKPlo7DmmI7vvJrliLfmnLrmnInpo47pmanvvIHmnKzlt6Xlhbfku4Xkvb/nlKjoi7nmnpzlrpjmlrkgSVBTV++8jOS4jeaPkOS+m+i2iueLseOAgee7lSBJROOAgeegtOino+a/gOa0u+etiei/neinhOWKn+iDveOAgiI6CiAgICAgICAgIuKaoCBEaXNjbGFpbWVyOiBmbGFzaGluZyBpcyByaXNreSEgVGhpcyB0b29sIHVzZXMgb2ZmaWNpYWwgQXBwbGUgSVBTVyBvbmx5IGFuZCBwcm92aWRlcyBubyBqYWlsYnJlYWssIGlDbG91ZCBieXBhc3MsIG9yIGFjdGl2YXRpb24gdW5sb2NrLiIsCiAgICAi5Yi35py65pyJ6aOO6Zmp77yM5pON5L2c5LiN5b2T5Y+v6IO95a+86Ie06K6+5aSH5Y+Y56CW5oiW5pWw5o2u5rC45LmF5Lii5aSx44CCXG5cbiIKICAgICLmnKzova/ku7bku4XnlKjkuo7mioDmnK/kuqTmtYHvvIzkvZzogIXkuI3lr7nku7vkvZXorr7lpIfmjZ/lnY/miJbmlbDmja7kuKLlpLHmib/mi4XotKPku7vjgIJcbiIKICAgICLkvb/nlKjliY3or7flrozmlbTpmIXor7sgZG9jcy/lhY3otKPlo7DmmI4ubWTvvIzlubboh6rooYzlpIfku73ph43opoHmlbDmja7jgIIiOgogICAgICAgICJGbGFzaGluZyBpcyByaXNreS4gSW1wcm9wZXIgb3BlcmF0aW9uIG1heSBicmljayB0aGUgZGV2aWNlIG9yIHBlcm1hbmVudGx5IGxvc2UgZGF0YS5cblxuIgogICAgICAgICJUaGlzIHNvZnR3YXJlIGlzIGZvciB0ZWNobmljYWwgZXhjaGFuZ2Ugb25seS4gVGhlIGF1dGhvciBpcyBub3QgbGlhYmxlIGZvciBkZXZpY2UgZGFtYWdlIG9yIGRhdGEgbG9zcy5cbiIKICAgICAgICAiUmVhZCBkb2NzL+WFjei0o+WjsOaYjl9FTi5tZCBmdWxseSBhbmQgYmFjayB1cCBpbXBvcnRhbnQgZGF0YSBiZWZvcmUgdXNlLiIsCiAgICAi5Yi35py65pyJ6aOO6Zmp77yM5pON5L2c5LiN5b2T5Y+v6IO95a+86Ie06K6+5aSH5Y+Y56CW5oiW5pWw5o2u5rC45LmF5Lii5aSx44CCIjoKICAgICAgICAiRmxhc2hpbmcgaXMgcmlza3kuIEltcHJvcGVyIG9wZXJhdGlvbiBtYXkgYnJpY2sgdGhlIGRldmljZSBvciBwZXJtYW5lbnRseSBsb3NlIGRhdGEuIiwKICAgICMg6K6+5aSHCiAgICAi5pyq6L+e5o6lIjogIk5vdCBjb25uZWN0ZWQiLAogICAgIuato+W4uOaooeW8jyI6ICJOb3JtYWwgbW9kZSIsCiAgICAi5oGi5aSN5qih5byPIjogIlJlY292ZXJ5IG1vZGUiLAogICAgIkRGVSDmqKHlvI8iOiAiREZVIG1vZGUiLAogICAgIuiuvuWkh+eKtuaAgSI6ICJEZXZpY2UgU3RhdHVzIiwKICAgICJpT1Mg54mI5pysIjogImlPUyBWZXJzaW9uIiwKICAgICJFQ0lEIjogIkVDSUQiLAogICAgIua/gOa0u+eKtuaAgSI6ICJBY3RpdmF0aW9uIiwKICAgICLnlLXph48iOiAiQmF0dGVyeSIsCiAgICAi5peg5rOV6K+75Y+W55S16YeP77yM6K+36Ieq6KGM56Gu6K6k55S16YeP5YWF6Laz44CCIjoKICAgICAgICAiQmF0dGVyeSBsZXZlbCB1bmF2YWlsYWJsZS4gUGxlYXNlIGNvbmZpcm0gdGhlIGRldmljZSBpcyBzdWZmaWNpZW50bHkgY2hhcmdlZC4iLAogICAgIueUtemHj+S4jei2s++8muW9k+WJjSAlcyUl77yM6K+35YWI5YWF55S15ZCO5YaN5Yi35py644CCIjoKICAgICAgICAiTG93IGJhdHRlcnk6ICVzJSUuIENoYXJnZSB0aGUgZGV2aWNlIGJlZm9yZSBmbGFzaGluZy4iLAogICAgIuajgOa1i+W5tuS/ruWkjempseWKqCI6ICJEZXRlY3QgJiBSZXBhaXIgRHJpdmVycyIsCiAgICAiQXBwbGUgTW9iaWxlIERldmljZSBTZXJ2aWNlIOacqui/kOihjO+8jOivt+WFiOWuieijhSBpVHVuZXMg5oiWIEFwcGxlIOiuvuWkh+mpseWKqOOAgiI6CiAgICAgICAgIkFwcGxlIE1vYmlsZSBEZXZpY2UgU2VydmljZSBpcyBub3QgcnVubmluZy4gSW5zdGFsbCBpVHVuZXMgb3IgdGhlIEFwcGxlIGRldmljZSBkcml2ZXIgZmlyc3QuIiwKICAgICJBcHBsZSBNb2JpbGUgRGV2aWNlIFNlcnZpY2Ug5q2j5bi444CCIjogIkFwcGxlIE1vYmlsZSBEZXZpY2UgU2VydmljZSBpcyBydW5uaW5nLiIsCiAgICAi6amx5Yqo6K+05piO5bey5Zyo5paw56qX5Y+j5omT5byA44CCIjogIkRyaXZlciBndWlkZSBvcGVuZWQgaW4geW91ciBicm93c2VyLiIsCiAgICAi5pyq5qOA5rWL5Yiw6K6+5aSH44CC6K+356Gu6K6k5pWw5o2u57q/44CBVVNCIOerr+WPo+S4jumpseWKqOOAgiI6CiAgICAgICAgIk5vIGRldmljZSBkZXRlY3RlZC4gQ2hlY2sgdGhlIGNhYmxlLCBVU0IgcG9ydCwgYW5kIGRyaXZlci4iLAogICAgIuW3sui/m+WFpeaBouWkjeaooeW8j+OAgiI6ICJEZXZpY2UgaXMgbm93IGluIFJlY292ZXJ5IG1vZGUuIiwKICAgICLlt7LpgIDlh7rmgaLlpI3mqKHlvI/jgIIiOiAiRGV2aWNlIGhhcyBsZWZ0IFJlY292ZXJ5IG1vZGUuIiwKICAgICLov5vlhaXmgaLlpI3mqKHlvI8iOiAiRW50ZXIgUmVjb3ZlcnkiLAogICAgIumAgOWHuuaBouWkjeaooeW8jyI6ICJFeGl0IFJlY292ZXJ5IiwKICAgICMg5Zu65Lu2CiAgICAi5b2T5YmN5Y+v5Yi35a6Y5pa554mI5pysIjogIkN1cnJlbnRseSBTaWduZWQgT2ZmaWNpYWwgVmVyc2lvbnMiLAogICAgIuafpeivouetvuWQjeeKtuaAgSI6ICJRdWVyeSBTaWduaW5nIFN0YXR1cyIsCiAgICAi5a+85YWl5pys5ZywIElQU1ciOiAiSW1wb3J0IExvY2FsIElQU1ciLAogICAgIuS4i+i9veaJgOmAieWbuuS7tiI6ICJEb3dubG9hZCBTZWxlY3RlZCBJUFNXIiwKICAgICLmoKHpqozmnKzlnLDlm7rku7YiOiAiVmVyaWZ5IExvY2FsIElQU1ciLAogICAgIuWbuuS7tuagoemqjCI6ICJGaXJtd2FyZSBWZXJpZmljYXRpb24iLAogICAgIuWbuuS7tuadpea6kCI6ICJTb3VyY2UiLAogICAgIkFwcGxlIOWumOaWuSBDRE4iOiAiQXBwbGUgT2ZmaWNpYWwgQ0ROIiwKICAgICLmnKzlnLDmlofku7YiOiAiTG9jYWwgZmlsZSIsCiAgICAi562+5ZCN5qCh6aqM6YCa6L+H77yM5Zu65Lu25LiO6Iu55p6c5a6Y5pa5IFNIQTEg5LiA6Ie044CCIjoKICAgICAgICAiU2lnbmF0dXJlIGNoZWNrIHBhc3NlZDsgSVBTVyBTSEExIG1hdGNoZXMgQXBwbGUncyBvZmZpY2lhbCB2YWx1ZS4iLAogICAgIuWbuuS7tiBTSEExIOS4juWumOaWueS4jeS4gOiHtO+8jOemgeatouWIt+acuuOAgiI6CiAgICAgICAgIklQU1cgU0hBMSBkb2VzIG5vdCBtYXRjaCB0aGUgb2ZmaWNpYWwgdmFsdWUuIEZsYXNoaW5nIGlzIGRpc2FibGVkLiIsCiAgICAi6K+l54mI5pys5bey5YGc5q2i562+5ZCN77yM56aB5q2i5Yi35py644CCIjoKICAgICAgICAiVGhpcyB2ZXJzaW9uIGlzIG5vIGxvbmdlciBzaWduZWQuIEZsYXNoaW5nIGlzIGRpc2FibGVkLiIsCiAgICAi5LuFIEFwcGxlIOWumOaWuSBJUFNXIOiiq+aOpeWPl++8jOemgeatouS/ruaUueWbuuS7tuaIluiHquWumuS5ieWbuuS7tuOAgiI6CiAgICAgICAgIk9ubHkgb2ZmaWNpYWwgQXBwbGUgSVBTVyBmaWxlcyBhcmUgYWNjZXB0ZWQuIE1vZGlmaWVkIG9yIGN1c3RvbSBmaXJtd2FyZSBpcyBmb3JiaWRkZW4uIiwKICAgICLlm7rku7bkuIvovb3lrozmiJDvvJolcyI6ICJGaXJtd2FyZSBkb3dubG9hZGVkOiAlcyIsCiAgICAi5q2j5Zyo5LiL6L2977yaJXMiOiAiRG93bmxvYWRpbmc6ICVzIiwKICAgICMg5aSH5Lu9CiAgICAi5LiA6ZSu5pW05py65aSH5Lu9IjogIkZ1bGwgRGV2aWNlIEJhY2t1cCIsCiAgICAi5aSH5Lu955uu5b2VIjogIkJhY2t1cCBGb2xkZXIiLAogICAgIuagoemqjOWkh+S7vSI6ICJWZXJpZnkgQmFja3VwIiwKICAgICLov5jljp/lpIfku70iOiAiUmVzdG9yZSBCYWNrdXAiLAogICAgIumAieaLqeaAp+WvvOWHuiI6ICJTZWxlY3RpdmUgRXhwb3J0IiwKICAgICLlpIfku73liY3or7fnoa7orqTorr7lpIflt7Lop6PplIHlubbkv6Hku7vmraTnlLXohJHjgIIiOgogICAgICAgICJCZWZvcmUgYmFja3VwLCB1bmxvY2sgdGhlIGRldmljZSBhbmQgdHJ1c3QgdGhpcyBjb21wdXRlci4iLAogICAgIuWkh+S7veWujOaIkO+8miVzIjogIkJhY2t1cCBjb21wbGV0ZWQ6ICVzIiwKICAgICLlpIfku73lt7LpgJrov4flrozmlbTmgKfmoKHpqozjgIIiOiAiQmFja3VwIHBhc3NlZCBpbnRlZ3JpdHkgdmVyaWZpY2F0aW9uLiIsCiAgICAi5aSH5Lu95a6M5pW05oCn5qCh6aqM5aSx6LSl44CCIjogIkJhY2t1cCBpbnRlZ3JpdHkgdmVyaWZpY2F0aW9uIGZhaWxlZC4iLAogICAgImlkZXZpY2ViYWNrdXAyIOS4jeaUr+aMgemAieaLqeaAp+i/mOWOn+WIsOiuvuWkh++8m+acrOW3peWFt+aPkOS+m+mAieaLqeaAp+WvvOWHuu+8jOaWh+S7tumcgOeUseeUqOaIt+iHquihjOWGs+WumuWmguS9leWkhOeQhuOAgiI6CiAgICAgICAgImlkZXZpY2ViYWNrdXAyIGRvZXMgbm90IHN1cHBvcnQgc2VsZWN0aXZlIHJlc3RvcmUgdG8gYSBkZXZpY2UuIFRoaXMgdG9vbCBvZmZlcnMgc2VsZWN0aXZlIGV4cG9ydDsgaG93IHRvIHVzZSB0aGUgZmlsZXMgaXMgdXAgdG8geW91LiIsCiAgICAi5a+85Ye65omA6YCJ5paH5Lu2IjogIkV4cG9ydCBTZWxlY3RlZCBGaWxlcyIsCiAgICAjIOWIt+acugogICAgIuWIt+acuuiuoeWIkiI6ICJGbGFzaCBQbGFuIiwKICAgICLnlJ/miJDliLfmnLrorqHliJIiOiAiQnVpbGQgRmxhc2ggUGxhbiIsCiAgICAi5byA5aeL5Yi35py6IjogIlN0YXJ0IEZsYXNoIiwKICAgICLph43mlrDliLfmnLrvvIjmlZHnoJbvvIkiOiAiUmV0cnkgRmxhc2ggKFJlc2N1ZSkiLAogICAgIuWIt+acuui/h+eoi+S4reivt+WLv+aWreW8gCBVU0Ig5oiW5YWz6Zet56iL5bqP44CCIjoKICAgICAgICAiRG8gbm90IGRpc2Nvbm5lY3QgVVNCIG9yIGNsb3NlIHRoZSBwcm9ncmFtIHdoaWxlIGZsYXNoaW5nLiIsCiAgICAi5omA5pyJ5Yi35py65pON5L2c5b+F6aG75LqM5qyh56Gu6K6k44CCIjogIkV2ZXJ5IGZsYXNoIG9wZXJhdGlvbiByZXF1aXJlcyBzZWNvbmRhcnkgY29uZmlybWF0aW9uLiIsCiAgICAi4pqgIOWujOaVtOWIt+acuuS8muawuOS5hea4heepuuiuvuWkh+S4iueahOaJgOacieaVsOaNru+8jOS4lOS4jeWPr+aSpOmUgO+8gSI6CiAgICAgICAgIuKaoCBBIGZ1bGwgcmVzdG9yZSBwZXJtYW5lbnRseSBlcmFzZXMgYWxsIGRhdGEgb24gdGhlIGRldmljZSBhbmQgY2Fubm90IGJlIHVuZG9uZSEiLAogICAgIuivt+i+k+WFpeOAjCVz44CN5Lul57un57ut77yaIjogIlR5cGUgJyVzJyB0byBjb250aW51ZToiLAogICAgIua4heepuuiuvuWkhyI6ICJFUkFTRSBERVZJQ0UiLAogICAgIkVSQVNFIERFVklDRSI6ICJFUkFTRSBERVZJQ0UiLAogICAgIuS/nei1hOaWmeWNh+e6p+S4jeaJv+ivuiAxMDAlIOS/neeVmeaVsOaNru+8jOWIt+acuuWJjeW/hemhu+WFiOWkh+S7veOAgiI6CiAgICAgICAgIlByZXNlcnZlLWRhdGEgdXBkYXRlcyBkbyBub3QgZ3VhcmFudGVlIDEwMCUgZGF0YSByZXRlbnRpb24uIEJhY2sgdXAgYmVmb3JlIGZsYXNoaW5nLiIsCiAgICAi5Yi35py65aSx6LSl5ZCO6K6+5aSH6YCa5bi45YGc55WZ5Zyo5oGi5aSN5qih5byP77yM5Y+v55u05o6l6YeN5Yi35pWR56CW77yM5LiN5Lya5Zug5q2k5Y+Y56CW44CCIjoKICAgICAgICAiQWZ0ZXIgYSBmYWlsZWQgZmxhc2ggdGhlIGRldmljZSB1c3VhbGx5IHN0YXlzIGluIFJlY292ZXJ5IG1vZGUgYW5kIGNhbiBiZSByZS1mbGFzaGVkOyB0aGlzIGFsb25lIGRvZXMgbm90IGJyaWNrIGl0LiIsCiAgICAi5Yi35py65a6M5oiQ77yM6K6+5aSH5q2j5Zyo6YeN5ZCv44CCIjogIkZsYXNoIGZpbmlzaGVkOyB0aGUgZGV2aWNlIGlzIHJlc3RhcnRpbmcuIiwKICAgICLliLfmnLrlpLHotKXvvIzor7flr7zlh7ror4rmlq3ml6Xlv5flubbmn6XnnIvjgIzluLjop4HmiqXplJnop6PlhrPjgI3jgIIiOgogICAgICAgICJGbGFzaCBmYWlsZWQuIEV4cG9ydCBkaWFnbm9zdGljcyBhbmQgY2hlY2sgdGhlIEZBUS4iLAogICAgIuino+WOi+WbuuS7tiI6ICJFeHRyYWN0aW5nIGZpcm13YXJlIiwKICAgICLpqozor4Hlm7rku7YiOiAiVmVyaWZ5aW5nIGZpcm13YXJlIiwKICAgICLlhpnlhaXorr7lpIciOiAiV3JpdGluZyB0byBkZXZpY2UiLAogICAgIuiuvuWkh+mHjeWQryI6ICJEZXZpY2UgcmVib290IiwKICAgICLlh4blpIfkuK0iOiAiUHJlcGFyaW5nIiwKICAgICMgREZVCiAgICAiREZVIOaooeW8j+WIhuatpeW8leWvvCI6ICJERlUgTW9kZSBTdGVwLWJ5LVN0ZXAgR3VpZGUiLAogICAgIumAieaLqeiuvuWkh+ezu+WIlyI6ICJTZWxlY3QgZGV2aWNlIGZhbWlseSIsCiAgICAiaVBob25lIDgg5Y+K5pu05paw5py65Z6LIjogImlQaG9uZSA4IGFuZCBuZXdlciIsCiAgICAiaVBob25lIDcgLyA3IFBsdXMiOiAiaVBob25lIDcgLyA3IFBsdXMiLAogICAgImlQaG9uZSA2cyDlj4rmm7Tml6nmnLrlnosiOiAiaVBob25lIDZzIGFuZCBlYXJsaWVyIiwKICAgICJERlUg6L+b5YWl5q2l6aqk5Lya6ZqP5py65Z6L5Y+Y5YyW77yM6K+35Lil5qC85oyJ5Zu+56S65pON5L2c44CCIjoKICAgICAgICAiREZVIGVudHJ5IHN0ZXBzIHZhcnkgYnkgbW9kZWwuIEZvbGxvdyB0aGUgZ3VpZGUgZXhhY3RseS4iLAogICAgIyDml6Xlv5fkuI7plJnor68KICAgICLlr7zlh7ror4rmlq3ljIUiOiAiRXhwb3J0IERpYWdub3N0aWNzIiwKICAgICLov5DooYzml6Xlv5fkvJrmmL7npLrlnKjov5nph4zjgIIiOiAiUnVudGltZSBsb2dzIGFwcGVhciBoZXJlLiIsCiAgICAi5bSp5rqD6K+K5pat5oql5ZGK5bey55Sf5oiQ77yaJXMiOiAiQ3Jhc2ggZGlhZ25vc3RpYyByZXBvcnQgZ2VuZXJhdGVkOiAlcyIsCiAgICAi6ZSZ6K+v6Kej5p6Q77yaIjogIkVycm9yIGFuYWx5c2lzOiIsCiAgICAi5pyq5om+5Yiw5Yy56YWN55qE6Kej5Yaz5pa55qGI77yM6K+35o+Q5LqkIElzc3Vl44CCIjogIk5vIG1hdGNoaW5nIHNvbHV0aW9uIGZvdW5kLiBQbGVhc2UgZmlsZSBhbiBJc3N1ZS4iLAogICAgIuacquaJvuWIsCBiaW4vaWRldmljZXJlc3RvcmUuZXhl77yM6K+36ZiF6K+7IGJpbi9SRUFETUUubWTjgIIiOgogICAgICAgICJiaW4vaWRldmljZXJlc3RvcmUuZXhlIG5vdCBmb3VuZC4gUmVhZCBiaW4vUkVBRE1FLm1kLiIsCiAgICAi562+5ZCN5p+l6K+i5aSx6LSl77yaJXMiOiAiU2lnbmluZyBxdWVyeSBmYWlsZWQ6ICVzIiwKICAgICLkuIvovb3lpLHotKXvvJolcyI6ICJEb3dubG9hZCBmYWlsZWQ6ICVzIiwKICAgICLmoKHpqozlpLHotKXvvJolcyI6ICJWZXJpZmljYXRpb24gZmFpbGVkOiAlcyIsCiAgICAi5Yi35py65aSx6LSl77yaJXMiOiAiRmxhc2ggZmFpbGVkOiAlcyIsCiAgICAi6amx5Yqo5qOA5rWL5aSx6LSl77yaJXMiOiAiRHJpdmVyIGRldGVjdGlvbiBmYWlsZWQ6ICVzIiwKICAgICLmn6Xor6Lnrb7lkI3nirbmgIHlpLHotKUiOiAiU2lnbmluZyBxdWVyeSBmYWlsZWQiLAogICAgIuS4i+i9veWbuuS7tuWksei0pSI6ICJGaXJtd2FyZSBkb3dubG9hZCBmYWlsZWQiLAogICAgIuWvvOWFpeWbuuS7tuWksei0pSI6ICJGaXJtd2FyZSBpbXBvcnQgZmFpbGVkIiwKICAgICLlpIfku73lpLHotKUiOiAiQmFja3VwIGZhaWxlZCIsCiAgICAi6L+Y5Y6f5aSx6LSlIjogIlJlc3RvcmUgZmFpbGVkIiwKICAgICLliLfmnLrooqvlronlhajpl6jmjqfmi6bmiKrvvJoiOiAiRmxhc2ggYmxvY2tlZCBieSBzYWZldHkgZ2F0ZToiLAogICAgIuWIt+acuuaooeW8j+aXoOaViOOAgiI6ICJJbnZhbGlkIGZsYXNoIG1vZGUuIiwKICAgICLliLfmnLrnoa7orqQiOiAiRmxhc2ggQ29uZmlybWF0aW9uIiwKICAgICLnoa7orqTmiafooYwiOiAiQ09ORklSTSIsCiAgICAi5Zu65Lu25qCh6aqM5aSx6LSl77ya6YeN5paw5LuOIEFwcGxlIOWumOaWuSBDRE4g5LiL6L29IElQU1fvvIzli7/kvb/nlKjkv67mlLnov4fnmoTlm7rku7bjgIIiOgogICAgICAgICJGaXJtd2FyZSB2ZXJpZmljYXRpb24gZmFpbGVkOiByZS1kb3dubG9hZCB0aGUgSVBTVyBmcm9tIEFwcGxlJ3Mgb2ZmaWNpYWwgQ0ROLiBOZXZlciB1c2UgbW9kaWZpZWQgZmlybXdhcmUuIiwKICAgICLmnKrlnKjlj6/liLfniYjmnKzkuK3mib7liLDor6Xlm7rku7bvvIzmiJYgU0hBMSDkuI7lrpjmlrnkuI3kuIDoh7TjgIIiOgogICAgICAgICJUaGlzIGZpcm13YXJlIHdhcyBub3QgZm91bmQgYW1vbmcgc2lnbmVkIHZlcnNpb25zLCBvciBpdHMgU0hBMSBkb2VzIG5vdCBtYXRjaCB0aGUgb2ZmaWNpYWwgdmFsdWUuIiwKICAgICLor7flhYjlr7zlhaXmnKzlnLAgSVBTV+OAgiI6ICJJbXBvcnQgYSBsb2NhbCBJUFNXIGZpcnN0LiIsCiAgICAi5pel5b+X57O757uf5bey5Yid5aeL5YyWIjogIkxvZ2dpbmcgaW5pdGlhbGl6ZWQiLAogICAgIueUn+aIkOaXtumXtCI6ICJHZW5lcmF0ZWQgYXQiLAogICAgIuW3peWFtyI6ICJUb29scyIsCiAgICAi5Lit5paHIjogIkNoaW5lc2UiLAogICAgImlPUyBGbGFzaCBUb29sIOiviuaWreWMheOAguaPkOS6pCBJc3N1ZSDliY3or7fmo4Dmn6XlubbliKDpmaTpmpDnp4Hkv6Hmga/jgIJcbiI6CiAgICAgICAgImlPUyBGbGFzaCBUb29sIGRpYWdub3N0aWNzLiBSZXZpZXcgYW5kIHJlbW92ZSBwcml2YXRlIGluZm9ybWF0aW9uIGJlZm9yZSBmaWxpbmcgYW4gSXNzdWUuXG4iLAogICAgIuetvuWQjemqjOivgeWksei0pe+8muiLueaenOW3suWBnOatouetvuWQjeivpeeJiOacrO+8jOaIliBUU1Mg6K+35rGC6KKr5ouS57ud44CC6K+36YeN5paw5p+l6K+i5Y+v5Yi354mI5pys44CCIjoKICAgICAgICAiU2lnbmF0dXJlIHZlcmlmaWNhdGlvbiBmYWlsZWQ6IEFwcGxlIG5vIGxvbmdlciBzaWducyB0aGlzIHZlcnNpb24sIG9yIHRoZSBUU1MgcmVxdWVzdCB3YXMgcmVqZWN0ZWQuIFJlLXF1ZXJ5IHNpZ25lZCB2ZXJzaW9ucy4iLAogICAgIuiuvuWkh+acquaJvuWIsO+8muajgOafpeaVsOaNrue6v+OAgVVTQiDlj6PkuI4gQXBwbGUgTW9iaWxlIERldmljZSBTZXJ2aWNl44CCIjoKICAgICAgICAiRGV2aWNlIG5vdCBmb3VuZDogY2hlY2sgdGhlIGNhYmxlLCBVU0IgcG9ydCwgYW5kIEFwcGxlIE1vYmlsZSBEZXZpY2UgU2VydmljZS4iLAogICAgIuiuvuWkh+WBnOeVmeWcqOaBouWkjS9ERlUg5qih5byP77ya5oyJIERGVSDmjIfljZfph43mlrDov5vlhaXmqKHlvI/lkI7lho3liLfvvIzmiJbngrnjgIzpgIDlh7rmgaLlpI3mqKHlvI/jgI3jgIIiOgogICAgICAgICJEZXZpY2UgaXMgc3R1Y2sgaW4gUmVjb3ZlcnkvREZVIG1vZGU6IGZvbGxvdyB0aGUgREZVIGd1aWRlIHRvIHJlLWVudGVyIGEgbW9kZSwgb3IgY2xpY2sgRXhpdCBSZWNvdmVyeS4iLAogICAgIuadg+mZkOS4jei2s++8muivt+S7peeuoeeQhuWRmOi6q+S7vei/kOihjOacrOW3peWFt++8jOW5tuajgOafpempseWKqOadg+mZkOOAgiI6CiAgICAgICAgIkluc3VmZmljaWVudCBwcml2aWxlZ2VzOiBydW4gdGhpcyB0b29sIGFzIEFkbWluaXN0cmF0b3IgYW5kIGNoZWNrIGRyaXZlciBwZXJtaXNzaW9ucy4iLAogICAgIueUtemHj+S4jei2s++8muWFheeUteiHsyAyMCUg5Lul5LiK5YaN5Yi35py644CCIjoKICAgICAgICAiTG93IGJhdHRlcnk6IGNoYXJnZSB0byBhdCBsZWFzdCAyMCUgYmVmb3JlIGZsYXNoaW5nLiIsCiAgICAi5Z+65bim5YaZ5YWl5aSx6LSl77ya5L+d5oyB572R57uc55WF6YCa77yM6YeN5paw5Yi35py677yb6L+e57ut5aSx6LSl6K+35o+Q5Lqk6K+K5pat5pel5b+X44CCIjoKICAgICAgICAiQmFzZWJhbmQgd3JpdGUgZmFpbGVkOiBzdGF5IG9ubGluZSBhbmQgcmUtZmxhc2guIElmIGl0IGtlZXBzIGZhaWxpbmcsIGV4cG9ydCBkaWFnbm9zdGljcy4iLAogICAgIlVTQiDov57mjqXkuK3mlq3vvJrmm7TmjaLmlbDmja7nur/lubbkvb/nlKjkuLvmnb/lkI7nva4gVVNCIOWPo++8jOmBv+WFjeS9v+eUqCBVU0IgSHVi44CCIjoKICAgICAgICAiVVNCIGNvbm5lY3Rpb24gbG9zdDogdHJ5IGFub3RoZXIgY2FibGUgYW5kIGEgcmVhciBtb3RoZXJib2FyZCBVU0IgcG9ydDsgYXZvaWQgaHVicy4iLAogICAgIuWkh+S7veWksei0pe+8muiuvuWkh+WPr+iDveacquino+mUgeaIluacquS/oeS7u+atpOeUteiEke+8m+iLpeWkh+S7veWKoOWvhu+8jOivt+WFiOi+k+WFpeWkh+S7veWvhueggeOAgiI6CiAgICAgICAgIkJhY2t1cCBmYWlsZWQ6IHVubG9jayB0aGUgZGV2aWNlIGFuZCB0cnVzdCB0aGlzIGNvbXB1dGVyOyBlbnRlciB0aGUgYmFja3VwIHBhc3N3b3JkIGlmIGVuY3J5cHRlZC4iLAogICAgIua2ieWPiua/gOa0u+mUge+8muacrOW3peWFt+S4jeaPkOS+m+e7lei/h+a/gOa0u+mUgeWKn+iDve+8jOivt+S9v+eUqCBBcHBsZSDlrpjmlrnmuKDpgZPlpITnkIbjgIIiOgogICAgICAgICJBY3RpdmF0aW9uIGxvY2sgZGV0ZWN0ZWQ6IHRoaXMgdG9vbCBkb2VzIG5vdCBieXBhc3MgYWN0aXZhdGlvbiBsb2Nrcy4gVXNlIEFwcGxlIG9mZmljaWFsIGNoYW5uZWxzLiIsCn0KCgpkZWYgc2V0X2xhbmd1YWdlKGxhbmd1YWdlOiBzdHIpIC0+IE5vbmU6CiAgICBnbG9iYWwgX2xhbmd1YWdlCiAgICBfbGFuZ3VhZ2UgPSBsYW5ndWFnZSBpZiBsYW5ndWFnZSBpbiAoTEFOR19aSCwgTEFOR19FTikgZWxzZSBMQU5HX1pICgoKZGVmIGdldF9sYW5ndWFnZSgpIC0+IHN0cjoKICAgIHJldHVybiBfbGFuZ3VhZ2UKCgpkZWYgbG9hZF9mcm9tX2NvbmZpZyhjb25maWc6IEFueSkgLT4gTm9uZToKICAgICIiIuS7jumFjee9ruWvueixoeivu+WPluivreiogOWBj+Wlve+8m+acquiuvue9ruaXtuS/neaMgeS4reaWh+m7mOiupOOAgiIiIgogICAgc2V0X2xhbmd1YWdlKGNvbmZpZy5nZXQoImxhbmd1YWdlIiwgTEFOR19aSCkpCgoKZGVmIHNhdmVfdG9fY29uZmlnKGNvbmZpZzogQW55KSAtPiBOb25lOgogICAgY29uZmlnLnNldCgibGFuZ3VhZ2UiLCBfbGFuZ3VhZ2UpCiAgICBjb25maWcuc2F2ZSgpCgoKZGVmIHRyKHRleHQ6IHN0cikgLT4gc3RyOgogICAgIiIi57+76K+R55So5oi35Y+v6KeB5paH5qGI77yb6Iux5paH5qih5byP5LiL5pyq5pS25b2V55qE5Lit5paH5Y6f5qC36L+U5Zue44CCIiIiCiAgICBpZiBfbGFuZ3VhZ2UgPT0gTEFOR19aSDoKICAgICAgICByZXR1cm4gdGV4dAogICAgcmV0dXJuIFRSQU5TTEFUSU9OUy5nZXQodGV4dCwgdGV4dCkK
+"""轻量双语翻译中枢：以中文原文作键，默认简体中文，可切换英文。
+
+设计原则：
+- 中文原文即键，新增文案时无需另造资源 ID；
+- 未收录的键原样返回，界面不会出现空白；
+- 语言偏好由调用方写入 Config，模块本身不依赖配置文件，避免循环导入。
+"""
+
+from __future__ import annotations
+
+from typing import Any
+
+LANG_ZH = "zh-CN"
+LANG_EN = "en-US"
+_language = LANG_ZH
+
+TRANSLATIONS: dict[str, str] = {
+    # 通用
+    "确认": "Confirm",
+    "取消": "Cancel",
+    "关闭": "Close",
+    "未知": "Unknown",
+    "是": "Yes",
+    "否": "No",
+    "重试": "Retry",
+    "刷新": "Refresh",
+    "检测": "Detect",
+    "开始": "Start",
+    "完成": "Done",
+    "失败": "Failed",
+    "成功": "Success",
+    "警告": "Warning",
+    "错误": "Error",
+    "提示": "Notice",
+    "说明": "Details",
+    "备注": "Notes",
+    "大小": "Size",
+    "版本": "Version",
+    "构建号": "Build",
+    "状态": "State",
+    "机型": "Model",
+    "代号": "Codename",
+    "序列号": "Serial",
+    "已签名": "Signed",
+    "未签名": "Unsigned",
+    "官方固件": "Official IPSW",
+    "仅苹果官方固件": "Official Apple IPSW only",
+    # 窗口与标签
+    "iOS Flash Tool（iOS 刷机工具）": "iOS Flash Tool",
+    "设备与驱动": "Device & Drivers",
+    "固件与签名": "Firmware & Signing",
+    "备份管理": "Backup",
+    "刷机": "Flash",
+    "DFU 指南": "DFU Guide",
+    "日志": "Log",
+    "工作模式：": "Flash mode:",
+    "语言：": "Language:",
+    "保资料升级": "Preserve Data Update",
+    "完整刷机（清空设备）": "Full Restore (Erase)",
+    "重新检测设备": "Rescan Device",
+    "中文": "中文",
+    "English": "English",
+    # 免责声明
+    "免责声明": "Disclaimer",
+    "刷机有风险，操作需谨慎，仅作技术交流使用。":
+        "Flashing is risky. Proceed with caution. For technical exchange only.",
+    "⚠ 免责声明：刷机有风险！本工具仅使用苹果官方 IPSW，不提供越狱、绕 ID、破解激活等违规功能。":
+        "⚠ Disclaimer: flashing is risky! This tool uses official Apple IPSW only and provides no jailbreak, iCloud bypass, or activation unlock.",
+    "刷机有风险，操作不当可能导致设备变砖或数据永久丢失。\n\n"
+    "本软件仅用于技术交流，作者不对任何设备损坏或数据丢失承担责任。\n"
+    "使用前请完整阅读 docs/免责声明.md，并自行备份重要数据。":
+        "Flashing is risky. Improper operation may brick the device or permanently lose data.\n\n"
+        "This software is for technical exchange only. The author is not liable for device damage or data loss.\n"
+        "Read docs/免责声明_EN.md fully and back up important data before use.",
+    "刷机有风险，操作不当可能导致设备变砖或数据永久丢失。":
+        "Flashing is risky. Improper operation may brick the device or permanently lose data.",
+    # 设备
+    "未连接": "Not connected",
+    "正常模式": "Normal mode",
+    "恢复模式": "Recovery mode",
+    "DFU 模式": "DFU mode",
+    "设备状态": "Device Status",
+    "iOS 版本": "iOS Version",
+    "ECID": "ECID",
+    "激活状态": "Activation",
+    "电量": "Battery",
+    "无法读取电量，请自行确认电量充足。":
+        "Battery level unavailable. Please confirm the device is sufficiently charged.",
+    "电量不足：当前 %s%%，请先充电后再刷机。":
+        "Low battery: %s%%. Charge the device before flashing.",
+    "检测并修复驱动": "Detect & Repair Drivers",
+    "Apple Mobile Device Service 未运行，请先安装 iTunes 或 Apple 设备驱动。":
+        "Apple Mobile Device Service is not running. Install iTunes or the Apple device driver first.",
+    "Apple Mobile Device Service 正常。": "Apple Mobile Device Service is running.",
+    "驱动说明已在新窗口打开。": "Driver guide opened in your browser.",
+    "未检测到设备。请确认数据线、USB 端口与驱动。":
+        "No device detected. Check the cable, USB port, and driver.",
+    "已进入恢复模式。": "Device is now in Recovery mode.",
+    "已退出恢复模式。": "Device has left Recovery mode.",
+    "进入恢复模式": "Enter Recovery",
+    "退出恢复模式": "Exit Recovery",
+    # 固件
+    "当前可刷官方版本": "Currently Signed Official Versions",
+    "查询签名状态": "Query Signing Status",
+    "导入本地 IPSW": "Import Local IPSW",
+    "下载所选固件": "Download Selected IPSW",
+    "校验本地固件": "Verify Local IPSW",
+    "固件校验": "Firmware Verification",
+    "固件来源": "Source",
+    "Apple 官方 CDN": "Apple Official CDN",
+    "本地文件": "Local file",
+    "签名校验通过，固件与苹果官方 SHA1 一致。":
+        "Signature check passed; IPSW SHA1 matches Apple's official value.",
+    "固件 SHA1 与官方不一致，禁止刷机。":
+        "IPSW SHA1 does not match the official value. Flashing is disabled.",
+    "该版本已停止签名，禁止刷机。":
+        "This version is no longer signed. Flashing is disabled.",
+    "仅 Apple 官方 IPSW 被接受，禁止修改固件或自定义固件。":
+        "Only official Apple IPSW files are accepted. Modified or custom firmware is forbidden.",
+    "固件下载完成：%s": "Firmware downloaded: %s",
+    "正在下载：%s": "Downloading: %s",
+    # 备份
+    "一键整机备份": "Full Device Backup",
+    "备份目录": "Backup Folder",
+    "校验备份": "Verify Backup",
+    "还原备份": "Restore Backup",
+    "选择性导出": "Selective Export",
+    "备份前请确认设备已解锁并信任此电脑。":
+        "Before backup, unlock the device and trust this computer.",
+    "备份完成：%s": "Backup completed: %s",
+    "备份已通过完整性校验。": "Backup passed integrity verification.",
+    "备份完整性校验失败。": "Backup integrity verification failed.",
+    "idevicebackup2 不支持选择性还原到设备；本工具提供选择性导出，文件需由用户自行决定如何处理。":
+        "idevicebackup2 does not support selective restore to a device. This tool offers selective export; how to use the files is up to you.",
+    "导出所选文件": "Export Selected Files",
+    # 刷机
+    "刷机计划": "Flash Plan",
+    "生成刷机计划": "Build Flash Plan",
+    "开始刷机": "Start Flash",
+    "重新刷机（救砖）": "Retry Flash (Rescue)",
+    "刷机过程中请勿断开 USB 或关闭程序。":
+        "Do not disconnect USB or close the program while flashing.",
+    "所有刷机操作必须二次确认。": "Every flash operation requires secondary confirmation.",
+    "⚠ 完整刷机会永久清空设备上的所有数据，且不可撤销！":
+        "⚠ A full restore permanently erases all data on the device and cannot be undone!",
+    "请输入「%s」以继续：": "Type '%s' to continue:",
+    "清空设备": "ERASE DEVICE",
+    "ERASE DEVICE": "ERASE DEVICE",
+    "保资料升级不承诺 100% 保留数据，刷机前必须先备份。":
+        "Preserve-data updates do not guarantee 100% data retention. Back up before flashing.",
+    "刷机失败后设备通常停留在恢复模式，可直接重刷救砖，不会因此变砖。":
+        "After a failed flash the device usually stays in Recovery mode and can be re-flashed; this alone does not brick it.",
+    "刷机完成，设备正在重启。": "Flash finished; the device is restarting.",
+    "刷机失败，请导出诊断日志并查看「常见报错解决」。":
+        "Flash failed. Export diagnostics and check the FAQ.",
+    "解压固件": "Extracting firmware",
+    "验证固件": "Verifying firmware",
+    "写入设备": "Writing to device",
+    "设备重启": "Device reboot",
+    "准备中": "Preparing",
+    # DFU
+    "DFU 模式分步引导": "DFU Mode Step-by-Step Guide",
+    "选择设备系列": "Select device family",
+    "iPhone 8 及更新机型": "iPhone 8 and newer",
+    "iPhone 7 / 7 Plus": "iPhone 7 / 7 Plus",
+    "iPhone 6s 及更早机型": "iPhone 6s and earlier",
+    "DFU 进入步骤会随机型变化，请严格按图示操作。":
+        "DFU entry steps vary by model. Follow the guide exactly.",
+    # 日志与错误
+    "导出诊断包": "Export Diagnostics",
+    "运行日志会显示在这里。": "Runtime logs appear here.",
+    "崩溃诊断报告已生成：%s": "Crash diagnostic report generated: %s",
+    "错误解析：": "Error analysis:",
+    "未找到匹配的解决方案，请提交 Issue。": "No matching solution found. Please file an Issue.",
+    "未找到 bin/idevicerestore.exe，请阅读 bin/README.md。":
+        "bin/idevicerestore.exe not found. Read bin/README.md.",
+    "签名查询失败：%s": "Signing query failed: %s",
+    "下载失败：%s": "Download failed: %s",
+    "校验失败：%s": "Verification failed: %s",
+    "刷机失败：%s": "Flash failed: %s",
+    "驱动检测失败：%s": "Driver detection failed: %s",
+    "查询签名状态失败": "Signing query failed",
+    "下载固件失败": "Firmware download failed",
+    "导入固件失败": "Firmware import failed",
+    "备份失败": "Backup failed",
+    "还原失败": "Restore failed",
+    "刷机被安全门控拦截：": "Flash blocked by safety gate:",
+    "刷机模式无效。": "Invalid flash mode.",
+    "刷机确认": "Flash Confirmation",
+    "确认执行": "CONFIRM",
+    "固件校验失败：重新从 Apple 官方 CDN 下载 IPSW，勿使用修改过的固件。":
+        "Firmware verification failed: re-download the IPSW from Apple's official CDN. Never use modified firmware.",
+    "未在可刷版本中找到该固件，或 SHA1 与官方不一致。":
+        "This firmware was not found among signed versions, or its SHA1 does not match the official value.",
+    "请先导入本地 IPSW。": "Import a local IPSW first.",
+    "日志系统已初始化": "Logging initialized",
+    "生成时间": "Generated at",
+    "工具": "Tools",
+    "中文": "Chinese",
+    "iOS Flash Tool 诊断包。提交 Issue 前请检查并删除隐私信息。\n":
+        "iOS Flash Tool diagnostics. Review and remove private information before filing an Issue.\n",
+    "签名验证失败：苹果已停止签名该版本，或 TSS 请求被拒绝。请重新查询可刷版本。":
+        "Signature verification failed: Apple no longer signs this version, or the TSS request was rejected. Re-query signed versions.",
+    "设备未找到：检查数据线、USB 口与 Apple Mobile Device Service。":
+        "Device not found: check the cable, USB port, and Apple Mobile Device Service.",
+    "设备停留在恢复/DFU 模式：按 DFU 指南重新进入模式后再刷，或点「退出恢复模式」。":
+        "Device is stuck in Recovery/DFU mode: follow the DFU guide to re-enter a mode, or click Exit Recovery.",
+    "权限不足：请以管理员身份运行本工具，并检查驱动权限。":
+        "Insufficient privileges: run this tool as Administrator and check driver permissions.",
+    "电量不足：充电至 20% 以上再刷机。":
+        "Low battery: charge to at least 20% before flashing.",
+    "基带写入失败：保持网络畅通，重新刷机；连续失败请提交诊断日志。":
+        "Baseband write failed: stay online and re-flash. If it keeps failing, export diagnostics.",
+    "USB 连接中断：更换数据线并使用主板后置 USB 口，避免使用 USB Hub。":
+        "USB connection lost: try another cable and a rear motherboard USB port; avoid hubs.",
+    "备份失败：设备可能未解锁或未信任此电脑；若备份加密，请先输入备份密码。":
+        "Backup failed: unlock the device and trust this computer; enter the backup password if encrypted.",
+    "涉及激活锁：本工具不提供绕过激活锁功能，请使用 Apple 官方渠道处理。":
+        "Activation lock detected: this tool does not bypass activation locks. Use Apple official channels.",
+}
+
+
+def set_language(language: str) -> None:
+    global _language
+    _language = language if language in (LANG_ZH, LANG_EN) else LANG_ZH
+
+
+def get_language() -> str:
+    return _language
+
+
+def load_from_config(config: Any) -> None:
+    """从配置对象读取语言偏好；未设置时保持中文默认。"""
+    set_language(config.get("language", LANG_ZH))
+
+
+def save_to_config(config: Any) -> None:
+    config.set("language", _language)
+    config.save()
+
+
+def tr(text: str) -> str:
+    """翻译用户可见文案；英文模式下未收录的中文原样返回。"""
+    if _language == LANG_ZH:
+        return text
+    return TRANSLATIONS.get(text, text)

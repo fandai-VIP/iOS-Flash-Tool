@@ -1,1 +1,20 @@
-IyBsaWJpbW9iaWxlZGV2aWNlIOW3peWFt+WtmOaUvuebruW9lQoK5Lit5paHIHwgW0VuZ2xpc2hdKFJFQURNRV9FTi5tZCkKCuWHuuS6juiuuOWPr+ivgeOAgeS9k+enr+S4jui3qOW5s+WPsOaehOW7uuWOn+WboO+8jOacrOS7k+W6kyoq5LiN5YaF572uKirku7vkvZUgbGliaW1vYmlsZWRldmljZSDkuozov5vliLbmlofku7bjgIIKCuivt+aKiuS7peS4i+WumOaWueeos+WumueJiOW3peWFt+eahOWPr+aJp+ihjOaWh+S7tuaUvuWcqOacrOebruW9le+8iFdpbmRvd3Mg5LiL5Li6IGAuZXhlYO+8ie+8mgoKLSBgaWRldmljZV9pZC5leGVgCi0gYGlkZXZpY2VpbmZvLmV4ZWAKLSBgaWRldmljZWJhY2t1cDIuZXhlYAotIGBpZGV2aWNlcmVzdG9yZS5leGVgCi0gYGlyZWNvdmVyeS5leGVgCi0gYGlkZXZpY2VlbnRlcnJlY292ZXJ5LmV4ZWAKCuS7peWPiuWug+S7rOi/kOihjOaJgOmcgOeahCBETEzjgIIKCuaOqOiNkOadpea6kO+8mmxpYmltb2JpbGVkZXZpY2Ug5a6Y5pa5IFJlbGVhc2Ug6aG16Z2i5oiWIE1TWVMyIC8g56S+5Yy657u05oqk55qE56iz5a6a5p6E5bu644CCKiror7fli7/kvb/nlKjmnaXmupDkuI3mmI7nmoTkuozov5vliLYqKuOAggoK5omT5YyF5Y+R5biD5pe277yMYGJ1aWxkLmJhdGAg5Lya5oqK5pW05LiqIGBiaW5gIOebruW9leWkjeWItuWIsCBgZGlzdC9iaW4vYO+8jOeoi+W6j+i/kOihjOaXtuiHquWKqOS7juatpOWkhOivu+WPluW3peWFt+OAggo=
+# libimobiledevice 工具存放目录
+
+中文 | [English](README_EN.md)
+
+出于许可证、体积与跨平台构建原因，本仓库**不内置**任何 libimobiledevice 二进制文件。
+
+请把以下官方稳定版工具的可执行文件放在本目录（Windows 下为 `.exe`）：
+
+- `idevice_id.exe`
+- `ideviceinfo.exe`
+- `idevicebackup2.exe`
+- `idevicerestore.exe`
+- `irecovery.exe`
+- `ideviceenterrecovery.exe`
+
+以及它们运行所需的 DLL。
+
+推荐来源：libimobiledevice 官方 Release 页面或 MSYS2 / 社区维护的稳定构建。**请勿使用来源不明的二进制**。
+
+打包发布时，`build.bat` 会把整个 `bin` 目录复制到 `dist/bin/`，程序运行时自动从此处读取工具。

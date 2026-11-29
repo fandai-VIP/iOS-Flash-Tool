@@ -1,1 +1,43 @@
-IyBDb250cmlidXRpbmcgR3VpZGUKClvkuK3mloddKENPTlRSSUJVVElORy5tZCkgfCBFbmdsaXNoCgpUaGFua3MgZm9yIGhlbHBpbmcgbWFrZSB0aGlzIHRvb2wgc2FmZXIuIEV2ZXJ5IGxpbmUgb2YgY29kZSBoZXJlIGNhbiBhZmZlY3Qgc29tZW9uZSdzIGRldmljZSDigJQgcGxlYXNlIGJlIGNhcmVmdWwuCgojIyBEZXZlbG9wbWVudCBFbnZpcm9ubWVudAoKLSBXaW5kb3dzIDEwLzExICsgUHl0aG9uIDMuMTArCi0gYHBpcCBpbnN0YWxsIC1yIHJlcXVpcmVtZW50cy50eHRgCi0gYHB5dGhvbiAtbSBzcmMubWFpbmAgdG8gbGF1bmNoCi0gUHJvdmlkZSBvZmZpY2lhbCBzdGFibGUgbGliaW1vYmlsZWRldmljZSBiaW5hcmllcyBpbiBgYmluL2AKCiMjIFN1Ym1pc3Npb24gV29ya2Zsb3cKCjEuIEZvcmsgdGhlIHJlcG9zaXRvcnkgYW5kIGNyZWF0ZSBhIGJyYW5jaDogYGZlYXR1cmUveHh4YCwgYGZpeC94eHhgLCBvciBgZG9jcy94eHhgLgoyLiBGb2xsb3cgUEVQODogNC1zcGFjZSBpbmRlbnRhdGlvbiwgbGluZSBsZW5ndGggYXJvdW5kIDEyMCBvciBsZXNzLCBjb21tZW50cyB0aGF0IGV4cGxhaW4gKndoeSouCjMuIE5ldyBmZWF0dXJlcyBtdXN0IGluY2x1ZGU6IGEgdXNlIGNhc2UsIGEgc2FmZXR5LWltcGFjdCBhbmFseXNpcywgYW5kIHRlc3QgcmVjb3JkcyBmcm9tIGEgcmVhbCBkZXZpY2Ugb3IgZW11bGF0b3IuCjQuIFJ1biBgcHl0aG9uIC1tIGNvbXBpbGVhbGwgLXEgc3JjYCBhbmQgYGZsYWtlOCBzcmMgLS1tYXgtbGluZS1sZW5ndGg9MTIwIC0tZXh0ZW5kLWlnbm9yZT1FNTAxLFc1MDNgIGxvY2FsbHkuCjUuIE9wZW4gYSBQUiBkZXNjcmliaW5nIHRoZSBzY29wZSBhbmQgaG93IHlvdSB2ZXJpZmllZCBpdC4KCiMjIFVudG91Y2hhYmxlIFJ1bGVzCgotIE5ldmVyIGJ5cGFzcyBzZWNvbmRhcnkgY29uZmlybWF0aW9uIGluIGBzcmMvY29yZS9zYWZldHkucHlgLgotIE5ldmVyIGFsbG93IG5vbi1vZmZpY2lhbCwgamFpbGJyb2tlbiwgb3IgbW9kaWZpZWQgSVBTVyBmaXJtd2FyZS4KLSBOZXZlciBieXBhc3MgQXBwbGUncyBzaWduYXR1cmUgbWVjaGFuaXNtOyBubyBUU1MgdGlja2V0IGZvcmdlcnkgb3IgU0hTSCBieXBhc3MuCi0gTm8gamFpbGJyZWFrLCBpQ2xvdWQvYWN0aXZhdGlvbiBieXBhc3MsIGFkcywgdGVsZW1ldHJ5LCBvciBjbG9zZWQtc291cmNlIGRlcGVuZGVuY2llcy4KLSBOZXZlciBzaWxlbnRseSB1cGxvYWQgbG9ncywgZGV2aWNlIGluZm8sIG9yIGZpcm13YXJlIHRvIGFueSBzZXJ2ZXIuCi0gTmV2ZXIgY29tbWl0IGxpYmltb2JpbGVkZXZpY2UgYmluYXJpZXMgb3IgbW9kaWZpZWQgdXBzdHJlYW0gc291cmNlIHRvIHRoZSByZXBvc2l0b3J5LgoKIyMgSXNzdWUgR3VpZGVsaW5lcwoKLSBCdWcgcmVwb3J0czogdXNlIHRoZSBidWcgdGVtcGxhdGU7IGluY2x1ZGUgbW9kZWwsIFByb2R1Y3RUeXBlLCBpT1MgdmVyc2lvbiwgZmxhc2hpbmcgbW9kZSwgYW5kIGEgc2FuaXRpemVkIGVycm9yIGxvZy4KLSBGZWF0dXJlIHJlcXVlc3RzOiB1c2UgdGhlIHN1Z2dlc3Rpb24gdGVtcGxhdGUsIGRlc2NyaWJlIGEgcmVhbCBzY2VuYXJpbywgYW5kIGNvbmZpcm0gbm8gcHJvaGliaXRlZCBmZWF0dXJlIGlzIGludm9sdmVkLgotIElmIGEgZGV2aWNlIGlzIGJyaWNrZWQsIHN0b3AgZmxhc2hpbmcgaW1tZWRpYXRlbHkgYW5kIGV4cG9ydCBkaWFnbm9zdGljcyBmcm9tIHRoZSAqKkxvZyoqIHRhYi4KCiMjIENvZGUgb2YgQ29uZHVjdAoKUmVzcGVjdCBldmVyeSBjb250cmlidXRvci4gRG8gbm90IHN1Ym1pdCBwYXRjaGVzIGNvbnRhaW5pbmcgbWFsaWNpb3VzIGNvZGUsIGFkcywgdGVsZW1ldHJ5LCBvciBjbG9zZWQtc291cmNlIGRlcGVuZGVuY2llcy4KCiMjIExpY2Vuc2UKCkJ5IGNvbnRyaWJ1dGluZywgeW91IGFncmVlIHRvIHJlbGVhc2UgeW91ciB3b3JrIHVuZGVyIHRoZSBNSVQgTGljZW5zZS4K
+# Contributing Guide
+
+[中文](CONTRIBUTING.md) | English
+
+Thanks for helping make this tool safer. Every line of code here can affect someone's device — please be careful.
+
+## Development Environment
+
+- Windows 10/11 + Python 3.10+
+- `pip install -r requirements.txt`
+- `python -m src.main` to launch
+- Provide official stable libimobiledevice binaries in `bin/`
+
+## Submission Workflow
+
+1. Fork the repository and create a branch: `feature/xxx`, `fix/xxx`, or `docs/xxx`.
+2. Follow PEP8: 4-space indentation, line length around 120 or less, comments that explain *why*.
+3. New features must include: a use case, a safety-impact analysis, and test records from a real device or emulator.
+4. Run `python -m compileall -q src` and `flake8 src --max-line-length=120 --extend-ignore=E501,W503` locally.
+5. Open a PR describing the scope and how you verified it.
+
+## Untouchable Rules
+
+- Never bypass secondary confirmation in `src/core/safety.py`.
+- Never allow non-official, jailbroken, or modified IPSW firmware.
+- Never bypass Apple's signature mechanism; no TSS ticket forgery or SHSH bypass.
+- No jailbreak, iCloud/activation bypass, ads, telemetry, or closed-source dependencies.
+- Never silently upload logs, device info, or firmware to any server.
+- Never commit libimobiledevice binaries or modified upstream source to the repository.
+
+## Issue Guidelines
+
+- Bug reports: use the bug template; include model, ProductType, iOS version, flashing mode, and a sanitized error log.
+- Feature requests: use the suggestion template, describe a real scenario, and confirm no prohibited feature is involved.
+- If a device is bricked, stop flashing immediately and export diagnostics from the **Log** tab.
+
+## Code of Conduct
+
+Respect every contributor. Do not submit patches containing malicious code, ads, telemetry, or closed-source dependencies.
+
+## License
+
+By contributing, you agree to release your work under the MIT License.
